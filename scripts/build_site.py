@@ -13,13 +13,15 @@ Produit un dossier `site/` prêt pour GitHub Pages :
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
 import subprocess
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Dict, List, Tuple
+from typing import Any, Dict, List, Tuple
 
 import markdown
 
@@ -589,6 +591,132 @@ def build_html(entries: List[dict], generated_at: str) -> str:
 """
 
 
+PROFILE_LABELS: Dict[str, str] = {
+    "resilience-fr": "Résilience & Crises France",
+    "tech-ia-business": "Tech, IA & Business Indie",
+}
+
+
+def normalize_profile(anchor_id: str, heading: str) -> str:
+    combined = f"{anchor_id} {heading}".lower()
+    if "resilience-fr" in combined or "résilience" in combined or "resilience" in combined or "72h" in combined:
+        return "resilience-fr"
+    return "tech-ia-business"
+
+
+def slugify_id(date_str: str, title: str, url: str) -> str:
+    normalized = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode("ascii").lower()
+    slug = re.sub(r"[^a-z0-9]+", "-", normalized).strip("-")[:42].rstrip("-")
+    short_hash = hashlib.sha1(f"{date_str}|{url or title}".encode("utf-8")).hexdigest()[:8]
+    return f"{date_str}-{slug}-{short_hash}" if slug else f"{date_str}-{short_hash}"
+
+
+def parse_briefing_items(date_str: str, md_text: str) -> List[Dict[str, Any]]:
+    """Extrait les articles structurés d'un briefing Markdown Horizon."""
+    items: List[Dict[str, Any]] = []
+    lines = md_text.splitlines()
+    current_profile_heading = ""
+    current_anchor_id = ""
+
+    i = 0
+    n = len(lines)
+    while i < n:
+        line = lines[i].strip()
+
+        if line.startswith("## "):
+            current_profile_heading = line[3:].strip()
+            i += 1
+            continue
+
+        anchor_match = re.match(r'^<a\s+id="([^"]+)"></a>$', line)
+        if anchor_match:
+            current_anchor_id = anchor_match.group(1)
+            i += 1
+            continue
+
+        if line.startswith("### "):
+            header = line[4:].strip()
+            link_match = re.match(r'^\[(.+?)\]\((https?://[^)]+)\)(.*)$', header)
+            if link_match:
+                title = link_match.group(1).strip()
+                url = link_match.group(2).strip()
+                trailing = link_match.group(3)
+            else:
+                title = re.sub(r"\s*⭐️?\s*\d+(?:\.\d+)?/10\s*$", "", header).strip()
+                url = ""
+                trailing = header
+
+            score_match = re.search(r"(\d+(?:\.\d+)?)\s*/\s*10", trailing)
+            score = float(score_match.group(1)) if score_match else 7.0
+
+            profile = normalize_profile(current_anchor_id, current_profile_heading)
+            profile_label = PROFILE_LABELS[profile]
+
+            # Collecter le bloc d'article jusqu'au prochain --- ou titre ## / ### / <a id=
+            block_lines: List[str] = []
+            j = i + 1
+            while j < n:
+                nxt = lines[j].strip()
+                if nxt == "---" or nxt.startswith("## ") or nxt.startswith("### ") or nxt.startswith('<a id="'):
+                    break
+                block_lines.append(nxt)
+                j += 1
+
+            summary_parts: List[str] = []
+            hook_idea = ""
+            seo_angle = ""
+            tags: List[str] = []
+
+            for b_line in block_lines:
+                if not b_line:
+                    continue
+
+                if b_line.startswith("**Tags**"):
+                    raw_tags = re.findall(r"`?#([^`,\s]+)`?", b_line)
+                    tags = [t.strip().lower() for t in raw_tags if t.strip()]
+                    continue
+
+                block_match = re.match(r"^\*\*「([^」]+)」\*\*\s*(.+)$", b_line)
+                if block_match:
+                    label = block_match.group(1).lower()
+                    value = block_match.group(2).strip()
+                    if any(k in label for k in ("format court", "hook", "tiktok", "short", "accroche")):
+                        hook_idea = value
+                    elif "seo" in label:
+                        seo_angle = value
+                    continue
+
+                # Ignorer la ligne de métadonnées source (ex: "rss · Next.ink · Dec 24, 15:06")
+                if re.match(r"^(rss|hackernews|reddit|github|telegram|twitter|google_news|gdelt)\s*·", b_line, re.IGNORECASE):
+                    continue
+
+                if not summary_parts:
+                    summary_parts.append(b_line)
+
+            items.append(
+                {
+                    "id": slugify_id(date_str, title, url),
+                    "date": date_str,
+                    "profile": profile,
+                    "profileLabel": profile_label,
+                    "title": title,
+                    "score": score,
+                    "summary": " ".join(summary_parts).strip(),
+                    "url": url,
+                    "hookIdea": hook_idea,
+                    "seoAngle": seo_angle,
+                    "tags": tags,
+                }
+            )
+            current_anchor_id = ""
+            i = j
+            continue
+
+        i += 1
+
+    return items
+
+
 def main() -> None:
     briefings = load_from_git_gh_pages()
     local_briefings = load_local_summaries()
@@ -602,8 +730,11 @@ def main() -> None:
     # Désactiver Jekyll sur GitHub Pages
     (SITE_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
+    sorted_dates = sorted(briefings.keys(), reverse=True)
     entries: List[dict] = []
-    for date_str in sorted(briefings.keys(), reverse=True):
+    feed_items: List[Dict[str, Any]] = []
+
+    for idx, date_str in enumerate(sorted_dates):
         md_text = briefings[date_str]
         # Sauvegarder la copie Markdown propre dans site/briefings/ pour les futurs runs CI
         (BRIEFINGS_OUT_DIR / f"{date_str}.md").write_text(md_text + "\n", encoding="utf-8")
@@ -618,11 +749,32 @@ def main() -> None:
                 "html": render_markdown_to_html(md_text),
             }
         )
+        # Export JSON limité aux 7 derniers briefings (les plus récents en premier)
+        if idx < 7:
+            feed_items.extend(parse_briefing_items(date_str, md_text))
 
-    generated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
-    html_output = build_html(entries, generated_at)
+    now_utc = datetime.now(timezone.utc)
+    generated_at_display = now_utc.strftime("%Y-%m-%d %H:%M")
+    generated_at_iso = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    html_output = build_html(entries, generated_at_display)
     (SITE_DIR / "index.html").write_text(html_output, encoding="utf-8")
-    print(f"Site statique généré dans {SITE_DIR} ({len(entries)} briefing(s) intégré(s)).")
+
+    feed_payload: Dict[str, Any] = {
+        "generatedAt": generated_at_iso,
+        "latestDate": sorted_dates[0] if sorted_dates else "",
+        "totalBriefings": min(len(sorted_dates), 7),
+        "items": feed_items,
+    }
+    (SITE_DIR / "feed.json").write_text(
+        json.dumps(feed_payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    print(
+        f"Site statique généré dans {SITE_DIR} "
+        f"({len(entries)} briefing(s), {len(feed_items)} item(s) dans feed.json)."
+    )
 
 
 if __name__ == "__main__":
