@@ -11,11 +11,14 @@ jobs:
   daily-summary:
     runs-on: ubuntu-latest
     permissions:
-      contents: write  # Needed to commit changes
+      contents: write  # Needed to deploy to gh-pages
 
     steps:
       - name: Checkout code
         uses: actions/checkout@v6
+
+      - name: Fetch existing gh-pages archives
+        run: git fetch origin gh-pages || true
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -58,15 +61,18 @@ jobs:
           echo "Horizon failed after ${max_attempts} attempts."
           exit 1
 
+      - name: Build French static site (no Jekyll)
+        run: uv run python scripts/build_site.py
+
       - name: Set current date as environment variable
         run: echo "DATE=$(date +'%Y-%m-%d')" >> $GITHUB_ENV
 
-      - name: Deploy to GitHub Pages
+      - name: Deploy static site to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./docs
-          keep_files: true  # Keep existing summaries on gh-pages branch
+          publish_dir: ./site
+          keep_files: false
           commit_message: "📝 Daily Summary: ${{ env.DATE }}"
           publish_branch: gh-pages
-          enable_jekyll: true
+          enable_jekyll: false
