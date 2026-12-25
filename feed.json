@@ -1,0 +1,98 @@
+{
+  "generatedAt": "2026-12-25T23:52:54Z",
+  "latestDate": "2026-12-25",
+  "totalBriefings": 1,
+  "items": [
+    {
+      "id": "2026-12-25-cyberattaques-et-resilience-numerique-les-032b312c",
+      "date": "2026-12-25",
+      "profile": "resilience-fr",
+      "profileLabel": "Résilience & Crises France",
+      "title": "Cyberattaques et résilience numérique : les autorités recommandent de garder de l'argent liquide",
+      "score": 6.0,
+      "summary": "Face à la recrudescence des cyberattaques et des perturbations numériques, les autorités au Canada et en Europe, dont la Banque centrale européenne, conseillent aux citoyens de conserver une réserve d'argent liquide. En France, les kits d'urgence préconisent déjà d'inclure du cash pour parer à l'inaccessibilité des distributeurs. Les autorités rappellent l'importance de maintenir des moyens de paiement hors ligne en cas de panne des systèmes.",
+      "url": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
+      "hookIdea": "Hook (3s) : « Et si votre carte bancaire ne fonctionnait plus du tout pendant 3 jours ? » — Angle : Pourquoi les autorités conseillent de garder un peu de cash chez soi en cas de panne numérique.",
+      "seoAngle": "Pourquoi faut-il garder de l'argent liquide chez soi en cas de cyberattaque ou de panne numérique ?",
+      "tags": [
+        "cyberattaque",
+        "argent-liquide",
+        "autonomie-72h",
+        "securite-civile",
+        "prevention"
+      ]
+    },
+    {
+      "id": "2026-12-25-creation-et-publication-de-plugins-dataset-bf6877a3",
+      "date": "2026-12-25",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Création et publication de plugins Datasette par Simon Willison",
+      "score": 7.0,
+      "summary": "Simon Willison détaille son processus complet de création et de publication de plugins Datasette, illustré par le plugin datasette-sparklines qui transforme des tableaux JSON en graphiques en ligne. Il s'appuie sur un template cookiecutter, GitHub Actions pour l'automatisation et Claude Code pour l'assistance au développement.",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "open-source",
+        "dev-tools",
+        "python",
+        "datasette"
+      ]
+    },
+    {
+      "id": "2026-12-25-partage-de-bases-sqlite-avec-dbshare-town-8da13c38",
+      "date": "2026-12-25",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Partage de bases SQLite avec dbshare.town",
+      "score": 7.0,
+      "summary": "dbshare.town est un projet d'Alex Garcia présenté dans le cadre du Datasette Advent permettant de publier des bases de données SQLite via le protocole AT de Bluesky. Grâce à cette architecture décentralisée et à l'intégration de Datasette Lite, le service n'a pas besoin d'héberger lui-même les fichiers partagés.",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "sqlite",
+        "datasette",
+        "open-source",
+        "dev-tools",
+        "atproto"
+      ]
+    },
+    {
+      "id": "2026-12-25-l-application-de-taches-things-integre-cha-46bbac2a",
+      "date": "2026-12-25",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "L'application de tâches Things intègre ChatGPT et Claude via MCP",
+      "score": 7.0,
+      "summary": "L'application de productivité Things lance en bêta publique le support du Model Context Protocol (MCP) avec la version 3.26. Elle propose deux serveurs : un serveur local sur Mac offrant un accès complet aux données et un serveur cloud pour la création de tâches en mobilité, ce dernier ne pouvant toutefois pas lire les données existantes.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "ia",
+        "agents",
+        "dev-tools",
+        "productivity"
+      ]
+    },
+    {
+      "id": "2026-12-25-inference-cooperative-2d8be112",
+      "date": "2026-12-25",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Inference Cooperative",
+      "score": 6.0,
+      "summary": "Inference Cooperative propose une structure de type coopératif pour aborder la gestion et l'accès aux infrastructures d'inférence en IA. Le projet cherche à offrir une alternative pilotée par ses membres, bien que la question de la possession réelle du matériel et de la dépendance envers des fournisseurs tiers reste soulevée.",
+      "url": "https://docs.inference.coop/",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "open-source",
+        "ia",
+        "dev-tools"
+      ]
+    }
+  ]
+}
