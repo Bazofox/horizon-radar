@@ -1,0 +1,43 @@
+{
+  "id": "resilience-fr",
+  "name": "Résilience & Crises France (Opération 72h)",
+  "display_names": {
+    "fr": "Résilience & Crises France — L'Opération 72h",
+    "en": "France Resilience & Crisis Radar"
+  },
+  "match": "match.md",
+  "analysis": "analysis.md",
+  "content": {
+    "analysis_max_chars": 1200,
+    "enrichment_max_chars": 6000,
+    "sampling": "prefix"
+  },
+  "enrichment": {
+    "prompt": "enrichment.md",
+    "blocks": [
+      {
+        "id": "summary",
+        "type": "section",
+        "tools": [],
+        "primary": true
+      },
+      {
+        "id": "operational_impact",
+        "type": "section",
+        "tools": [],
+        "optional": true
+      },
+      {
+        "id": "tiktok_short_hook",
+        "type": "section",
+        "tools": []
+      },
+      {
+        "id": "seo_angle",
+        "type": "section",
+        "tools": [],
+        "optional": true
+      }
+    ]
+  }
+}

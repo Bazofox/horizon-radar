@@ -1,0 +1,44 @@
+{
+  "id": "tech-ia-business",
+  "name": "Tech, IA & Indie Business",
+  "display_names": {
+    "fr": "Tech, IA & Business Indie",
+    "en": "Tech, AI & Indie Business"
+  },
+  "match": "match.md",
+  "analysis": "analysis.md",
+  "content": {
+    "analysis_max_chars": 1200,
+    "enrichment_max_chars": 6000,
+    "sampling": "prefix"
+  },
+  "enrichment": {
+    "prompt": "enrichment.md",
+    "blocks": [
+      {
+        "id": "summary",
+        "type": "section",
+        "tools": [],
+        "primary": true
+      },
+      {
+        "id": "why_it_matters",
+        "type": "section",
+        "tools": [],
+        "optional": true
+      },
+      {
+        "id": "builder_takeaway",
+        "type": "section",
+        "tools": [],
+        "optional": true
+      },
+      {
+        "id": "community_discussion",
+        "type": "section",
+        "tools": [],
+        "optional": true
+      }
+    ]
+  }
+}
