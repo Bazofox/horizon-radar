@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Horizon Radar — Veille Quotidienne</title>
+  <meta name="description" content="Veille quotidienne automatisée en français : Résilience & Crises France (L'Opération 72h) et Tech, IA & Business Indie." />
+  <style>
+    :root {
+      --bg: #0B0C10;
+      --surface: #13151B;
+      --surface-hover: #1A1D26;
+      --text: #F4F0EA;
+      --muted: #9E9A93;
+      --accent: #D99B52;
+      --accent-hover: #F0C27B;
+      --accent-soft: rgba(217, 155, 82, 0.14);
+      --border: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(217, 155, 82, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrapper {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(1.6rem, 3vw, 2.15rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .brand h1 span {
+      color: var(--accent);
+    }
+
+    .brand p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border-accent);
+      color: var(--accent-hover);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 10px var(--accent);
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+
+    aside {
+      position: sticky;
+      top: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .aside-title {
+      margin: 0 0 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+
+    .date-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .date-btn {
+      appearance: none;
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .date-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-accent);
+    }
+
+    .date-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .date-btn .d-main {
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .date-btn .d-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .date-btn.active .d-meta {
+      color: var(--accent-hover);
+    }
+
+    main {
+      min-width: 0;
+    }
+
+    .briefing-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 30px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .briefing-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .briefing-header h2 {
+      margin: 0;
+      font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+      color: var(--text);
+    }
+
+    .briefing-meta {
+      font-size: 0.85rem;
+      color: var(--accent-hover);
+      background: var(--accent-soft);
+      border: 1px solid var(--border-accent);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .briefing-body blockquote {
+      margin: 0 0 20px;
+      padding: 12px 16px;
+      border-left: 3px solid var(--accent);
+      background: rgba(217, 155, 82, 0.08);
+      border-radius: 0 10px 10px 0;
+      color: var(--accent-hover);
+      font-weight: 500;
+    }
+
+    .briefing-body h2 {
+      margin: 32px 0 16px;
+      padding: 10px 14px;
+      background: rgba(255, 255, 255, 0.03);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      font-size: 1.2rem;
+      color: var(--accent-hover);
+    }
+
+    .briefing-body h3 {
+      margin: 26px 0 10px;
+      font-size: 1.08rem;
+      line-height: 1.45;
+      color: var(--text);
+    }
+
+    .briefing-body a {
+      color: var(--accent-hover);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(240, 194, 123, 0.35);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .briefing-body a:hover {
+      color: #FFFFFF;
+      border-bottom-color: var(--accent);
+    }
+
+    .briefing-body p {
+      margin: 10px 0;
+      color: #E7E3DC;
+    }
+
+    .briefing-body ol, .briefing-body ul {
+      padding-left: 20px;
+      margin: 10px 0 18px;
+    }
+
+    .briefing-body li {
+      margin: 6px 0;
+    }
+
+    .briefing-body hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 24px 0;
+    }
+
+    .briefing-body code {
+      background: rgba(217, 155, 82, 0.12);
+      color: var(--accent-hover);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.85em;
+      font-family: inherit;
+    }
+
+    .briefing-body strong {
+      color: var(--text);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 48px 20px;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    @media (max-width: 820px) {
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      aside {
+        position: static;
+        padding: 14px;
+      }
+
+      .date-list {
+        flex-direction: row;
+        overflow-x: auto;
+        padding-bottom: 4px;
+      }
+
+      .date-btn {
+        width: auto;
+        min-width: 155px;
+        flex-shrink: 0;
+      }
+
+      .briefing-card {
+        padding: 20px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <div class="brand">
+        <h1>Horizon <span>Radar</span></h1>
+        <p>Veille quotidienne automatisée · Résilience France (L'Opération 72h) &amp; Tech / IA</p>
+      </div>
+      <div class="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Dernier briefing : Vendredi 25 décembre 2026</span>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside aria-label="Archives par date">
+        <p class="aside-title">Briefings (1)</p>
+        <div id="date-list" class="date-list"></div>
+      </aside>
+
+      <main>
+        <article id="briefing-view" class="briefing-card">
+          <div class="empty-state">Chargement du dernier briefing…</div>
+        </article>
+      </main>
+    </div>
+
+    <footer>
+      <span>Horizon Radar · Généré automatiquement sans Jekyll</span>
+      <span>Dernière mise à jour : 2026-12-25 23:43 UTC</span>
+    </footer>
+  </div>
+
+  <script>
+    const BRIEFINGS = [{"date": "2026-12-25", "date_fr": "Vendredi 25 décembre 2026", "date_short": "25 déce 2026", "article_count": 5, "profile_count": 2, "html": "<h2>&gt; 5 articles retenus sur 40 analysés<\/h2>\n<p><strong>Résilience &amp; Crises France — L'Opération 72h<\/strong><br>\n1. <a href=\"#item-resilience-fr-1\">Cyberattaques et résilience numérique : les autorités recommandent de garder de l'argent liquide<\/a> ⭐️ 6.0/10<\/p>\n<p><strong>Tech, IA &amp; Business Indie<\/strong><br>\n1. <a href=\"#item-tech-ia-business-1\">Création et publication de plugins Datasette par Simon Willison<\/a> ⭐️ 7.0/10<br>\n2. <a href=\"#item-tech-ia-business-2\">Partage de bases SQLite avec dbshare.town<\/a> ⭐️ 7.0/10<br>\n3. <a href=\"#item-tech-ia-business-3\">L'application de tâches Things intègre ChatGPT et Claude via MCP<\/a> ⭐️ 7.0/10<br>\n4. <a href=\"#item-tech-ia-business-4\">Inference Cooperative<\/a> ⭐️ 6.0/10<\/p>\n<hr>\n<h2>Résilience &amp; Crises France — L'Opération 72h<\/h2>\n<p><a id=\"item-resilience-fr-1\"><\/a><\/p>\n<h3><a href=\"https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/\" target=\"_blank\" rel=\"noopener noreferrer\">Cyberattaques et résilience numérique : les autorités recommandent de garder de l'argent liquide<\/a> ⭐️ 6.0/10<\/h3>\n<p>Face à la recrudescence des cyberattaques et des perturbations numériques, les autorités au Canada et en Europe, dont la Banque centrale européenne, conseillent aux citoyens de conserver une réserve d'argent liquide. En France, les kits d'urgence préconisent déjà d'inclure du cash pour parer à l'inaccessibilité des distributeurs. Les autorités rappellent l'importance de maintenir des moyens de paiement hors ligne en cas de panne des systèmes.<\/p>\n<p>rss · Next.ink (Télécoms &amp; Numérique FR) · Dec 24, 15:06<\/p>\n<p><strong>「Impact opérationnel」<\/strong> Une panne numérique ou une cyberattaque ciblant le secteur bancaire paralyse les paiements électroniques et les distributeurs, rendant indispensable l'utilisation de petites coupures en espèces pour subvenir à ses besoins essentiels sur une fenêtre de 72 heures.<\/p>\n<p><strong>「Idée de format court」<\/strong> Hook (3s) : « Et si votre carte bancaire ne fonctionnait plus du tout pendant 3 jours ? » — Angle : Pourquoi les autorités conseillent de garder un peu de cash chez soi en cas de panne numérique.<\/p>\n<p><strong>「Angle SEO」<\/strong> Pourquoi faut-il garder de l'argent liquide chez soi en cas de cyberattaque ou de panne numérique ?<\/p>\n<p><strong>Tags<\/strong>: <code>#cyberattaque<\/code>, <code>#argent-liquide<\/code>, <code>#autonomie-72h<\/code>, <code>#securite-civile<\/code>, <code>#prevention<\/code><\/p>\n<hr>\n<h2>Tech, IA &amp; Business Indie<\/h2>\n<p><a id=\"item-tech-ia-business-1\"><\/a><\/p>\n<h3><a href=\"https://simonwillison.net/2026/Dec/25/building-datasette-plugins/\" target=\"_blank\" rel=\"noopener noreferrer\">Création et publication de plugins Datasette par Simon Willison<\/a> ⭐️ 7.0/10<\/h3>\n<p>Simon Willison détaille son processus complet de création et de publication de plugins Datasette, illustré par le plugin datasette-sparklines qui transforme des tableaux JSON en graphiques en ligne. Il s'appuie sur un template cookiecutter, GitHub Actions pour l'automatisation et Claude Code pour l'assistance au développement.<\/p>\n<p>rss · Simon Willison · Dec 25, 11:31<\/p>\n<p><strong>「Pourquoi c'est important」<\/strong> Ce retour d'expérience offre une vue directe sur les workflows de développement modernes combinant des outils open-source établis et des assistants de codage par IA.<\/p>\n<p><strong>「Piste pour un builder」<\/strong> Utiliser ou s'inspirer d'un template cookiecutter combiné à des GitHub Actions pour automatiser de bout en bout la création et le déploiement de vos propres extensions ou micro-SaaS.<\/p>\n<p><strong>Tags<\/strong>: <code>#open-source<\/code>, <code>#dev-tools<\/code>, <code>#python<\/code>, <code>#datasette<\/code><\/p>\n<hr>\n<p><a id=\"item-tech-ia-business-2\"><\/a><\/p>\n<h3><a href=\"https://simonwillison.net/2026/Dec/24/dbshare-town/\" target=\"_blank\" rel=\"noopener noreferrer\">Partage de bases SQLite avec dbshare.town<\/a> ⭐️ 7.0/10<\/h3>\n<p>dbshare.town est un projet d'Alex Garcia présenté dans le cadre du Datasette Advent permettant de publier des bases de données SQLite via le protocole AT de Bluesky. Grâce à cette architecture décentralisée et à l'intégration de Datasette Lite, le service n'a pas besoin d'héberger lui-même les fichiers partagés.<\/p>\n<p>rss · Simon Willison · Dec 24, 22:58<\/p>\n<p><strong>「Pourquoi c'est important」<\/strong> Cette approche illustre l'utilisation pratique des protocoles décentralisés comme l'AT Protocol pour résoudre des problématiques de stockage et de partage de données lourdes sans faire exploser les coûts d'hébergement centralisé.<\/p>\n<p><strong>「Idée pour un builder」<\/strong> Explorez l'utilisation du protocole AT ou de Datasette Lite pour concevoir des outils de partage de données légers et distribués pour vos utilisateurs, réduisant ainsi vos coûts d'infrastructure.<\/p>\n<p><strong>Tags<\/strong>: <code>#sqlite<\/code>, <code>#datasette<\/code>, <code>#open-source<\/code>, <code>#dev-tools<\/code>, <code>#atproto<\/code><\/p>\n<hr>\n<p><a id=\"item-tech-ia-business-3\"><\/a><\/p>\n<h3><a href=\"https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/\" target=\"_blank\" rel=\"noopener noreferrer\">L'application de tâches Things intègre ChatGPT et Claude via MCP<\/a> ⭐️ 7.0/10<\/h3>\n<p>L'application de productivité Things lance en bêta publique le support du Model Context Protocol (MCP) avec la version 3.26. Elle propose deux serveurs : un serveur local sur Mac offrant un accès complet aux données et un serveur cloud pour la création de tâches en mobilité, ce dernier ne pouvant toutefois pas lire les données existantes.<\/p>\n<p>rss · TechCrunch AI · Dec 24, 15:00<\/p>\n<p><strong>「Pourquoi c'est important」<\/strong> Cette intégration illustre la démocratisation du protocole MCP pour transformer les applications de bureau traditionnelles en outils pilotables par des agents IA tiers comme ChatGPT ou Claude.<\/p>\n<p><strong>「Piste pour un builder」<\/strong> Si vous développez un SaaS, l'implémentation d'un serveur MCP local ou cloud peut devenir un différenciateur clé pour permettre à vos utilisateurs d'interagir avec votre produit directement depuis leurs assistants conversationnels favoris.<\/p>\n<p><strong>Tags<\/strong>: <code>#ia<\/code>, <code>#agents<\/code>, <code>#dev-tools<\/code>, <code>#productivity<\/code><\/p>\n<hr>\n<p><a id=\"item-tech-ia-business-4\"><\/a><\/p>\n<h3><a href=\"https://docs.inference.coop/\" target=\"_blank\" rel=\"noopener noreferrer\">Inference Cooperative<\/a> ⭐️ 6.0/10<\/h3>\n<p>Inference Cooperative propose une structure de type coopératif pour aborder la gestion et l'accès aux infrastructures d'inférence en IA. Le projet cherche à offrir une alternative pilotée par ses membres, bien que la question de la possession réelle du matériel et de la dépendance envers des fournisseurs tiers reste soulevée.<\/p>\n<p>hackernews · ntnsndr · Dec 25, 15:49 · <a href=\"https://news.ycombinator.com/item?id=51050669\" target=\"_blank\" rel=\"noopener noreferrer\">Discussion<\/a><\/p>\n<p><strong>「Pourquoi c'est important」<\/strong> Cette initiative explore de nouveaux modèles de gouvernance et de propriété collective pour contrebalancer la centralisation des infrastructures d'IA par les géants technologiques.<\/p>\n<p><strong>「Piste pour un builder」<\/strong> Gardez un œil sur l'émergence de modèles alternatifs de mutualisation du matériel (type OpenRouter décentralisé) qui pourraient à terme offrir de nouvelles options d'inférence aux créateurs de services.<\/p>\n<p><strong>「Ce qu'en dit la communauté」<\/strong> Les utilisateurs débattent de la nature réelle de la coopérative, s'interrogeant sur le fait qu'elle devienne un simple intermédiaire dépendant de fournisseurs externes ou qu'elle intègre à terme un réseau décentralisé de particuliers louant leur propre matériel.<\/p>\n<p><strong>Tags<\/strong>: <code>#open-source<\/code>, <code>#ia<\/code>, <code>#dev-tools<\/code><\/p>\n<hr>"}];
+    const dateListEl = document.getElementById("date-list");
+    const viewEl = document.getElementById("briefing-view");
+
+    function renderBriefing(index) {
+      const item = BRIEFINGS[index];
+      if (!item) {
+        viewEl.innerHTML = '<div class="empty-state">Aucun briefing disponible pour le moment.</div>';
+        return;
+      }
+      document.querySelectorAll(".date-btn").forEach((btn, idx) => {
+        btn.classList.toggle("active", idx === index);
+      });
+      viewEl.innerHTML = `
+        <div class="briefing-header">
+          <h2>${item.date_fr}</h2>
+          <span class="briefing-meta">${item.article_count} article${item.article_count > 1 ? "s" : ""} retenu${item.article_count > 1 ? "s" : ""}</span>
+        </div>
+        <div class="briefing-body">${item.html}</div>
+      `;
+    }
+
+    if (!BRIEFINGS.length) {
+      dateListEl.innerHTML = '<span style="color:#9E9A93;font-size:0.85rem;">Aucune archive</span>';
+      renderBriefing(-1);
+    } else {
+      BRIEFINGS.forEach((item, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "date-btn" + (idx === 0 ? " active" : "");
+        btn.innerHTML = `<span class="d-main">${item.date_short}</span><span class="d-meta">${item.article_count} article${item.article_count > 1 ? "s" : ""}</span>`;
+        btn.addEventListener("click", () => renderBriefing(idx));
+        dateListEl.appendChild(btn);
+      });
+      renderBriefing(0);
+    }
+  </script>
+</body>
+</html>
