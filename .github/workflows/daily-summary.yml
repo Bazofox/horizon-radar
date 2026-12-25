@@ -33,12 +33,30 @@ jobs:
       - name: Prepare GitHub Actions config
         run: cp data/config.github.json data/config.json
 
-      - name: Run Horizon
+      - name: Run Horizon (resilience-fr + tech-ia-business with retry)
         env:
           # Map secrets to environment variables expected by config.json
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           HORIZON_WEBHOOK_URL: ${{ secrets.HORIZON_WEBHOOK_URL }}
-        run: uv run horizon --hours 24
+        run: |
+          set -euo pipefail
+          max_attempts=3
+          attempt=1
+          while [ "$attempt" -le "$max_attempts" ]; do
+            echo "=== Horizon run attempt ${attempt}/${max_attempts} ==="
+            if uv run horizon --hours 36; then
+              echo "Horizon succeeded on attempt ${attempt}."
+              exit 0
+            fi
+            if [ "$attempt" -lt "$max_attempts" ]; then
+              echo "Horizon failed (e.g. transient Gemini 503). Resetting seen.json and retrying in 20s..."
+              rm -f data/seen.json
+              sleep 20
+            fi
+            attempt=$((attempt + 1))
+          done
+          echo "Horizon failed after ${max_attempts} attempts."
+          exit 1
 
       - name: Set current date as environment variable
         run: echo "DATE=$(date +'%Y-%m-%d')" >> $GITHUB_ENV

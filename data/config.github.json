@@ -17,11 +17,11 @@
     "default_profile": "resilience-fr",
     "profile_settings": {
       "resilience-fr": {
-        "threshold": 6.5,
+        "threshold": 5.0,
         "topic_dedup": true
       },
       "tech-ia-business": {
-        "threshold": 7.0,
+        "threshold": 5.5,
         "topic_dedup": true
       }
     }
@@ -33,8 +33,8 @@
     "github": [],
     "hackernews": {
       "enabled": true,
-      "fetch_top_stories": 20,
-      "min_score": 120,
+      "fetch_top_stories": 15,
+      "min_score": 80,
       "profile": "tech-ia-business"
     },
     "rss": [
@@ -143,14 +143,15 @@
     "time_window_hours": 24
   },
   "digest": {
-    "max_items": 20,
+    "max_items": 10,
+    "group_by": "profile",
     "profile_order": [
       "resilience-fr",
       "tech-ia-business"
     ],
     "category_groups": {},
     "default_group": "other",
-    "default_group_limit": null
+    "default_group_limit": 5
   },
   "webhook": {
     "enabled": false
