@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T17:45:22Z",
-  "updatedAtParis": "27/12/2026 18:45",
+  "generatedAt": "2026-12-27T17:54:25Z",
+  "updatedAtParis": "27/12/2026 18:54",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -29,6 +29,69 @@
       "publishedAt": "2026-12-27T16:28:24Z",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
+    },
+    {
+      "id": "pnews-a8dceb2c8d95",
+      "title": "Tragédie au Cameroun : 21 morts dans une bousculade à Yaoundé",
+      "summary": "Un mouvement de foule survenu avant un concert du rappeur Tiakola a fait au moins 21 morts et des dizaines de blessés dans la capitale camerounaise.",
+      "paragraphs": [
+        "Le drame s'est produit à l'entrée de la salle de concert à Yaoundé, où une affluence record s'était pressée pour assister à la prestation de l'artiste français Tiakola. Une pression excessive de la foule a provoqué une bousculade mortelle.",
+        "Le bilan provisoire fait état d'au moins 21 personnes tuées et de 31 blessés, pris en charge en urgence par les services de secours locaux. Les autorités ont ouvert une enquête pour déterminer les exactes conditions de sécurité de l'événement.",
+        "Profondément bouleversé par la tragédie, le chanteur a immédiatement annoncé l'annulation de la suite de sa tournée africaine, exprimant sa douleur et son soutien aux familles des victimes."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.0,
+      "isBreaking": true,
+      "publishedAt": "2026-12-27T17:15:04Z",
+      "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/9ZYgPDgSKfPMhQtA6yZv9hFqVww/0x296:3000x1983/432x243/filters:format(jpg)/2026/12/27/6b30bc4e08145359168334.jpg"
+    },
+    {
+      "id": "pnews-27efa4f483e1",
+      "title": "Alerte cyber maximale en Asie-Pacifique après une attaque sur le secteur des paiements",
+      "summary": "La région termine l'année sous tension après une série de cyberattaques d'envergure, dont une frappe potentiellement assistée par l'intelligence artificielle.",
+      "paragraphs": [
+        "Le secteur financier de la zone Asie-Pacifique fait face à une menace grandissante en cette fin d'année 2026. Une attaque informatique d'un type nouveau, soupçonnée d'impliquer des outils d'intelligence artificielle, a ciblé directement le système des paiements en Chine.",
+        "Cette incursion s'ajoute à une série de violations de données massives qui ont compromis les informations personnelles de millions de citoyens à travers toute la région, provoquant une onde de choc au sein des régulateurs.",
+        "Les experts en cybersécurité appellent à une vigilance accrue, estimant que l'utilisation offensive de l'IA par des groupes malveillants inaugure une nouvelle ère de vulnérabilités pour les infrastructures économiques mondiales."
+      ],
+      "author": "Kate Park",
+      "sourceName": "TechCrunch AI",
+      "sourceShort": "TC",
+      "sourceColor": "#0A9E01",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-27T17:00:00Z",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
+    },
+    {
+      "id": "pnews-9b39df0f8279",
+      "title": "Guerre en Ukraine : Kiev affirme avoir abattu 127 drones russes",
+      "summary": "L'armée de l'air ukrainienne fait face à une nouvelle salve massive de drones explosifs, affirmant en avoir intercepté une grande majorité.",
+      "paragraphs": [
+        "L'intensité des frappes aériennes ne faiblit pas en cette fin d'année. L'armée de l'air ukrainienne a déclaré avoir abattu 127 des 161 drones lancés par la Russie, soulignant que les opérations de défense se poursuivaient activement.",
+        "De son côté, Moscou a affirmé avoir intercepté seize appareils ukrainiens au cours de la même période, illustrant la permanence des échanges de tirs de drones à long rayon d'action.",
+        "Ces attaques continues pèsent lourdement sur les infrastructures critiques ukrainiennes, alors que les deux camps maintiennent une forte pression militaire malgré les conditions hivernales."
+      ],
+      "author": "Rédaction Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T17:51:42Z",
+      "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-kiev-affirme-avoir-abattu-127-des-161-drones-russes-envoyes-dimanche_6825724_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/26/736/0/4418/2209/644/322/60/0/8ae857a_ftp-1-xhs0ls1ursvs-2026-12-26t092111z-1330373642-rc2kfpazbxrb-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
     },
     {
       "id": "pnews-7159ae83f9f0",
@@ -73,6 +136,48 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/VDUpAXUYT35WTha96um-LOyGW7w/0x0:3707x2085/432x243/filters:format(jpg)/2026/12/27/6b3123267d433090688769.jpg"
     },
     {
+      "id": "pnews-bc773dc41f84",
+      "title": "Flambée record du coût de l'assurance dette liée à l'intelligence artificielle",
+      "summary": "Les marchés s'inquiètent de la surchauffe des investissements dans l'IA, faisant bondir les contrats d'échange sur le risque de crédit à des niveaux inédits.",
+      "paragraphs": [
+        "La frénésie financière autour de l'intelligence artificielle commence à montrer des signes de nervosité sur les marchés obligataires. Le coût des couvertures contre le risque de défaut (CDS) pour les acteurs du secteur n'a cessé de croître tout au long de l'année.",
+        "Selon les données du Financial Times, ces indicateurs ont atteint de nouveaux sommets historiques ces dernières semaines, traduisant l'anxiété croissante des investisseurs face à la rentabilité incertaine des infrastructures massives déployées.",
+        "Cette augmentation des primes de risque suggère que le secteur entre dans une phase de maturité financière plus prudente, où la soutenabilité de la dette contractée pour financer les supercalculateurs est désormais scrutée de près."
+      ],
+      "author": "Rédaction Financial Times",
+      "sourceName": "Financial Times",
+      "sourceShort": "FT",
+      "sourceColor": "#B36A42",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T17:00:00Z",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "imageUrl": ""
+    },
+    {
+      "id": "pnews-e329bc62da9e",
+      "title": "Frappes au Liban : le Hezbollah promet de \"dangereuses conséquences\"",
+      "summary": "Après la mort de son chef militaire dans un raid israélien, le mouvement islamiste libanais brandit la menace d'une escalade régionale majeure.",
+      "paragraphs": [
+        "La situation au Proche-Orient demeure extrêmement volatile après de nouvelles frappes aériennes menées par Israël dans l'est du Liban. Ces bombardements font suite à une attaque ciblée qui a coûté la vie au haut commandant militaire Mohammad Ali Sharaf.",
+        "Le Hezbollah a vigoureusement réagi à cette elimination en qualifiant l'acte de provocation majeure et en promettant des représailles aux conséquences graves pour l'ensemble de la stabilité régionale.",
+        "Les diplomaties internationales multiplient les appels au calme pour éviter l'embrasement total, alors que les populations civiles subissent les contrecoups de cette intensification militaire des deux côtés de la frontière."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T16:46:08Z",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/fTtqtzN1kZg6OoZfp8N3Cko5_bQ/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/27/6b311b76a8b70320748855.jpg"
+    },
+    {
       "id": "pnews-cdace73e1683",
       "title": "Yémen : le système de santé de Taëz au bord de l'asphyxie totale",
       "summary": "Isolée par une offensive houthiste, la ville assiégée de Taëz manque cruellement d'anesthésiants et menace de fermer ses blocs opératoires.",
@@ -113,6 +218,27 @@
       "publishedAt": "2026-12-27T15:37:46Z",
       "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
       "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/27/rogers-header.jpg"
+    },
+    {
+      "id": "pnews-3c3fbe90d6e6",
+      "title": "Faible participation à la présidentielle en Serbie après les explosions",
+      "summary": "Les électeurs serbes boudent les urnes pour un scrutin crucial, assombri par la catastrophe industrielle qui a fait vingt morts début décembre.",
+      "paragraphs": [
+        "L'élection présidentielle serbe se déroule dans un climat de forte abstention, constituant un premier test électoral périlleux pour la Liste étudiante désormais majoritaire au Parlement.",
+        "Ce désintérêt des électeurs s'explique en grande partie par le traumatisme et la colère persistants suite aux explosions survenues le 12 décembre dans une usine d'armement, ayant coûté la vie à vingt personnes.",
+        "Le pouvoir en place peine à mobiliser face aux questions insistantes sur la sécurité industrielle et la transparence de l'État, fragilisant un peu plus le paysage politique du pays."
+      ],
+      "author": "FRANCE24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T16:14:53Z",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-en-serbie-faible-participation-%C3%A0-la-pr%C3%A9sidentielle-apr%C3%A8s-les-explosions",
+      "imageUrl": "https://s.france24.com/media/display/46ffa86a-0210-11f2-a799-b345180e84f4/w:1024/p:16x9/capture-469a7717.jpg"
     },
     {
       "id": "pnews-a6c042652c55",
@@ -197,6 +323,48 @@
       "publishedAt": "2026-12-27T13:52:37Z",
       "url": "https://www.bfmtv.com/economie/entreprises/agriculture/bientot-des-camemberts-et-du-brie-americains-le-gouvernement-appelle-a-une-reponse-europeenne-les-agriculteurs-francais-reclament-deja-des-surtaxes_AD-202612270144.html",
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/2NP8taHnHOTWJXghNbLDzM9dcnU=/0x40:768x472/800x0/images/Un-camembert-a-Quimper-le-13-aout-2025-2122422.jpg"
+    },
+    {
+      "id": "pnews-ebe9f4b969ef",
+      "title": "Un \"Milei 2.0\" en Colombie : le président veut tailler dans la bureaucratie",
+      "summary": "Élu avec un programme ultralibéral, le nouveau président colombien annonce une réduction drastique des dépenses publiques grâce au numérique.",
+      "paragraphs": [
+        "Inspiré par les méthodes radicales de Javier Milei en Argentine, le président colombien Abelardo De La Espriella a érigé la lutte contre la bureaucratie en priorité absolue de son mandat.",
+        "L'exécutif prévoit de réduire de 40 % le coût global de l'appareil bureaucratique de l'État, assumant pleinement la suppression de nombreux postes de fonctionnaires au nom de l'efficacité budgétaire.",
+        "Pour opérer cette transformation, le gouvernement compte s'appuyer massivement sur l'intelligence artificielle et l'automatisation des services publics, une approche technologique et politique qui bouscule les équilibres sociaux traditionnels du pays."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T13:20:27Z",
+      "url": "https://www.bfmtv.com/economie/international/un-milei-2-0-en-amerique-latine-le-president-colombien-veut-reduire-de-40-le-cout-de-la-bureaucratie-et-la-transformer-grace-a-l-ia_AV-202612270140.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5t7Ca7wgy1lfU1C3g9oE_ssfqjo=/0x106:2048x1258/800x0/images/Abelardo-de-la-Espriella-est-devenu-ce-vendredi-7-aout-le-nouveau-president-de-la-Colombie-2330083.jpg"
+    },
+    {
+      "id": "pnews-b3d869fb5c2f",
+      "title": "Korean Air absorbe Asiana et intègre le gotha mondial du transport",
+      "summary": "La compagnie sud-coréenne finalise sa fusion stratégique et s'impose durablement parmi les vingt géants mondiaux du secteur aérien.",
+      "paragraphs": [
+        "Le paysage de l'aviation civile asiatique se recompose avec la finalisation du rapprochement entre Korean Air et sa compatriote Asiana, effective depuis le milieu du mois de décembre.",
+        "Grâce à cette acquisition d'envergure, la compagnie nationale intègre le top 20 mondial des transporteurs réguliers en nombre de sièges offerts, consolidant le statut de Séoul comme un hub incontournable.",
+        "Cette concentration des acteurs majeurs intervient dans un contexte de forte reprise du trafic international, permettant au transporteur de renforcer sa compétitivité face aux mastodontes du Golfe et occidentaux."
+      ],
+      "author": "Rédaction Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.1,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T13:00:08Z",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/21/0/0/7467/3733/644/322/60/0/f8f92ae_upload-1-e3i9ftxt20u0-2026-03-31t054122z-1666109634-rc2hfkai4qa7-rtrmadp-3-koreanair-management.JPG"
     },
     {
       "id": "pnews-bda3dfdff5ea",
