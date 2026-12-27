@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T21:59:32Z",
-  "updatedAtParis": "27/12/2026 22:59",
+  "generatedAt": "2026-12-27T22:35:50Z",
+  "updatedAtParis": "27/12/2026 23:35",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -29,48 +29,6 @@
       "publishedAt": "2026-12-27T21:36:21Z",
       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
       "imageUrl": "https://s.france24.com/media/display/a429bfbe-023b-11f2-85e6-dda51d11c6f2/w:1024/p:16x9/DN00015960-VOD-00043865-01.jpg"
-    },
-    {
-      "id": "pnews-5178d7a8904e",
-      "title": "Serbie : le professeur de chimie Radomir Saicic élu président",
-      "summary": "Porté par le mouvement étudiant, le novice en politique Radomir Saicic a largement remporté la présidentielle serbe selon les résultats préliminaires.",
-      "paragraphs": [
-        "C'est un séisme politique en Serbie. Radomir Saicic, professeur de chimie et novice total en politique, a remporté la présidentielle en récoltant plus de 83 % des suffrages selon les données préliminaires communiquées par les observateurs et la Liste étudiante.",
-        "Cette élection, marquée par une participation relativement faible estimée autour de 30 %, couronne la percée fulgurante d'un mouvement citoyen et estudiantin qui contestait l'ordre établi et réclamait un renouvellement profond du personnel politique dans le pays.",
-        "L'arrivée au pouvoir de cette figure atypique pourrait redéfinir les équilibres diplomatiques de la Serbie, tiraillée entre ses aspirations européennes et ses liens historiques traditionnels, ouvrant une période d'incertitude mais aussi d'espoir pour la jeunesse locale."
-      ],
-      "author": "Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-27T21:19:04Z",
-      "url": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/27/516/0/5441/2720/644/322/60/0/d562efc_ftp-1-dg6yb261nafl-afp-e3gn6t3.jpg"
-    },
-    {
-      "id": "pnews-9f92ca6717ab",
-      "title": "Funérailles d'un haut responsable du Hezbollah suite à une frappe israélienne",
-      "summary": "Les funérailles du commandant militaire du Hezbollah interviennent après une frappe aérienne majeure menée par Israël au sud de Beyrouth.",
-      "paragraphs": [
-        "Les obsèques du haut responsable militaire du Hezbollah, tué lors d'une frappe aérienne israélienne au sud de Beyrouth, se déroulent dans un climat de forte tension. Cet événement marque l'une des actions militaires les plus significatives menées par Israël dans la région depuis l'arrivée au pouvoir du Premier ministre Gadi Eisenkot au début du mois.",
-        "Le mouvement islamiste libanais a qualifié cette élimination de tournant majeur et a promis de lourdes représailles, faisant craindre une escalade régionale incontrôlable. Des milliers de sympathisants se sont rassemblés pour un cortège funèbre aux accents de défi, illustrant la radicalisation des postures de part et d'autre de la frontière.",
-        "Cette frappe intervient dans un contexte de bombardements répétés dans l'est du Liban et à Gaza, soulignant l'impasse persistante des efforts diplomatiques internationaux. Les observateurs craignent que ces développements ne réduisent à néant les fragiles perspectives de cessez-le-feu dans la zone."
-      ],
-      "author": "Rédaction BBC World",
-      "sourceName": "BBC World",
-      "sourceShort": "BBC",
-      "sourceColor": "#991B1B",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-27T16:28:24Z",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
     },
     {
       "id": "pnews-a8dceb2c8d95",
@@ -115,6 +73,48 @@
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
     },
     {
+      "id": "pnews-9c96e181c491",
+      "title": "Donald Trump met en garde contre un projet de loi sur les puces électroniques",
+      "summary": "Le président américain aurait averti les républicains qu'un contrôle accru sur les exportations de semi-conducteurs risquerait de précipiter un conflit mondial.",
+      "paragraphs": [
+        "Les tensions géotechnologiques s'invitent au sommet de l'État américain. Selon des informations récentes, un message transmis au nom de Donald Trump a mis en garde les élus républicains du Congrès.",
+        "Le texte affirme qu'une législation restrictive sur l'exportation des semi-conducteurs pourrait rendre une attaque contre Taïwan « inévitable » et conduire à des conséquences dramatiques à l'échelle globale.",
+        "Ce dossier illustre la centralité absolue des puces électroniques dans l'équilibre géopolitique mondial, entre impératifs de sécurité nationale et dépendance technologique."
+      ],
+      "author": "Anthony Ha",
+      "sourceName": "TechCrunch AI",
+      "sourceShort": "TC",
+      "sourceColor": "#0A9E01",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 9.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T22:15:00Z",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
+    },
+    {
+      "id": "pnews-5178d7a8904e",
+      "title": "Serbie : le candidat de la Liste étudiante élu président",
+      "summary": "Le professeur de chimie Radomir Saičić l'emporte largement lors d'un scrutin marqué par une participation modeste.",
+      "paragraphs": [
+        "C'est un séisme politique en Serbie. Radomir Saičić, professeur de chimie et novice en politique soutenu par le mouvement étudiant, a remporté l'élection présidentielle avec une écrasante majorité selon les premiers résultats préliminaires.",
+        "Le scrutin a toutefois été caractérisé par une participation relativement faible, estimée aux alentours de 30 à 33 % selon les instituts de sondage et les observateurs locaux.",
+        "Cette victoire marque un tournant pour l'opposition et la jeunesse serbe, qui incarnent désormais un nouvel espoir de transition politique après des semaines de mobilisation."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T21:19:04Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/27/516/0/5441/2720/644/322/60/0/d562efc_ftp-1-dg6yb261nafl-afp-e3gn6t3.jpg"
+    },
+    {
       "id": "pnews-e06785b0b408",
       "title": "Guerre en Ukraine : frappe russe en plein jour sur Kiev, au moins un mort",
       "summary": "Une frappe aérienne a coûté la vie à une personne dans la capitale ukrainienne, tandis que Kiev riposte contre une usine militaire russe.",
@@ -137,24 +137,108 @@
     },
     {
       "id": "pnews-6d182869b85a",
-      "title": "Finlande : l'engin aérien intercepté était bien un missile russe Kh-101",
-      "summary": "L'enquête technique confirme qu'un missile de croisière russe chargé d'explosifs a violé l'espace aérien finlandais avant d'être abattu.",
+      "title": "Finlande : l'engin aérien abattu est bien un missile russe Kh-101",
+      "summary": "L'enquête technique confirme qu'un missile de croisière russe est bien entré dans l'espace aérien finlandais le 23 décembre avant d'être intercepté.",
       "paragraphs": [
-        "L'analyse technique menée par les autorités finlandaises a levé le doute : l'engin volant intercepté le 23 décembre dernier au-dessus du pays est bel et bien un missile de croisière russe de type Kh-101, doté d'une charge explosive.",
-        "Le projectile avait pénétré l'espace aérien national en provenance de la Russie et avait été pris en chasse pendant trente-cinq minutes par des chasseurs F/A-18 Hornet de l'armée de l'air finlandaise, avant d'être neutralisé dans le centre du pays, à Pyhäjärvi.",
-        "Les enquêteurs s'efforcent désormais de déterminer avec precision la trajectoire exacte, la destination finale visée par cet armement ainsi que le contexte opérationnel de cette intrusion critique aux portes de l'Union européenne."
+        "Les autorités finlandaises ont officialisé les conclusions de l'enquête technique concernant l'incident survenu le 23 décembre dernier. L'engin abattu est un missile de croisière russe de type Kh-101.",
+        "Le projectile, chargé d'explosifs, avait pénétré l'espace aérien national et été pisté durant trente-cinq minutes par des chasseurs F/A-18 avant d'être neutralisé au-dessus de Pyhäjärvi.",
+        "Les experts poursuivent leurs investigations afin de déterminer avec précision la trajectoire initiale, la destination visée et la charge exacte transportée par l'armement."
       ],
-      "author": "Le Monde / Franceinfo",
+      "author": "Rédaction Le Monde International",
       "sourceName": "Le Monde International",
       "sourceShort": "LMI",
       "sourceColor": "#334155",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.0,
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.1,
       "isBreaking": false,
       "publishedAt": "2026-12-27T19:48:54Z",
       "url": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html",
       "imageUrl": "https://img.lemde.fr/2026/12/25/125/0/1200/600/644/322/60/0/8d377d7_ftp-1-wbx2nhqxembx-afp-e3eb8jj.jpg"
+    },
+    {
+      "id": "pnews-7006396d00e8",
+      "title": "La Grande-Motte : une fillette de 7 ans décède après une chute de manège",
+      "summary": "Un dramatique accident s'est produit dans la station balnéaire lors des animations de Noël, entraînant le placement en garde à vue des responsables.",
+      "paragraphs": [
+        "Une vive émotion secoue la commune de La Grande-Motte après la mort tragique d'une fillette de 7 ans, survenue ce dimanche à la suite d'une chute accidentelle depuis un manège en fonctionnement.",
+        "L'enfant, originaire de la région, a chuté sur les rails alors qu'elle était accompagnée de ses grands-parents. Le maire de la ville a fait part d'une commune « sous le choc » face à ce drame.",
+        "La personne chargée de la sécurité ainsi que le propriétaire de l'attraction ont été placés en garde à vue afin de déterminer les circonstances exactes de l'accident et d'éventuelles failles."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T19:31:20Z",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/fAKUy62KTqMCg5Ntyvqcmv_z1KU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/27/6b3163a792647332370607.jpg"
+    },
+    {
+      "id": "pnews-8e170930ce66",
+      "title": "Google renforce les barrières de sécurité de son IA Gemini",
+      "summary": "L'entreprise ajuste ses modèles pour empêcher toute compromission potentielle en matière de cryptographie et de cybersécurité.",
+      "paragraphs": [
+        "Face aux risques de détournement des intelligences artificielles génératives, Google a annoncé l'intégration de nouvelles barrières de sécurité au sein de son modèle Gemini.",
+        "L'objectif est d'empêcher l'outil de fournir des recommandations ou des codes susceptibles d'affaiblir les protocoles de chiffrement et la sécurité informatique des infrastructures.",
+        "Cet arbitrage met en lumière le dilemme permanent auquel font face les géants de la tech : équilibrer l'ouverture et les capacités de leurs modèles tout en prévenant les usages malveillants."
+      ],
+      "author": "Anthony Ha",
+      "sourceName": "TechCrunch AI",
+      "sourceShort": "TC",
+      "sourceColor": "#0A9E01",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T19:32:22Z",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+    },
+    {
+      "id": "pnews-9f92ca6717ab",
+      "title": "Funérailles d'un haut responsable du Hezbollah suite à une frappe israélienne",
+      "summary": "Les funérailles du commandant militaire du Hezbollah interviennent après une frappe aérienne majeure menée par Israël au sud de Beyrouth.",
+      "paragraphs": [
+        "Les obsèques du haut responsable militaire du Hezbollah, tué lors d'une frappe aérienne israélienne au sud de Beyrouth, se déroulent dans un climat de forte tension. Cet événement marque l'une des actions militaires les plus significatives menées par Israël dans la région depuis l'arrivée au pouvoir du Premier ministre Gadi Eisenkot au début du mois.",
+        "Le mouvement islamiste libanais a qualifié cette élimination de tournant majeur et a promis de lourdes représailles, faisant craindre une escalade régionale incontrôlable. Des milliers de sympathisants se sont rassemblés pour un cortège funèbre aux accents de défi, illustrant la radicalisation des postures de part et d'autre de la frontière.",
+        "Cette frappe intervient dans un contexte de bombardements répétés dans l'est du Liban et à Gaza, soulignant l'impasse persistante des efforts diplomatiques internationaux. Les observateurs craignent que ces développements ne réduisent à néant les fragiles perspectives de cessez-le-feu dans la zone."
+      ],
+      "author": "Rédaction BBC World",
+      "sourceName": "BBC World",
+      "sourceShort": "BBC",
+      "sourceColor": "#991B1B",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-27T16:28:24Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
+    },
+    {
+      "id": "pnews-5698647511fb",
+      "title": "Le BHV Marais ferme définitivement ses portes après 170 ans d'histoire",
+      "summary": "Le grand magasin parisien s'apprête à être liquidé après l'échec des projets de reprise, marquant la fin d'une époque pour le commerce de détail.",
+      "paragraphs": [
+        "C'est une page majeure du commerce parisien qui se tourne. Le Bazar de l'Hôtel de Ville (BHV), fondé en 1856 rue de Rivoli, a officiellement baissé ses rideaux ce dimanche à 19 heures, tout comme son antenne de Parly 2.",
+        "Faute de repreneur dont le projet aurait été jugé viable par les autorités et les repreneurs potentiels, le vénérable établissement se dirige tout droit vers une liquidation judiciaire.",
+        "Cette fermeture s'ajoute à la liste des difficultés traversées par le secteur de la grande distribution physique face aux mutations du commerce moderne et à la contraction du pouvoir d'achat."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 9.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T18:02:57Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/une-partie-de-la-france-s-en-va-apres-170-ans-d-existence-le-bhv-marais-a-officiellement-ferme-ses-portes-et-attend-sa-liquidation-judiciaire_AD-202612270212.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/YEzZbj9lQcVgBnJy0Nmd62PZgM8=/0x39:768x471/800x0/images/Le-batiment-du-BHV-Marais-le-26-decembre-2026-a-Paris-la-veille-de-sa-fermeture-definitive-2407631.jpg"
     },
     {
       "id": "pnews-4406c13cc805",
@@ -220,6 +304,48 @@
       "imageUrl": "https://img.lemde.fr/2026/12/26/736/0/4418/2209/644/322/60/0/8ae857a_ftp-1-xhs0ls1ursvs-2026-12-26t092111z-1330373642-rc2kfpazbxrb-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
     },
     {
+      "id": "pnews-17dff907e4df",
+      "title": "Accès au Rasonque : une patiente lance une cagnotte face à l'urgence de son cancer",
+      "summary": "Atteinte d'un cancer du pancréas, une habitante de la Drôme se mobilise pour obtenir un traitement innovant en attendant l'avis de la Haute Autorité de santé.",
+      "paragraphs": [
+        "Face à la maladie, le temps est un facteur critique. Sarah, une Drômoise de 40 ans, a ouvert une cagnotte solidaire pour financer l'accès au Rasonque, un traitement anticancéreux encore non disponible en France.",
+        "Alors que la Haute Autorité de santé doit rendre son avis officiel sur le dossier ces prochains jours, la patiente et ses proches rappellent que chaque semaine d'attente pèse lourdement sur ses chances.",
+        "Cette démarche met en lumière les difficultés d'accès rapide aux thérapies innovantes pour les malades du cancer en l'absence de validation réglementaire immédiate sur le territoire national."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T17:22:49Z",
+      "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/chaque-jour-compte-contre-son-cancer-du-pancreas-sarah-lance-une-cagnotte-pour-obtenir-le-rasonque-3472148.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/Nk5l0rdJ6P9esOCbuKug500kQx4/432x243/filters:format(jpg)/2026/12/27/6b314968ec746293844713.png"
+    },
+    {
+      "id": "pnews-7159ae83f9f0",
+      "title": "Vodafone victime d'une fuite de données bancaires au Royaume-Uni",
+      "summary": "L'opérateur télécoms confirme qu'un incident de sécurité a exposé des informations personnelles et bancaires de milliers de clients.",
+      "paragraphs": [
+        "La sécurité des données personnelles est de nouveau mise à l'épreuve au Royaume-Uni. L'opérateur Vodafone a confirmé qu'un incident informatique a compromis les informations de moins de 25 000 abonnés.",
+        "Les données exposées incluent des coordonnées personnelles, des détails de comptes bancaires ainsi que des informations partielles sur les cartes de paiement utilisées par les clients concernés.",
+        "Les équipes de cybersécurité de l'entreprise mènent des investigations approfondies pour notifier les personnes touchées et renforcer la protection des infrastructures internes."
+      ],
+      "author": "Lawrence Abrams",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T16:40:59Z",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg"
+    },
+    {
       "id": "pnews-beaa639084aa",
       "title": "Mistral AI victime d'une cyberattaque avec intrusion dans ses espaces de travail",
       "summary": "La pépite française de l'intelligence artificielle a révélé avoir subi une cyberattaque en novembre, touchant certains de ses environnements de travail.",
@@ -239,27 +365,6 @@
       "publishedAt": "2026-12-27T17:10:16Z",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/dHYrggyFaX1bWOcxgzM3swNOhsk/0x470:4516x3011/432x243/filters:format(jpg)/2026/12/27/6b31449b64115744204363.jpg"
-    },
-    {
-      "id": "pnews-7159ae83f9f0",
-      "title": "Une violation de données chez Vodafone expose des clients bancaires au Royaume-Uni",
-      "summary": "Un incident de sécurité chez l'opérateur Vodafone a compromis les informations personnelles et bancaires de près de 25 000 clients britanniques.",
-      "paragraphs": [
-        "L'opérateur de télécommunications Vodafone a confirmé qu'une faille de sécurité au sein de ses systèmes avait permis à des individus malveillants d'accéder à des données sensibles. L'incident touche un peu moins de 25 000 abonnés au Royaume-Uni.",
-        "Les informations compromises incluent des données personnelles d'identification, des coordonnées bancaires ainsi que des fragments de numéros de cartes de paiement. L'entreprise a assuré avoir colmaté la brèche et prévenu l'ensemble des clients concernés pour leur recommander la plus grande vigilance.",
-        "Cet épisode relance le débat sur la protection des données personnelles par les grands opérateurs de télécommunications, cibles régulières de campagnes d'extorsion et de vols massifs d'informations à l'échelle européenne."
-      ],
-      "author": "Lawrence Abrams",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T16:40:59Z",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg"
     },
     {
       "id": "pnews-01d665965c8d",
@@ -389,12 +494,12 @@
     },
     {
       "id": "pnews-a6c042652c55",
-      "title": "Face aux cyberattaques, la BCE conseille de garder du cash chez soi",
-      "summary": "La Banque centrale européenne recommande aux ménages de conserver entre 70 et 100 euros en espèces pour parer à une panne bancaire informatique.",
+      "title": "La BCE conseille de conserver du cash face à la menace des cyberattaques",
+      "summary": "Face à la recrudescence des attaques informatiques ciblant les infrastructures bancaires, la Banque centrale européenne recommande d'avoir des liquidités chez soi.",
       "paragraphs": [
-        "Dans un contexte marqué par la recrudescence des cyberattaques ciblant les infrastructures critiques, la Banque centrale européenne (BCE) adopte une position pragmatique. Elle conseille désormais à chaque foyer de conserver entre 70 et 100 euros en espèces afin de faire face à une éventuelle interruption prolongée des systèmes de paiement bancaires.",
-        "Cette recommandation souligne la vulnérabilité croissante des réseaux numériques financiers face aux groupes de pirates informatiques et aux tensions géopolitiques. Elle constitue également un camouflet pour la tendance globale au tout-numérique et au déclin du cash dans la zone euro.",
-        "Les autorités financières insistent sur le fait qu'il ne s'agit pas de promouvoir la thésaurisation, mais d'assurer une résilience minimale des citoyens en cas de panne majeure des réseaux de cartes bancaires et des distributeurs automatiques."
+        "La Banque centrale européenne (BCE) adopte une position prudente et recommande aux citoyens de conserver entre 70 et 100 euros en espèces par personne au sein de leur foyer.",
+        "Cette consigne intervient dans un contexte de multiplication des cyberattaques sophistiquées qui font craindre des pannes généralisées ou des blocages temporaires des réseaux de paiement numérique.",
+        "Si l'usage du paiement électronique ne cesse de progresser, cet avertissement souligne la vulnérabilité persistante des infrastructures financières face aux risques cyber."
       ],
       "author": "Rédaction BFM Business",
       "sourceName": "BFM Business",
@@ -682,6 +787,27 @@
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/pMB97h24-zKHrMTVDcCZTyDNz_s=/0x0:1280x720/800x0/images/La-Bulgarie-championne-de-la-Bourse-en-2026-2407579.jpg"
     },
     {
+      "id": "pnews-961650fe6aaa",
+      "title": "Astronomie : observation des météores des Géminides en cascade",
+      "summary": "La NASA met en avant le spectacle cosmique des Géminides immortalisé au-dessus d'une cascade asiatique.",
+      "paragraphs": [
+        "L'actualité scientifique de ce fin de mois met à l'honneur l'observation astronomique avec une image spectaculaire partagée par l'agence spatiale américaine dans le cadre de son programme quotidien.",
+        "Le cliché immortalise le passage de météores de l'essaim des Géminides illuminant le ciel nocturne au-dessus de paysages naturels reculés.",
+        "Ces observations rappellent l'importance de la recherche spatiale et de la vulgarisation scientifique pour documenter les grands rendez-vous cosmiques réguliers."
+      ],
+      "author": "Rédaction NASA Breaking News",
+      "sourceName": "NASA Breaking News",
+      "sourceShort": "NAS",
+      "sourceColor": "#1D4ED8",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T05:05:00Z",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip"
+    },
+    {
       "id": "pnews-ada30f1d438a",
       "title": "Cyberattaque par IA : le système de santé Orlando Health touché",
       "summary": "Un groupe de pirates a eu recours à des outils d'intelligence artificielle sophistiqués pour paralyser les infrastructures médicales.",
@@ -725,6 +851,232 @@
     }
   ],
   "briefings": [
+    {
+      "id": "2026-12-27-evening",
+      "date": "2026-12-27",
+      "slot": "evening",
+      "slotLabel": "Bilan du Soir",
+      "generatedAt": "2026-12-27T22:35:50Z",
+      "generatedAtParis": "27/12/2026 23:35",
+      "headline": "Bilan du Soir : fermeture historique du BHV Marais, tensions géopolitiques accrues et cybermenaces",
+      "highlights": [
+        "Le grand magasin parisien BHV Marais ferme définitivement ses portes après 170 ans d'histoire.",
+        "La BCE recommande de conserver des liquidités face aux menaces croissantes de cyberattaques.",
+        "La transition numérique et les tensions internationales marquent la fin de l'année 2026."
+      ],
+      "articles": [
+        {
+          "id": "pnews-5698647511fb",
+          "title": "Le BHV Marais ferme définitivement ses portes après 170 ans d'histoire",
+          "summary": "Le grand magasin parisien s'apprête à être liquidé après l'échec des projets de reprise, marquant la fin d'une époque pour le commerce de détail.",
+          "paragraphs": [
+            "C'est une page majeure du commerce parisien qui se tourne. Le Bazar de l'Hôtel de Ville (BHV), fondé en 1856 rue de Rivoli, a officiellement baissé ses rideaux ce dimanche à 19 heures, tout comme son antenne de Parly 2.",
+            "Faute de repreneur dont le projet aurait été jugé viable par les autorités et les repreneurs potentiels, le vénérable établissement se dirige tout droit vers une liquidation judiciaire.",
+            "Cette fermeture s'ajoute à la liste des difficultés traversées par le secteur de la grande distribution physique face aux mutations du commerce moderne et à la contraction du pouvoir d'achat."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 9.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-27T18:02:57Z",
+          "url": "https://www.bfmtv.com/economie/entreprises/une-partie-de-la-france-s-en-va-apres-170-ans-d-existence-le-bhv-marais-a-officiellement-ferme-ses-portes-et-attend-sa-liquidation-judiciaire_AD-202612270212.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/YEzZbj9lQcVgBnJy0Nmd62PZgM8=/0x39:768x471/800x0/images/Le-batiment-du-BHV-Marais-le-26-decembre-2026-a-Paris-la-veille-de-sa-fermeture-definitive-2407631.jpg"
+        },
+        {
+          "id": "pnews-a6c042652c55",
+          "title": "La BCE conseille de conserver du cash face à la menace des cyberattaques",
+          "summary": "Face à la recrudescence des attaques informatiques ciblant les infrastructures bancaires, la Banque centrale européenne recommande d'avoir des liquidités chez soi.",
+          "paragraphs": [
+            "La Banque centrale européenne (BCE) adopte une position prudente et recommande aux citoyens de conserver entre 70 et 100 euros en espèces par personne au sein de leur foyer.",
+            "Cette consigne intervient dans un contexte de multiplication des cyberattaques sophistiquées qui font craindre des pannes généralisées ou des blocages temporaires des réseaux de paiement numérique.",
+            "Si l'usage du paiement électronique ne cesse de progresser, cet avertissement souligne la vulnérabilité persistante des infrastructures financières face aux risques cyber."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-27T15:01:52Z",
+          "url": "https://www.bfmtv.com/economie/economie-social/france/la-bce-conseille-de-garder-70-a-100-euros-en-especes-par-personne-dans-un-foyer-les-cyberattaques-a-repetition-pourraient-finalement-enrayer-le-declin-du-cash_AD-202612270156.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/h-hPNPLOn2TaKWwye-HPVpVxkeE=/0x53:2048x1205/800x0/images/Une-liasse-de-billets-de-banque-especes-cash-2380644.jpg"
+        },
+        {
+          "id": "pnews-9c96e181c491",
+          "title": "Donald Trump met en garde contre un projet de loi sur les puces électroniques",
+          "summary": "Le président américain aurait averti les républicains qu'un contrôle accru sur les exportations de semi-conducteurs risquerait de précipiter un conflit mondial.",
+          "paragraphs": [
+            "Les tensions géotechnologiques s'invitent au sommet de l'État américain. Selon des informations récentes, un message transmis au nom de Donald Trump a mis en garde les élus républicains du Congrès.",
+            "Le texte affirme qu'une législation restrictive sur l'exportation des semi-conducteurs pourrait rendre une attaque contre Taïwan « inévitable » et conduire à des conséquences dramatiques à l'échelle globale.",
+            "Ce dossier illustre la centralité absolue des puces électroniques dans l'équilibre géopolitique mondial, entre impératifs de sécurité nationale et dépendance technologique."
+          ],
+          "author": "Anthony Ha",
+          "sourceName": "TechCrunch AI",
+          "sourceShort": "TC",
+          "sourceColor": "#0A9E01",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 9.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-27T22:15:00Z",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
+        },
+        {
+          "id": "pnews-8e170930ce66",
+          "title": "Google renforce les barrières de sécurité de son IA Gemini",
+          "summary": "L'entreprise ajuste ses modèles pour empêcher toute compromission potentielle en matière de cryptographie et de cybersécurité.",
+          "paragraphs": [
+            "Face aux risques de détournement des intelligences artificielles génératives, Google a annoncé l'intégration de nouvelles barrières de sécurité au sein de son modèle Gemini.",
+            "L'objectif est d'empêcher l'outil de fournir des recommandations ou des codes susceptibles d'affaiblir les protocoles de chiffrement et la sécurité informatique des infrastructures.",
+            "Cet arbitrage met en lumière le dilemme permanent auquel font face les géants de la tech : équilibrer l'ouverture et les capacités de leurs modèles tout en prévenant les usages malveillants."
+          ],
+          "author": "Anthony Ha",
+          "sourceName": "TechCrunch AI",
+          "sourceShort": "TC",
+          "sourceColor": "#0A9E01",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.4,
+          "isBreaking": false,
+          "publishedAt": "2026-12-27T19:32:22Z",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+        },
+        {
+          "id": "pnews-6d182869b85a",
+          "title": "Finlande : l'engin aérien abattu est bien un missile russe Kh-101",
+          "summary": "L'enquête technique confirme qu'un missile de croisière russe est bien entré dans l'espace aérien finlandais le 23 décembre avant d'être intercepté.",
+          "paragraphs": [
+            "Les autorités finlandaises ont officialisé les conclusions de l'enquête technique concernant l'incident survenu le 23 décembre dernier. L'engin abattu est un missile de croisière russe de type Kh-101.",
+            "Le projectile, chargé d'explosifs, avait pénétré l'espace aérien national et été pisté durant trente-cinq minutes par des chasseurs F/A-18 avant d'être neutralisé au-dessus de Pyhäjärvi.",
+            "Les experts poursuivent leurs investigations afin de déterminer avec précision la trajectoire initiale, la destination visée et la charge exacte transportée par l'armement."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 9.1,
+          "isBreaking": false,
+          "publishedAt": "2026-12-27T19:48:54Z",
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/25/125/0/1200/600/644/322/60/0/8d377d7_ftp-1-wbx2nhqxembx-afp-e3eb8jj.jpg"
+        },
+        {
+          "id": "pnews-5178d7a8904e",
+          "title": "Serbie : le candidat de la Liste étudiante élu président",
+          "summary": "Le professeur de chimie Radomir Saičić l'emporte largement lors d'un scrutin marqué par une participation modeste.",
+          "paragraphs": [
+            "C'est un séisme politique en Serbie. Radomir Saičić, professeur de chimie et novice en politique soutenu par le mouvement étudiant, a remporté l'élection présidentielle avec une écrasante majorité selon les premiers résultats préliminaires.",
+            "Le scrutin a toutefois été caractérisé par une participation relativement faible, estimée aux alentours de 30 à 33 % selon les instituts de sondage et les observateurs locaux.",
+            "Cette victoire marque un tournant pour l'opposition et la jeunesse serbe, qui incarnent désormais un nouvel espoir de transition politique après des semaines de mobilisation."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-27T21:19:04Z",
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/27/516/0/5441/2720/644/322/60/0/d562efc_ftp-1-dg6yb261nafl-afp-e3gn6t3.jpg"
+        },
+        {
+          "id": "pnews-7006396d00e8",
+          "title": "La Grande-Motte : une fillette de 7 ans décède après une chute de manège",
+          "summary": "Un dramatique accident s'est produit dans la station balnéaire lors des animations de Noël, entraînant le placement en garde à vue des responsables.",
+          "paragraphs": [
+            "Une vive émotion secoue la commune de La Grande-Motte après la mort tragique d'une fillette de 7 ans, survenue ce dimanche à la suite d'une chute accidentelle depuis un manège en fonctionnement.",
+            "L'enfant, originaire de la région, a chuté sur les rails alors qu'elle était accompagnée de ses grands-parents. Le maire de la ville a fait part d'une commune « sous le choc » face à ce drame.",
+            "La personne chargée de la sécurité ainsi que le propriétaire de l'attraction ont été placés en garde à vue afin de déterminer les circonstances exactes de l'accident et d'éventuelles failles."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.7,
+          "isBreaking": false,
+          "publishedAt": "2026-12-27T19:31:20Z",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/fAKUy62KTqMCg5Ntyvqcmv_z1KU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/27/6b3163a792647332370607.jpg"
+        },
+        {
+          "id": "pnews-17dff907e4df",
+          "title": "Accès au Rasonque : une patiente lance une cagnotte face à l'urgence de son cancer",
+          "summary": "Atteinte d'un cancer du pancréas, une habitante de la Drôme se mobilise pour obtenir un traitement innovant en attendant l'avis de la Haute Autorité de santé.",
+          "paragraphs": [
+            "Face à la maladie, le temps est un facteur critique. Sarah, une Drômoise de 40 ans, a ouvert une cagnotte solidaire pour financer l'accès au Rasonque, un traitement anticancéreux encore non disponible en France.",
+            "Alors que la Haute Autorité de santé doit rendre son avis officiel sur le dossier ces prochains jours, la patiente et ses proches rappellent que chaque semaine d'attente pèse lourdement sur ses chances.",
+            "Cette démarche met en lumière les difficultés d'accès rapide aux thérapies innovantes pour les malades du cancer en l'absence de validation réglementaire immédiate sur le territoire national."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-27T17:22:49Z",
+          "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/chaque-jour-compte-contre-son-cancer-du-pancreas-sarah-lance-une-cagnotte-pour-obtenir-le-rasonque-3472148.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/Nk5l0rdJ6P9esOCbuKug500kQx4/432x243/filters:format(jpg)/2026/12/27/6b314968ec746293844713.png"
+        },
+        {
+          "id": "pnews-7159ae83f9f0",
+          "title": "Vodafone victime d'une fuite de données bancaires au Royaume-Uni",
+          "summary": "L'opérateur télécoms confirme qu'un incident de sécurité a exposé des informations personnelles et bancaires de milliers de clients.",
+          "paragraphs": [
+            "La sécurité des données personnelles est de nouveau mise à l'épreuve au Royaume-Uni. L'opérateur Vodafone a confirmé qu'un incident informatique a compromis les informations de moins de 25 000 abonnés.",
+            "Les données exposées incluent des coordonnées personnelles, des détails de comptes bancaires ainsi que des informations partielles sur les cartes de paiement utilisées par les clients concernés.",
+            "Les équipes de cybersécurité de l'entreprise mènent des investigations approfondies pour notifier les personnes touchées et renforcer la protection des infrastructures internes."
+          ],
+          "author": "Lawrence Abrams",
+          "sourceName": "BleepingComputer",
+          "sourceShort": "BC",
+          "sourceColor": "#475569",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.6,
+          "isBreaking": false,
+          "publishedAt": "2026-12-27T16:40:59Z",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+          "imageUrl": "https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg"
+        },
+        {
+          "id": "pnews-961650fe6aaa",
+          "title": "Astronomie : observation des météores des Géminides en cascade",
+          "summary": "La NASA met en avant le spectacle cosmique des Géminides immortalisé au-dessus d'une cascade asiatique.",
+          "paragraphs": [
+            "L'actualité scientifique de ce fin de mois met à l'honneur l'observation astronomique avec une image spectaculaire partagée par l'agence spatiale américaine dans le cadre de son programme quotidien.",
+            "Le cliché immortalise le passage de météores de l'essaim des Géminides illuminant le ciel nocturne au-dessus de paysages naturels reculés.",
+            "Ces observations rappellent l'importance de la recherche spatiale et de la vulgarisation scientifique pour documenter les grands rendez-vous cosmiques réguliers."
+          ],
+          "author": "Rédaction NASA Breaking News",
+          "sourceName": "NASA Breaking News",
+          "sourceShort": "NAS",
+          "sourceColor": "#1D4ED8",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 7.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-27T05:05:00Z",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip"
+        }
+      ]
+    },
     {
       "id": "2026-12-27-midday",
       "date": "2026-12-27",
