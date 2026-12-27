@@ -1,0 +1,218 @@
+{
+  "pillars": {
+    "ia-tech": "IA & Tech",
+    "economie": "Économie & Marchés",
+    "geopolitique": "Géopolitique & Conflits",
+    "france": "France & Décisions",
+    "sciences-cyber": "Sciences, Espace & Cyber"
+  },
+  "sources": [
+    {
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "sourceName": "TechCrunch AI",
+      "sourceShort": "TC",
+      "sourceColor": "#0A9E01",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "language": "en"
+    },
+    {
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "language": "en"
+    },
+    {
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "sourceName": "Ars Technica",
+      "sourceShort": "ARS",
+      "sourceColor": "#D94E1F",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "language": "en"
+    },
+    {
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "sourceName": "OpenAI News",
+      "sourceShort": "OAI",
+      "sourceColor": "#10A37F",
+      "url": "https://openai.com/news/rss.xml",
+      "language": "en"
+    },
+    {
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "sourceName": "Hugging Face Blog",
+      "sourceShort": "HF",
+      "sourceColor": "#D99B52",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "language": "en"
+    },
+    {
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "sourceName": "Hacker News",
+      "sourceShort": "HN",
+      "sourceColor": "#E05A2B",
+      "url": "https://hnrss.org/frontpage",
+      "language": "en"
+    },
+    {
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "sourceName": "CNBC World",
+      "sourceShort": "CNB",
+      "sourceColor": "#1B5E9E",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362",
+      "language": "en"
+    },
+    {
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "sourceName": "Financial Times",
+      "sourceShort": "FT",
+      "sourceColor": "#B36A42",
+      "url": "https://www.ft.com/markets?format=rss",
+      "language": "en"
+    },
+    {
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "url": "https://www.lemonde.fr/economie/rss_full.xml",
+      "language": "fr"
+    },
+    {
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "url": "https://www.bfmtv.com/rss/economie/",
+      "language": "fr"
+    },
+    {
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "sourceName": "Cointelegraph",
+      "sourceShort": "CT",
+      "sourceColor": "#B8860B",
+      "url": "https://cointelegraph.com/rss",
+      "language": "en"
+    },
+    {
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "sourceName": "BBC World",
+      "sourceShort": "BBC",
+      "sourceColor": "#991B1B",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "language": "en"
+    },
+    {
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "url": "https://www.france24.com/fr/rss",
+      "language": "fr"
+    },
+    {
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "url": "https://www.lemonde.fr/international/rss_full.xml",
+      "language": "fr"
+    },
+    {
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "sourceName": "Al Jazeera",
+      "sourceShort": "AJ",
+      "sourceColor": "#A16207",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "language": "en"
+    },
+    {
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "url": "https://www.francetvinfo.fr/titres.rss",
+      "language": "fr"
+    },
+    {
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "url": "https://www.lemonde.fr/rss/une.xml",
+      "language": "fr"
+    },
+    {
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "sourceName": "Franceinfo Politique",
+      "sourceShort": "FIP",
+      "sourceColor": "#B45309",
+      "url": "https://www.francetvinfo.fr/politique.rss",
+      "language": "fr"
+    },
+    {
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "sourceName": "SpaceNews",
+      "sourceShort": "SN",
+      "sourceColor": "#3B5998",
+      "url": "https://spacenews.com/feed/",
+      "language": "en"
+    },
+    {
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "sourceName": "NASA Breaking News",
+      "sourceShort": "NAS",
+      "sourceColor": "#1D4ED8",
+      "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "language": "en"
+    },
+    {
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "language": "en"
+    },
+    {
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "sourceName": "CERT-FR",
+      "sourceShort": "CRT",
+      "sourceColor": "#9F1239",
+      "url": "https://www.cert.ssi.gouv.fr/feed/",
+      "language": "fr"
+    },
+    {
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "language": "en"
+    }
+  ]
+}

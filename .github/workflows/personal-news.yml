@@ -1,0 +1,123 @@
+name: Personal News Engine (Breaking & Briefings)
+
+on:
+  schedule:
+    # GitHub scheduled workflows use UTC.
+    # Breaking toutes les 30 min entre 06h00 et 23h30 Europe/Paris
+    - cron: '*/30 5-22 * * *'
+    # Édition du Matin (~07h30 CET / 08h30 CEST)
+    - cron: '30 6 * * *'
+    # Point de Midi (~13h00 CET / 14h00 CEST)
+    - cron: '0 12 * * *'
+    # Bilan du Soir (~19h30 CET / 20h30 CEST)
+    - cron: '30 18 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Mode d'exécution"
+        required: true
+        default: "breaking"
+        type: choice
+        options:
+          - breaking
+          - briefing
+      slot:
+        description: "Créneau (utilisé uniquement en mode briefing)"
+        required: false
+        default: "midday"
+        type: choice
+        options:
+          - morning
+          - midday
+          - evening
+
+concurrency:
+  group: personal-news-engine
+  cancel-in-progress: false
+
+jobs:
+  personal-news:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.26"
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Determine mode and slot
+        id: params
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+            echo "slot=${{ inputs.slot }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "30 6 * * *" ]; then
+            echo "mode=briefing" >> "$GITHUB_OUTPUT"
+            echo "slot=morning" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "0 12 * * *" ]; then
+            echo "mode=briefing" >> "$GITHUB_OUTPUT"
+            echo "slot=midday" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "30 18 * * *" ]; then
+            echo "mode=briefing" >> "$GITHUB_OUTPUT"
+            echo "slot=evening" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=breaking" >> "$GITHUB_OUTPUT"
+            echo "slot=midday" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run personal news engine
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          NEWS_APP_PUSH_URL: ${{ secrets.NEWS_APP_PUSH_URL }}
+          NEWS_PUSH_SECRET: ${{ secrets.NEWS_PUSH_SECRET }}
+        run: |
+          set -euo pipefail
+          if [ "${{ steps.params.outputs.mode }}" = "briefing" ]; then
+            uv run python scripts/personal_news.py --mode briefing --slot "${{ steps.params.outputs.slot }}"
+          else
+            uv run python scripts/personal_news.py --mode breaking
+          fi
+
+      - name: Prepare gh-pages payload (personal-news.json only)
+        run: |
+          mkdir -p personal-publish
+          cp data/personal-news.json personal-publish/personal-news.json
+
+      - name: Save state and personal-news.json on main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/personal_state.json data/personal-news.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit on main."
+          else
+            git commit -m "chore(personal): update personal news (${{ steps.params.outputs.mode }})"
+            git pull --rebase origin main
+            git push origin main
+          fi
+
+      - name: Deploy personal-news.json to gh-pages (preserving pro site)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./personal-publish
+          keep_files: true
+          commit_message: "📰 Personal News (${{ steps.params.outputs.mode }})"
+          publish_branch: gh-pages
+          enable_jekyll: false

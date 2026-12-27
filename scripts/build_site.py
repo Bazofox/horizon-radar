@@ -771,6 +771,21 @@ def main() -> None:
         encoding="utf-8",
     )
 
+    personal_src = ROOT_DIR / "data" / "personal-news.json"
+    personal_dst = SITE_DIR / "personal-news.json"
+    if personal_src.exists():
+        personal_dst.write_text(personal_src.read_text(encoding="utf-8"), encoding="utf-8")
+    else:
+        show_personal = subprocess.run(
+            ["git", "show", "origin/gh-pages:personal-news.json"],
+            cwd=ROOT_DIR,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if show_personal.returncode == 0 and show_personal.stdout.strip():
+            personal_dst.write_text(show_personal.stdout, encoding="utf-8")
+
     print(
         f"Site statique généré dans {SITE_DIR} "
         f"({len(entries)} briefing(s), {len(feed_items)} item(s) dans feed.json)."
