@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T17:54:25Z",
-  "updatedAtParis": "27/12/2026 18:54",
+  "generatedAt": "2026-12-27T21:59:32Z",
+  "updatedAtParis": "27/12/2026 22:59",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,48 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-dfa68c275468",
+      "title": "Tragédie à Yaoundé : 21 morts dans une bousculade avant un concert de Tiakola",
+      "summary": "Un mouvement de foule mortel aux abords du stade militaire de Yaoundé a fait 21 morts et 31 blessés, contraignant le rappeur Tiakola à annuler sa tournée.",
+      "paragraphs": [
+        "Une bousculade dramatique a éclaté ce week-end aux abords du stade militaire de Yaoundé, au Cameroun, peu avant un concert très attendu du rappeur français Tiakola. Le bilan officiel fait état de 21 morts et de 31 blessés, dont plusieurs se trouvent dans un état critique au sein des hôpitaux de la capitale.",
+        "Face à cette catastrophe humanitaire, l'artiste et son équipe ont immédiatement annoncé l'annulation de toute la suite de leur tournée africaine. Les premiers éléments de l'enquête pointent de graves défaillances dans la gestion des flux de spectateurs et des mesures de sécurité aux entrées du site.",
+        "Ce drame relance le débat crucial sur la sécurisation des grands événements culturels sur le continent, alors que les infrastructures locales peinent parfois à absorber l'afflux massif de fans lors de concerts d'artistes internationaux d'envergure."
+      ],
+      "author": "France 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.5,
+      "isBreaking": true,
+      "publishedAt": "2026-12-27T21:36:21Z",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
+      "imageUrl": "https://s.france24.com/media/display/a429bfbe-023b-11f2-85e6-dda51d11c6f2/w:1024/p:16x9/DN00015960-VOD-00043865-01.jpg"
+    },
+    {
+      "id": "pnews-5178d7a8904e",
+      "title": "Serbie : le professeur de chimie Radomir Saicic élu président",
+      "summary": "Porté par le mouvement étudiant, le novice en politique Radomir Saicic a largement remporté la présidentielle serbe selon les résultats préliminaires.",
+      "paragraphs": [
+        "C'est un séisme politique en Serbie. Radomir Saicic, professeur de chimie et novice total en politique, a remporté la présidentielle en récoltant plus de 83 % des suffrages selon les données préliminaires communiquées par les observateurs et la Liste étudiante.",
+        "Cette élection, marquée par une participation relativement faible estimée autour de 30 %, couronne la percée fulgurante d'un mouvement citoyen et estudiantin qui contestait l'ordre établi et réclamait un renouvellement profond du personnel politique dans le pays.",
+        "L'arrivée au pouvoir de cette figure atypique pourrait redéfinir les équilibres diplomatiques de la Serbie, tiraillée entre ses aspirations européennes et ses liens historiques traditionnels, ouvrant une période d'incertitude mais aussi d'espoir pour la jeunesse locale."
+      ],
+      "author": "Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-27T21:19:04Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/27/516/0/5441/2720/644/322/60/0/d562efc_ftp-1-dg6yb261nafl-afp-e3gn6t3.jpg"
+    },
     {
       "id": "pnews-9f92ca6717ab",
       "title": "Funérailles d'un haut responsable du Hezbollah suite à une frappe israélienne",
@@ -73,6 +115,90 @@
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
     },
     {
+      "id": "pnews-e06785b0b408",
+      "title": "Guerre en Ukraine : frappe russe en plein jour sur Kiev, au moins un mort",
+      "summary": "Une frappe aérienne a coûté la vie à une personne dans la capitale ukrainienne, tandis que Kiev riposte contre une usine militaire russe.",
+      "paragraphs": [
+        "La capitale ukrainienne a été la cible d'une frappe aérienne russe en plein jour, causant la mort d'au moins une personne selon un bilan provisoire communiqué par les services de secours et les autorités municipales de Kiev.",
+        "En réponse, l'armée ukrainienne a mené des frappes ciblées à l'aide de missiles balistiques en direction du territoire russe, visant spécifiquement un complexe industriel fabriquant des composants électroniques pour l'effort de guerre de Moscou.",
+        "Ces attaques diurnes répétées témoignent de l'intensification des frappes à moyenne portée de part et d'autre de la ligne de front, faisant craindre une escalade dans les zones urbaines à l'approche de la nouvelle année."
+      ],
+      "author": "France 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T21:16:33Z",
+      "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
+      "imageUrl": "https://s.france24.com/media/display/46d40296-0238-11f2-9d88-216aed18483f/w:1024/p:16x9/AFP-20261227-E3GJ6KJ-v1-HighRes-UkraineRussiaConflictWar.jpg"
+    },
+    {
+      "id": "pnews-6d182869b85a",
+      "title": "Finlande : l'engin aérien intercepté était bien un missile russe Kh-101",
+      "summary": "L'enquête technique confirme qu'un missile de croisière russe chargé d'explosifs a violé l'espace aérien finlandais avant d'être abattu.",
+      "paragraphs": [
+        "L'analyse technique menée par les autorités finlandaises a levé le doute : l'engin volant intercepté le 23 décembre dernier au-dessus du pays est bel et bien un missile de croisière russe de type Kh-101, doté d'une charge explosive.",
+        "Le projectile avait pénétré l'espace aérien national en provenance de la Russie et avait été pris en chasse pendant trente-cinq minutes par des chasseurs F/A-18 Hornet de l'armée de l'air finlandaise, avant d'être neutralisé dans le centre du pays, à Pyhäjärvi.",
+        "Les enquêteurs s'efforcent désormais de déterminer avec precision la trajectoire exacte, la destination finale visée par cet armement ainsi que le contexte opérationnel de cette intrusion critique aux portes de l'Union européenne."
+      ],
+      "author": "Le Monde / Franceinfo",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T19:48:54Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/25/125/0/1200/600/644/322/60/0/8d377d7_ftp-1-wbx2nhqxembx-afp-e3eb8jj.jpg"
+    },
+    {
+      "id": "pnews-4406c13cc805",
+      "title": "Paris : le BHV Marais ferme définitivement ses portes après 170 ans",
+      "summary": "Emblème du commerce parisien fondé en 1856, le Bazar de l'Hôtel de Ville a baissé son rideau définitif, s'acheminant vers une liquidation judiciaire.",
+      "paragraphs": [
+        "C'est une page majeure de l'histoire commerciale parisienne qui se tourne. Le BHV Marais, héritier du Bazar de l'Hôtel de Ville fondé en 1856 rue de Rivoli, a définitivement cessé ses activités ce dimanche à 19 heures, tout comme son antenne de Parly 2.",
+        "Faute de projet de reprise jugé suffisamment solide pour redresser les comptes de l'institution, le grand magasin se dirige inéluctablement vers une procédure de liquidation judiciaire, laissant des centaines de salariés dans l'expectative.",
+        "Cette fermeture marque un tournant symbolique douloureux pour le paysage urbain de la capitale, illustrant la crise profonde que traversent les grands magasins traditionnels face aux mutations du commerce et à l'inflation."
+      ],
+      "author": "Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.1,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T18:09:48Z",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/26/102/0/8098/4049/644/322/60/0/455648e_ftp-1-9tsa5ler2uxd-afp-e3ez79f.jpg"
+    },
+    {
+      "id": "pnews-9e566e11e5e2",
+      "title": "Israël : démission surprise du gouverneur de la Banque centrale, Amir Yaron",
+      "summary": "Amir Yaron a quitté ses fonctions avec deux ans d'avance, estimant que l'économie du pays, bien que résiliente, fait face à des contraintes militaires massives.",
+      "paragraphs": [
+        "Dans un contexte de guerre prolongée, le gouverneur de la Banque d'Israël, Amir Yaron, a annoncé sa démission inattendue alors qu'il lui restait deux ans à effectuer sur son mandat, soulignant les défis structurels immenses qui pèsent sur le pays.",
+        "S'il a salué la surprenante résistance macroéconomique de l'économie israélienne face au conflit en cours, le haut fonctionnaire a également plaidé ouvertement pour un renforcement substantiel du recrutement militaire afin de soutenir l'effort de guerre.",
+        "Ce départ secoue les marchés financiers locaux et pose la question de la stabilité monétaire à long terme d'un État dont les équilibres budgétaires sont lourdement impactés par la dépense publique de défense."
+      ],
+      "author": "BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T17:56:31Z",
+      "url": "https://www.bfmtv.com/economie/international/il-quitte-une-economie-en-forte-croissance-le-gouverneur-de-la-banque-d-israel-demissionne-de-son-mandat-et-recommande-de-recruter-plus-de-soldats_AD-202612270211.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/BvURnZnTfAUdaVs2zgUhZeWT4iA=/0x106:2048x1258/800x0/images/Photo-d-illustration-du-drapeau-d-Israel-1923082.jpg"
+    },
+    {
       "id": "pnews-9b39df0f8279",
       "title": "Guerre en Ukraine : Kiev affirme avoir abattu 127 drones russes",
       "summary": "L'armée de l'air ukrainienne fait face à une nouvelle salve massive de drones explosifs, affirmant en avoir intercepté une grande majorité.",
@@ -92,6 +218,27 @@
       "publishedAt": "2026-12-27T17:51:42Z",
       "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-kiev-affirme-avoir-abattu-127-des-161-drones-russes-envoyes-dimanche_6825724_3210.html",
       "imageUrl": "https://img.lemde.fr/2026/12/26/736/0/4418/2209/644/322/60/0/8ae857a_ftp-1-xhs0ls1ursvs-2026-12-26t092111z-1330373642-rc2kfpazbxrb-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
+    },
+    {
+      "id": "pnews-beaa639084aa",
+      "title": "Mistral AI victime d'une cyberattaque avec intrusion dans ses espaces de travail",
+      "summary": "La pépite française de l'intelligence artificielle a révélé avoir subi une cyberattaque en novembre, touchant certains de ses environnements de travail.",
+      "paragraphs": [
+        "La pépite française de l'intelligence artificielle Mistral AI a reconnu publiquement avoir été la cible d'une cyberattaque au cours du mois de novembre. L'incident a permis à des acteurs malveillants de s'introduire dans certains espaces de travail internes de l'entreprise.",
+        "La direction a assuré que l'ensemble des clients potentiellement concernés par cette faille de sécurité ont été prévenus individuellement par courrier électronique afin de prendre les mesures de précaution qui s'imposent.",
+        "Cet événement rappelle la vulnérabilité croissante des acteurs stratégiques de l'écosystème technologique européen face à des cybermenaces de plus en plus sophistiquées, ciblant en priorité la propriété intellectuelle et les données sensibles."
+      ],
+      "author": "Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T17:10:16Z",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/dHYrggyFaX1bWOcxgzM3swNOhsk/0x470:4516x3011/432x243/filters:format(jpg)/2026/12/27/6b31449b64115744204363.jpg"
     },
     {
       "id": "pnews-7159ae83f9f0",
