@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T17:08:01Z",
-  "updatedAtParis": "28/12/2026 18:08",
+  "generatedAt": "2026-12-28T21:56:12Z",
+  "updatedAtParis": "28/12/2026 22:56",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-8154799e3234",
+      "title": "Frappes américaines à Cuba : La Havane visée, vives réactions internationales",
+      "summary": "Des installations militaires ont été touchées par des tirs américains, provoquant une onde de choc diplomatique.",
+      "paragraphs": [
+        "Dans la nuit, des frappes aériennes attribuées aux États-Unis ont touché une infrastructure militaire à La Havane, marquant une escalade majeure et inattendue dans les relations bilatérales entre Washington et le régime cubain.",
+        "Le président cubain Miguel Diaz-Canel a immédiatement condamné une agression injustifiée, affirmant que l'île ne céderait à aucune intimidation ni contrainte. De son côté, l'administration américaine a justifié l'opération par des impératifs de sécurité nationale.",
+        "Cette action militaire a suscité de vives condamnations à travers le monde, notamment en Europe, et a entraîné des perturbations immédiates du trafic aérien régional ainsi que des rassemblements de protestation."
+      ],
+      "author": "Chloé LAUVERGNIER",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.4,
+      "isBreaking": true,
+      "publishedAt": "2026-12-28T21:46:30Z",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines",
+      "imageUrl": "https://s.france24.com/media/display/2b7b332c-02fe-11f2-a65a-c96e65c7c051/w:1024/p:16x9/image2-159.png"
+    },
     {
       "id": "pnews-1676a1786fa1",
       "title": "Frappes américaines sur Cuba : Donald Trump évoque de futures négociations tout en menaçant…",
@@ -31,25 +52,130 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/LngFhpZZK7vQ2QDjlR_R9s_Ihdk/0x0:7852x4416/432x243/filters:format(jpg)/2026/12/28/6b3280d52b528648635960.jpg"
     },
     {
-      "id": "pnews-c8a76da0d2d0",
-      "title": "Frappes américaines à Cuba : Washington cible des entrepôts de drones à La Havane",
-      "summary": "Les forces américaines ont mené des frappes aériennes de précision dans le port de La Havane, ciblant des infrastructures militaires et des stocks de drones. Une escalade historique qui provoque de vives réactions internationales.",
+      "id": "pnews-7a31939b71a3",
+      "title": "La NASA consolide les Accords Artemis avec la participation de 40 % des nations",
+      "summary": "L'agence spatiale américaine aborde l'année 2027 avec un réseau mondial élargi pour l'exploration lunaire.",
       "paragraphs": [
-        "L'administration américaine a frappé ce 28 décembre des entrepôts situés dans le port de La Havane, abritant selon Washington des drones considérés comme une menace directe pour la sécurité des États-Unis. L'attaque, menée au moyen d'avions de chasse F-35, constitue une action militaire directe d'une ampleur inédite sur le sol cubain depuis des décennies.",
-        "Le président cubain a dénoncé une agression intolérable contre la souveraineté de l'île, faisant état d'au moins un blessé. En réponse, les autorités locales ont appelé à de vastes rassemblements de protestation devant l'ambassade américaine, tandis que Washington a enjoint à ses ressortissants de se mettre immédiatement à l'abri.",
-        "Cette opération fait craindre une déstabilisation durable de la région des Caraïbes. De nombreux observateurs et diplomates redoutent que la Maison-Blanche cherche à isoler économiquement et militairement le régime cubain pour le placer sous tutelle, faisant voler en éclats le droit international."
+        "À l'aube de l'année 2027, la NASA enregistre une progression notable de son initiative internationale avec près de 40 % des pays du monde désormais engagés dans le cadre des Accords Artemis.",
+        "Ces accords, conçus pour encadrer des activités d'exploration spatiale pacifiques, transparentes et responsables, rassemblent désormais environ les deux tiers des signataires du Traité sur l'espace extra-atmosphérique de 1967.",
+        "Cette dynamique confirme la volonté internationale de structurer juridiquement et scientifiquement le retour durable de l'humanité sur la Lune et la future exploitation des ressources planétaires."
       ],
-      "author": "FRANCE24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
+      "author": "Elizabeth Shaw",
+      "sourceName": "NASA Breaking News",
+      "sourceShort": "NAS",
+      "sourceColor": "#1D4ED8",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.1,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T20:58:44Z",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048"
+    },
+    {
+      "id": "pnews-b1fa2c890553",
+      "title": "La Clusaz porte plainte après une fausse vidéo virale d'accident mortel",
+      "summary": "La station de ski dénonce la diffusion malveillante d'une infox publiée le jour de Noël.",
+      "paragraphs": [
+        "La station alpine de La Clusaz a annoncé avoir déposé plainte suite à la publication sur les réseaux sociaux d'une fausse vidéo alarmiste annonçant un prétendu accident mortel survenu sur l'un de ses équipements majeurs.",
+        "Diffusée le 25 décembre par un compte se faisant passer pour un média d'information, cette fausse nouvelle a rapidement généré un fort émoi auprès du public et des vacanciers présents sur place en pleine période de fêtes.",
+        "La municipalité et les gestionnaires du domaine entendent ainsi réagir fermement face à la prolifération de contenus trompeurs susceptibles de nuire gravement à l'économie locale et à la sécurité publique."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T20:59:18Z",
+      "url": "https://www.franceinfo.fr/faits-divers/la-station-de-la-clusaz-porte-plainte-apres-la-diffusion-d-une-fausse-video-annoncant-un-accident-mortel-sur-une-attraction-du-domaine-skiable_8347637.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/iIEgvkL9qEWtBWrMYuodTCTj_Zc/0x0:800x450/432x243/filters:format(jpg)/2026/12/28/6b32cd858f9b2406697961.jpeg"
+    },
+    {
+      "id": "pnews-dab35e2fa912",
+      "title": "Bercy victime d'une nouvelle cyberattaque après une intrusion sur le cadastre",
+      "summary": "Le site officiel cadastre.gouv.fr a été suspendu pour analyser l'ampleur d'un vol de données.",
+      "paragraphs": [
+        "Le ministère de l'Économie et des Finances a annoncé avoir subi un nouvel incident de cybersécurité, entraînant la neutralisation temporaire de l'accès au service de consultation du plan cadastral depuis le 24 décembre.",
+        "Les équipes techniques et les services spécialisés de l'État procèdent actuellement à des analyses approfondies pour déterminer la nature exacte des informations compromises et le nombre de personnes potentiellement touchées.",
+        "La Direction générale des Finances publiques a toutefois tenu à rassurer les usagers en affirmant que les espaces sécurisés dédiés à la gestion des impôts des particuliers et des professionnels demeurent totalement étanches et intègres."
+      ],
+      "author": "Rédaction Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T20:04:39Z",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
+      "imageUrl": "https://img.lemde.fr/2026/09/11/500/0/6000/3000/644/322/60/0/32161c4_ftp-1-huljk38qn5aa-2026-09-11t093419z-396444773-rc2xgnab5qo1-rtrmadp-3-france-budget.JPG"
+    },
+    {
+      "id": "pnews-b29520623bd0",
+      "title": "Cuba : Donald Trump maintient le flou sur sa stratégie et évoque de nouvelles frappes",
+      "summary": "Le président américain défend une action préventive tout en s'attirant de vives critiques de l'opposition.",
+      "paragraphs": [
+        "Interrogé sur les motivations des frappes menées contre La Havane, Donald Trump a affirmé que les autorités cubaines préparaient de nouveaux armements hostiles, sans pour autant fournir d'éléments tangibles pour étayer ses accusations.",
+        "Cette intervention a immédiatement provoqué une levée de boucliers au Congrès américain. Le chef de file des démocrates au Sénat, Chuck Schumer, a vertement critiqué ce qu'il qualifie d'« aventurisme militaire imprudent » risquant de déstabiliser durablement la région des Caraïbes.",
+        "Le locataire de la Maison-Blanche a quant à lui refusé d'exclure de futures opérations si la situation ne connaissait pas d'évolution favorable selon les critères de Washington."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
       "pillar": "geopolitique",
       "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-28T13:55:04Z",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-sur-l-%C3%AEle-communiste",
-      "imageUrl": "https://s.france24.com/media/display/73b74d66-02bc-11f2-ad5e-216aed18483f/w:1024/p:16x9/AP26362455428134.jpg"
+      "score": 8.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T19:40:08Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/28/23/0/5683/2841/644/322/60/0/07232fe_ftp-1-637wun3jiiqn-2312016380.jpg"
+    },
+    {
+      "id": "pnews-7ed0495dbc15",
+      "title": "Aide au logement ou avantage fiscal : le choix difficile de 173 000 étudiants",
+      "summary": "Une mesure budgétaire votée pour la rentrée 2027 oblige de nombreux foyers à arbitrer entre deux dispositifs.",
+      "paragraphs": [
+        "À la suite de l'adoption du dernier budget, près de 173 000 étudiants se retrouveront confrontés à un arbitrage délicat dès la rentrée 2027 : opter pour le bénéfice des aides personnelles au logement ou maintenir l'avantage fiscal rattaché au foyer fiscal de leurs parents.",
+        "Ce dispositif restrictif vise spécifiquement les familles dont les revenus dépassent un seuil fixé à 30 000 euros de revenu par part, une disposition conçue pour générer environ 60 millions d'euros d'économies pour les finances publiques.",
+        "Cette règle nouvelle suscite déjà des inquiétudes parmi les associations étudiantes et les familles, qui redoutent une précarisation accrue pour la classe moyenne inférieure."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T19:26:02Z",
+      "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/phNjg_SfsfdQ7aNiGucSjtxvIOs/0x219:4256x2613/432x243/filters:format(jpg)/2026/12/28/6b32b798ee5a0341951325.jpg"
+    },
+    {
+      "id": "pnews-38f64de8fad9",
+      "title": "L'or enregistre sa pire année depuis 2013 tandis que le bitcoin vacille",
+      "summary": "Les marchés des métaux précieux et des cryptomonnaies subissent des pressions baissières notables en fin d'année.",
+      "paragraphs": [
+        "Le marché de l'or traverse une période difficile, s'acheminant vers sa pire performance annuelle depuis 2013. Malgré des achats réguliers de la part de certaines banques centrales, le métal jaune a souffert de conditions macroéconomiques défavorables.",
+        "Du côté des actifs numériques, le bitcoin et les produits dérivés associés, tels que les ETF spot aux États-Unis, font face à des flux de capitaux sortants inédits, marquant un coup d'arrêt après plusieurs exercices de forte euphorie.",
+        "Ces tendances reflètent la prudence accrue des investisseurs institutionnels et particuliers face à un environnement financier mondial marqué par l'instabilité et la réévaluation des risques."
+      ],
+      "author": "Cointelegraph by Jona Jaupi",
+      "sourceName": "Cointelegraph",
+      "sourceShort": "CT",
+      "sourceColor": "#B8860B",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T19:17:10Z",
+      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg"
     },
     {
       "id": "pnews-5a9be909f527",
@@ -115,6 +241,27 @@
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg"
     },
     {
+      "id": "pnews-c8a76da0d2d0",
+      "title": "Frappes américaines à Cuba : Washington cible des entrepôts de drones à La Havane",
+      "summary": "Les forces américaines ont mené des frappes aériennes de précision dans le port de La Havane, ciblant des infrastructures militaires et des stocks de drones. Une escalade historique qui provoque de vives réactions internationales.",
+      "paragraphs": [
+        "L'administration américaine a frappé ce 28 décembre des entrepôts situés dans le port de La Havane, abritant selon Washington des drones considérés comme une menace directe pour la sécurité des États-Unis. L'attaque, menée au moyen d'avions de chasse F-35, constitue une action militaire directe d'une ampleur inédite sur le sol cubain depuis des décennies.",
+        "Le président cubain a dénoncé une agression intolérable contre la souveraineté de l'île, faisant état d'au moins un blessé. En réponse, les autorités locales ont appelé à de vastes rassemblements de protestation devant l'ambassade américaine, tandis que Washington a enjoint à ses ressortissants de se mettre immédiatement à l'abri.",
+        "Cette opération fait craindre une déstabilisation durable de la région des Caraïbes. De nombreux observateurs et diplomates redoutent que la Maison-Blanche cherche à isoler économiquement et militairement le régime cubain pour le placer sous tutelle, faisant voler en éclats le droit international."
+      ],
+      "author": "FRANCE24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-28T13:55:04Z",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-sur-l-%C3%AEle-communiste",
+      "imageUrl": "https://s.france24.com/media/display/73b74d66-02bc-11f2-ad5e-216aed18483f/w:1024/p:16x9/AP26362455428134.jpg"
+    },
+    {
       "id": "pnews-597f4a3f34b2",
       "title": "Cyberattaque contre le Grand Orient de France : un suspect de 22 ans jugé le 8 janvier",
       "summary": "Présenté comme le responsable d'un collectif d'hacktivistes, un jeune homme comparaîtra devant la justice parisienne pour une intrusion informatique visant la célèbre obédience maçonnique.",
@@ -134,6 +281,27 @@
       "publishedAt": "2026-12-28T16:21:01Z",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/un-homme-de-22-ans-soupconne-d-avoir-mene-une-cyberattaque-contre-le-grand-orient-de-france-sera-juge-le-8-janvier_8347370.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/V5Vwpn1l0JU7juA4NXQKUmAQv0U/0x196:5893x3510/432x243/filters:format(jpg)/2026/12/28/6b328c399b0e2077828573.jpg"
+    },
+    {
+      "id": "pnews-ef7a1a5b4d10",
+      "title": "Google interdit l'utilisation de Gemini pour concevoir des outils de piratage",
+      "summary": "À l'instar d'OpenAI et Anthropic, le géant de la tech durcit sa politique d'utilisation pour ses modèles d'IA.",
+      "paragraphs": [
+        "Google a annoncé le déploiement de nouveaux garde-fous au sein de sa gamme de modèles d'intelligence artificielle Gemini afin d'empêcher leur détournement à des fins de compromission cryptographique.",
+        "Cette mise à jour des conditions d'utilisation interdit explicitement l'exploitation de l'IA pour casser, contourner ou affaiblir des protocoles de chiffrement largement répandus et sécurisés.",
+        "Cette décision aligne Google sur les positions prises récemment par ses principaux concurrents du secteur, illustrant une prise de conscience collective face aux risques de prolifération d'outils cybercriminels automatisés."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T15:47:05Z",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
     },
     {
       "id": "pnews-b46851bcbce2",
@@ -157,34 +325,13 @@
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/guw4p7ESZ5LvvYrP--hbvNylc2Q=/0x0:2048x1152/800x0/images/Comment-l-armee-a-pris-le-controle-de-jusqu-a-70-de-l-economie-et-bati-un-empire-financier-dans-le-viseur-de-Washington-illustration-BFM-BUSINESS-2407957.jpg"
     },
     {
-      "id": "pnews-ef7a1a5b4d10",
-      "title": "Sécurité des modèles : Google limite l'utilisation de Gemini pour le craquage de chiffrements",
-      "summary": "Suivant l'exemple d'OpenAI et d'Anthropic, Google intègre des barrières de sécurité drastiques dans ses modèles Gemini afin d'interdire leur usage dans la compromission de protocoles cryptographiques.",
-      "paragraphs": [
-        "La course aux garde-fous éthiques se poursuit chez les géants de l'intelligence artificielle. Google a annoncé le déploiement de nouveaux filtres au sein de ses modèles Gemini pour empêcher qu'ils ne soient détournés au profit d'activités malveillantes de décryptage.",
-        "Cette mise à jour des politiques d'utilisation acceptable aligne l'entreprise sur les standards adoptés par ses concurrents directs, Anthropic et OpenAI, face aux risques croissants d'utilisation offensive de l'IA générative par des groupes criminels.",
-        "Les restrictions visent spécifiquement à bloquer toute assistance technique visant à briser ou affaiblir les architectures cryptographiques largement utilisées pour sécuriser les données bancaires et gouvernementales mondiales."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T15:47:05Z",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
-    },
-    {
       "id": "pnews-15b7a4e9afca",
-      "title": "Contrôles stricts sur les puces IA : Donald Trump refuse de signer mais laisse passer la loi",
-      "summary": "Le président américain a qualifié de « malavisée » la législation limitant l'accès de la Chine aux semi-conducteurs avancés, choisissant de la laisser entrer en vigueur sans apposer sa signature.",
+      "title": "Donald Trump laisse passer la loi sur les restrictions d'exportation de puces IA",
+      "summary": "Le président américain a indiqué qu'il ne signerait pas le texte le jugeant trop sévère, mais qu'il le laisserait entrer en vigueur.",
       "paragraphs": [
-        "Un nouveau tournant réglementaire se dessine pour l'industrie des technologies de pointe aux États-Unis. Donald Trump a fait savoir qu'il refuserait de signer le projet de loi visant à renforcer les contrôles à l'exportation sur les puces d'intelligence artificielle avancées, tout en confirmant qu'il ne s'opposerait pas à son adoption définitive.",
-        "Exprimant son désaccord sur les réseaux sociaux, le locataire de la Maison-Blanche a jugé le texte « malavisé », estimant qu'il risquait d'infliger de sérieux dommages aux relations économiques et diplomatiques de Washington avec Pékin.",
-        "Cette décision met en lumière les arbitrages délicats entre sécurité nationale et intérêts commerciaux. Les acteurs de la tech, qui investissent massivement dans les infrastructures de calcul, suivent de près les répercussions de ce compromis sur leurs chaînes d'approvisionnement mondiales."
+        "Le président américain Donald Trump a fait savoir qu'il refuserait de signer formellement le projet de loi visant à durcir les contrôles à l'exportation sur les puces d'intelligence artificielle avancées vers la Chine. Il a toutefois choisi de ne pas y apposer son veto, permettant de fait au texte de devenir loi.",
+        "Dans un message publié sur ses réseaux sociaux, il a qualifié cette législation de « malavisée », estimant qu'elle risquait de porter un coup sérieux aux relations diplomatiques et commerciales entre Washington et Pékin.",
+        "Cette décision intervient alors que la course mondiale aux semi-conducteurs s'accélère, plaçant les fabricants et les géants technologiques américains face à de nouvelles incertitudes réglementaires et géopolitiques."
       ],
       "author": "Emma Roth",
       "sourceName": "The Verge AI",
@@ -239,6 +386,27 @@
       "publishedAt": "2026-12-28T14:55:23Z",
       "url": "https://www.bfmtv.com/economie/replay-emissions/air-et-defense/video-rennes-futur-centre-international-de-l-ia-militaire_VN-202612280343.html",
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/h-k2KesAkZrTQQABlpujU2c6h7w=/0x0:1280x720/800x0/images/Rennes-futur-centre-international-de-l-IA-militaire-2407992.jpg"
+    },
+    {
+      "id": "pnews-535832d7115b",
+      "title": "2026, l'année où l'intelligence artificielle a redéfini la cybersécurité",
+      "summary": "L'intégration croissante des outils d'IA modifie en profondeur les stratégies de défense et d'attaque informatique.",
+      "paragraphs": [
+        "L'année 2026 marque un tournant décisif dans l'histoire de la cybersécurité, profondément transformée par l'adoption généralisée des technologies d'intelligence artificielle de part et d'autre de la barrière numérique.",
+        "Si les équipes de sécurité s'appuient massivement sur des modèles sophistiqués pour automatiser la détection des menaces et colmater les brèches en temps réel, les acteurs malveillants exploitent également ces mêmes outils pour concevoir des attaques de plus en plus ciblées et automatisées.",
+        "Ce double mouvement redéfinit les standards de l'industrie, obligeant les entreprises et les gouvernements à repenser entièrement leurs architectures de défense pour faire face à une complexité inédite."
+      ],
+      "author": "Dan Goodin",
+      "sourceName": "Ars Technica",
+      "sourceShort": "ARS",
+      "sourceColor": "#D94E1F",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T13:00:38Z",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
     },
     {
       "id": "pnews-9eb2ebe5dde8",
@@ -1100,156 +1268,235 @@
       "publishedAt": "2026-12-27T11:31:17Z",
       "url": "https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/A7V_yOYEc6RxanCjcwBDcLMBJZQ/0x0:8156x4587/432x243/filters:format(jpg)/2026/12/27/6b30eacd09d16510164042.jpg"
-    },
-    {
-      "id": "pnews-9544241178be",
-      "title": "Nouvelles attaques par collision pratiques publiées sur SHA-512",
-      "summary": "La communauté cryptographique fait face à de nouvelles avancées concernant la robustesse de l'algorithme SHA-512.",
-      "paragraphs": [
-        "Des chercheurs ont récemment mis en lumière des avancées significatives dans l'analyse de la fonction de hachage cryptographique SHA-512, démontrant des collisions pratiques sur 37 et 38 étapes.",
-        "Cette publication relance les discussions au sein de la communauté de la sécurité informatique quant à la marge de sécurité à long terme offerte par ces standards de hachage largement utilisés.",
-        "Bien que ces attaques ne menacent pas immédiatement les déploiements industriels actuels en raison de leur complexité, elles rappellent la nécessité d'anticiper la transition vers des primitives cryptographiques plus robustes."
-      ],
-      "author": "Rédaction Hacker News",
-      "sourceName": "Hacker News",
-      "sourceShort": "HN",
-      "sourceColor": "#E05A2B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T11:10:56Z",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "imageUrl": "https://eprint.iacr.org/img/iacrlogo.png"
-    },
-    {
-      "id": "pnews-f1a27b4c712e",
-      "title": "Au Gabon, trois ans après le putsch, les espoirs de transition s'étiolent",
-      "summary": "Le pouvoir en place durcit le ton face à une opposition muselée et une presse sous pression.",
-      "paragraphs": [
-        "Trois ans après le coup d'État mené par le président Brice Oligui Nguema qui a mis fin à plus d'un demi-siècle de règne de la famille Bongo, le bilan politique déçoit.",
-        "Les promesses initiales d'ouverture démocratique font face à une réalité marquée par la marginalisation de l'opposition et un contrôle accru sur les médias locaux.",
-        "La communauté internationale observe avec attention l'évolution de la situation institutionnelle du pays, cruciale pour la stabilité de la région de l'Afrique centrale."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T11:00:27Z",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-gabon-trois-ans-apres-le-coup-d-etat-les-espoirs-decus-d-un-changement-de-systeme_6825872_3212.html",
-      "imageUrl": "https://img.lemde.fr/2026/02/14/464/0/4000/2000/644/322/60/0/95d22cc_ftp-1-zslgntre4bep-5172950-01-06.jpg"
-    },
-    {
-      "id": "pnews-413c673d59d5",
-      "title": "Le BHV Marais ferme définitivement ses portes après 170 ans d'histoire",
-      "summary": "Le célèbre grand magasin parisien de la rue de Rivoli met un terme à 170 ans d'activité ce dimanche soir.",
-      "paragraphs": [
-        "C'est une page majeure du commerce parisien qui se tourne avec la fermeture définitive du Bazar de l'Hôtel de Ville (BHV), ainsi que de son antenne de Parly 2.",
-        "Faute d'une offre de reprise viable en mesure de répondre aux exigences financières et structurelles, l'enseigne historique est emportée par les difficultés du secteur de la distribution physique.",
-        "Des générations de Parisiens et de visiteurs auront arpenté ces allées, marquant la fin d'un modèle de grand magasin de proximité profondément ancré dans le paysage urbain."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "Le Monde Économie",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T09:56:13Z",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/26/102/0/8098/4049/644/322/60/0/455648e_ftp-1-9tsa5ler2uxd-afp-e3ez79f.jpg"
-    },
-    {
-      "id": "pnews-7b99f04e875a",
-      "title": "Un adolescent de 17 ans tué lors d'un accident de chasse dans la Somme",
-      "summary": "Le drame s'est produit dans une cabane de chasse à Cannessières, entraînant l'ouverture immédiate d'une enquête.",
-      "paragraphs": [
-        "Un dramatique accident est survenu ce samedi matin dans le département de la Somme, coûtant la vie à un jeune homme âgé de 17 ans.",
-        "La victime se trouvait en compagnie d'une autre personne au sein d'une installation cynégétique lorsqu'un tir mortel a été déclenché dans des circonstances encore indéterminées.",
-        "Les secours rapidement dépêchés sur place n'ont pu que constater le décès, et la gendarmerie nationale a ouvert une enquête pour déterminer les responsabilités exactes dans ce nouvel accident lié à la chasse."
-      ],
-      "author": "Rédaction Le Monde",
-      "sourceName": "Le Monde",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T10:34:52Z",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/27/dans-la-somme-un-mineur-trouve-la-mort-lors-d-une-partie-de-chasse-une-enquete-a-ete-ouverte_6825866_3224.html",
-      "imageUrl": "https://img.lemde.fr/2024/10/24/375/0/2250/1125/644/322/60/0/4e171be_1729786778722-frame-159.jpg"
-    },
-    {
-      "id": "pnews-d796101a6526",
-      "title": "Au Japon, le mot de l'année illustre la crainte du remplacement par l'IA",
-      "summary": "Le terme 'gyurareru', désignant la perte de son emploi au profit de l'intelligence artificielle, a été couronné mot de l'année.",
-      "paragraphs": [
-        "L'impact social de l'intelligence artificielle générative continue de marquer les esprits à travers le monde, le Japon offrant un baromètre sociologique particulièrement net.",
-        "Le choix du terme 'gyurareru' reflète une anxiété croissante face à l'automatisation des tâches intellectuelles et administratives au sein des entreprises nippones.",
-        "Ce phénomène témoigne d'un basculement de perception, l'IA n'étant plus seulement perçue comme un outil de productivité, mais comme un facteur direct de restructuration du marché du travail."
-      ],
-      "author": "Rédaction Hacker News",
-      "sourceName": "Hacker News",
-      "sourceShort": "HN",
-      "sourceColor": "#E05A2B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T09:16:39Z",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "imageUrl": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg"
-    },
-    {
-      "id": "pnews-d97604c4e924",
-      "title": "La Bourse de Sofia réalise la plus forte progression mondiale en 2026",
-      "summary": "Portée par son intégration imminente dans la zone euro, la place boursière bulgare a bondi de 95 % sur l'année.",
-      "paragraphs": [
-        "La petite Bourse de Sofia s'est imposée comme la plus dynamique au monde sur l'exercice 2026, affichant une insolente progression globale de 95 %.",
-        "Cette performance spectaculaire s'explique principalement par la perspective et l'officialisation de l'adoption de la monnaie unique européenne par la Bulgarie.",
-        "Les analystes appellent toutefois à relativiser ce succès, le marché bulgare restant de taille modeste en volume de transactions par rapport aux grandes places financières occidentales."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T08:00:03Z",
-      "url": "https://www.bfmtv.com/economie/video-la-bulgarie-championne-de-la-bourse-en-2026_VN-202612270073.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/pMB97h24-zKHrMTVDcCZTyDNz_s=/0x0:1280x720/800x0/images/La-Bulgarie-championne-de-la-Bourse-en-2026-2407579.jpg"
-    },
-    {
-      "id": "pnews-961650fe6aaa",
-      "title": "Astronomie : observation des météores des Géminides en cascade",
-      "summary": "La NASA met en avant le spectacle cosmique des Géminides immortalisé au-dessus d'une cascade asiatique.",
-      "paragraphs": [
-        "L'actualité scientifique de ce fin de mois met à l'honneur l'observation astronomique avec une image spectaculaire partagée par l'agence spatiale américaine dans le cadre de son programme quotidien.",
-        "Le cliché immortalise le passage de météores de l'essaim des Géminides illuminant le ciel nocturne au-dessus de paysages naturels reculés.",
-        "Ces observations rappellent l'importance de la recherche spatiale et de la vulgarisation scientifique pour documenter les grands rendez-vous cosmiques réguliers."
-      ],
-      "author": "Rédaction NASA Breaking News",
-      "sourceName": "NASA Breaking News",
-      "sourceShort": "NAS",
-      "sourceColor": "#1D4ED8",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 7.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T05:05:00Z",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip"
     }
   ],
   "briefings": [
+    {
+      "id": "2026-12-28-midday",
+      "date": "2026-12-28",
+      "slot": "midday",
+      "slotLabel": "Point de Midi",
+      "generatedAt": "2026-12-28T21:56:12Z",
+      "generatedAtParis": "28/12/2026 22:56",
+      "headline": "Tensions géopolitiques majeures autour de Cuba et régulations technologiques en vue",
+      "highlights": [
+        "Frappes américaines sur La Havane et vives condamnations internationales",
+        "Donald Trump laisse passer la loi sur les restrictions d'exportation d'IA vers la Chine",
+        "Bercy victime d'une nouvelle cyberattaque ciblant le service cadastral"
+      ],
+      "articles": [
+        {
+          "id": "pnews-15b7a4e9afca",
+          "title": "Donald Trump laisse passer la loi sur les restrictions d'exportation de puces IA",
+          "summary": "Le président américain a indiqué qu'il ne signerait pas le texte le jugeant trop sévère, mais qu'il le laisserait entrer en vigueur.",
+          "paragraphs": [
+            "Le président américain Donald Trump a fait savoir qu'il refuserait de signer formellement le projet de loi visant à durcir les contrôles à l'exportation sur les puces d'intelligence artificielle avancées vers la Chine. Il a toutefois choisi de ne pas y apposer son veto, permettant de fait au texte de devenir loi.",
+            "Dans un message publié sur ses réseaux sociaux, il a qualifié cette législation de « malavisée », estimant qu'elle risquait de porter un coup sérieux aux relations diplomatiques et commerciales entre Washington et Pékin.",
+            "Cette décision intervient alors que la course mondiale aux semi-conducteurs s'accélère, plaçant les fabricants et les géants technologiques américains face à de nouvelles incertitudes réglementaires et géopolitiques."
+          ],
+          "author": "Emma Roth",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T15:13:10Z",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-535832d7115b",
+          "title": "2026, l'année où l'intelligence artificielle a redéfini la cybersécurité",
+          "summary": "L'intégration croissante des outils d'IA modifie en profondeur les stratégies de défense et d'attaque informatique.",
+          "paragraphs": [
+            "L'année 2026 marque un tournant décisif dans l'histoire de la cybersécurité, profondément transformée par l'adoption généralisée des technologies d'intelligence artificielle de part et d'autre de la barrière numérique.",
+            "Si les équipes de sécurité s'appuient massivement sur des modèles sophistiqués pour automatiser la détection des menaces et colmater les brèches en temps réel, les acteurs malveillants exploitent également ces mêmes outils pour concevoir des attaques de plus en plus ciblées et automatisées.",
+            "Ce double mouvement redéfinit les standards de l'industrie, obligeant les entreprises et les gouvernements à repenser entièrement leurs architectures de défense pour faire face à une complexité inédite."
+          ],
+          "author": "Dan Goodin",
+          "sourceName": "Ars Technica",
+          "sourceShort": "ARS",
+          "sourceColor": "#D94E1F",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T13:00:38Z",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
+        },
+        {
+          "id": "pnews-38f64de8fad9",
+          "title": "L'or enregistre sa pire année depuis 2013 tandis que le bitcoin vacille",
+          "summary": "Les marchés des métaux précieux et des cryptomonnaies subissent des pressions baissières notables en fin d'année.",
+          "paragraphs": [
+            "Le marché de l'or traverse une période difficile, s'acheminant vers sa pire performance annuelle depuis 2013. Malgré des achats réguliers de la part de certaines banques centrales, le métal jaune a souffert de conditions macroéconomiques défavorables.",
+            "Du côté des actifs numériques, le bitcoin et les produits dérivés associés, tels que les ETF spot aux États-Unis, font face à des flux de capitaux sortants inédits, marquant un coup d'arrêt après plusieurs exercices de forte euphorie.",
+            "Ces tendances reflètent la prudence accrue des investisseurs institutionnels et particuliers face à un environnement financier mondial marqué par l'instabilité et la réévaluation des risques."
+          ],
+          "author": "Cointelegraph by Jona Jaupi",
+          "sourceName": "Cointelegraph",
+          "sourceShort": "CT",
+          "sourceColor": "#B8860B",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 7.9,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T19:17:10Z",
+          "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg"
+        },
+        {
+          "id": "pnews-dab35e2fa912",
+          "title": "Bercy victime d'une nouvelle cyberattaque après une intrusion sur le cadastre",
+          "summary": "Le site officiel cadastre.gouv.fr a été suspendu pour analyser l'ampleur d'un vol de données.",
+          "paragraphs": [
+            "Le ministère de l'Économie et des Finances a annoncé avoir subi un nouvel incident de cybersécurité, entraînant la neutralisation temporaire de l'accès au service de consultation du plan cadastral depuis le 24 décembre.",
+            "Les équipes techniques et les services spécialisés de l'État procèdent actuellement à des analyses approfondies pour déterminer la nature exacte des informations compromises et le nombre de personnes potentiellement touchées.",
+            "La Direction générale des Finances publiques a toutefois tenu à rassurer les usagers en affirmant que les espaces sécurisés dédiés à la gestion des impôts des particuliers et des professionnels demeurent totalement étanches et intègres."
+          ],
+          "author": "Rédaction Le Monde Économie",
+          "sourceName": "Le Monde Économie",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.6,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T20:04:39Z",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
+          "imageUrl": "https://img.lemde.fr/2026/09/11/500/0/6000/3000/644/322/60/0/32161c4_ftp-1-huljk38qn5aa-2026-09-11t093419z-396444773-rc2xgnab5qo1-rtrmadp-3-france-budget.JPG"
+        },
+        {
+          "id": "pnews-8154799e3234",
+          "title": "Frappes américaines à Cuba : La Havane visée, vives réactions internationales",
+          "summary": "Des installations militaires ont été touchées par des tirs américains, provoquant une onde de choc diplomatique.",
+          "paragraphs": [
+            "Dans la nuit, des frappes aériennes attribuées aux États-Unis ont touché une infrastructure militaire à La Havane, marquant une escalade majeure et inattendue dans les relations bilatérales entre Washington et le régime cubain.",
+            "Le président cubain Miguel Diaz-Canel a immédiatement condamné une agression injustifiée, affirmant que l'île ne céderait à aucune intimidation ni contrainte. De son côté, l'administration américaine a justifié l'opération par des impératifs de sécurité nationale.",
+            "Cette action militaire a suscité de vives condamnations à travers le monde, notamment en Europe, et a entraîné des perturbations immédiates du trafic aérien régional ainsi que des rassemblements de protestation."
+          ],
+          "author": "Chloé LAUVERGNIER",
+          "sourceName": "France 24",
+          "sourceShort": "F24",
+          "sourceColor": "#0086C9",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 9.4,
+          "isBreaking": true,
+          "publishedAt": "2026-12-28T21:46:30Z",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines",
+          "imageUrl": "https://s.france24.com/media/display/2b7b332c-02fe-11f2-a65a-c96e65c7c051/w:1024/p:16x9/image2-159.png"
+        },
+        {
+          "id": "pnews-b29520623bd0",
+          "title": "Cuba : Donald Trump maintient le flou sur sa stratégie et évoque de nouvelles frappes",
+          "summary": "Le président américain défend une action préventive tout en s'attirant de vives critiques de l'opposition.",
+          "paragraphs": [
+            "Interrogé sur les motivations des frappes menées contre La Havane, Donald Trump a affirmé que les autorités cubaines préparaient de nouveaux armements hostiles, sans pour autant fournir d'éléments tangibles pour étayer ses accusations.",
+            "Cette intervention a immédiatement provoqué une levée de boucliers au Congrès américain. Le chef de file des démocrates au Sénat, Chuck Schumer, a vertement critiqué ce qu'il qualifie d'« aventurisme militaire imprudent » risquant de déstabiliser durablement la région des Caraïbes.",
+            "Le locataire de la Maison-Blanche a quant à lui refusé d'exclure de futures opérations si la situation ne connaissait pas d'évolution favorable selon les critères de Washington."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T19:40:08Z",
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/28/23/0/5683/2841/644/322/60/0/07232fe_ftp-1-637wun3jiiqn-2312016380.jpg"
+        },
+        {
+          "id": "pnews-b1fa2c890553",
+          "title": "La Clusaz porte plainte après une fausse vidéo virale d'accident mortel",
+          "summary": "La station de ski dénonce la diffusion malveillante d'une infox publiée le jour de Noël.",
+          "paragraphs": [
+            "La station alpine de La Clusaz a annoncé avoir déposé plainte suite à la publication sur les réseaux sociaux d'une fausse vidéo alarmiste annonçant un prétendu accident mortel survenu sur l'un de ses équipements majeurs.",
+            "Diffusée le 25 décembre par un compte se faisant passer pour un média d'information, cette fausse nouvelle a rapidement généré un fort émoi auprès du public et des vacanciers présents sur place en pleine période de fêtes.",
+            "La municipalité et les gestionnaires du domaine entendent ainsi réagir fermement face à la prolifération de contenus trompeurs susceptibles de nuire gravement à l'économie locale et à la sécurité publique."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 7.7,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T20:59:18Z",
+          "url": "https://www.franceinfo.fr/faits-divers/la-station-de-la-clusaz-porte-plainte-apres-la-diffusion-d-une-fausse-video-annoncant-un-accident-mortel-sur-une-attraction-du-domaine-skiable_8347637.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/iIEgvkL9qEWtBWrMYuodTCTj_Zc/0x0:800x450/432x243/filters:format(jpg)/2026/12/28/6b32cd858f9b2406697961.jpeg"
+        },
+        {
+          "id": "pnews-7ed0495dbc15",
+          "title": "Aide au logement ou avantage fiscal : le choix difficile de 173 000 étudiants",
+          "summary": "Une mesure budgétaire votée pour la rentrée 2027 oblige de nombreux foyers à arbitrer entre deux dispositifs.",
+          "paragraphs": [
+            "À la suite de l'adoption du dernier budget, près de 173 000 étudiants se retrouveront confrontés à un arbitrage délicat dès la rentrée 2027 : opter pour le bénéfice des aides personnelles au logement ou maintenir l'avantage fiscal rattaché au foyer fiscal de leurs parents.",
+            "Ce dispositif restrictif vise spécifiquement les familles dont les revenus dépassent un seuil fixé à 30 000 euros de revenu par part, une disposition conçue pour générer environ 60 millions d'euros d'économies pour les finances publiques.",
+            "Cette règle nouvelle suscite déjà des inquiétudes parmi les associations étudiantes et les familles, qui redoutent une précarisation accrue pour la classe moyenne inférieure."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T19:26:02Z",
+          "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/phNjg_SfsfdQ7aNiGucSjtxvIOs/0x219:4256x2613/432x243/filters:format(jpg)/2026/12/28/6b32b798ee5a0341951325.jpg"
+        },
+        {
+          "id": "pnews-ef7a1a5b4d10",
+          "title": "Google interdit l'utilisation de Gemini pour concevoir des outils de piratage",
+          "summary": "À l'instar d'OpenAI et Anthropic, le géant de la tech durcit sa politique d'utilisation pour ses modèles d'IA.",
+          "paragraphs": [
+            "Google a annoncé le déploiement de nouveaux garde-fous au sein de sa gamme de modèles d'intelligence artificielle Gemini afin d'empêcher leur détournement à des fins de compromission cryptographique.",
+            "Cette mise à jour des conditions d'utilisation interdit explicitement l'exploitation de l'IA pour casser, contourner ou affaiblir des protocoles de chiffrement largement répandus et sécurisés.",
+            "Cette décision aligne Google sur les positions prises récemment par ses principaux concurrents du secteur, illustrant une prise de conscience collective face aux risques de prolifération d'outils cybercriminels automatisés."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T15:47:05Z",
+          "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
+        },
+        {
+          "id": "pnews-7a31939b71a3",
+          "title": "La NASA consolide les Accords Artemis avec la participation de 40 % des nations",
+          "summary": "L'agence spatiale américaine aborde l'année 2027 avec un réseau mondial élargi pour l'exploration lunaire.",
+          "paragraphs": [
+            "À l'aube de l'année 2027, la NASA enregistre une progression notable de son initiative internationale avec près de 40 % des pays du monde désormais engagés dans le cadre des Accords Artemis.",
+            "Ces accords, conçus pour encadrer des activités d'exploration spatiale pacifiques, transparentes et responsables, rassemblent désormais environ les deux tiers des signataires du Traité sur l'espace extra-atmosphérique de 1967.",
+            "Cette dynamique confirme la volonté internationale de structurer juridiquement et scientifiquement le retour durable de l'humanité sur la Lune et la future exploitation des ressources planétaires."
+          ],
+          "author": "Elizabeth Shaw",
+          "sourceName": "NASA Breaking News",
+          "sourceShort": "NAS",
+          "sourceColor": "#1D4ED8",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.1,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T20:58:44Z",
+          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048"
+        }
+      ]
+    },
     {
       "id": "2026-12-28-morning",
       "date": "2026-12-28",
