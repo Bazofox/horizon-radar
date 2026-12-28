@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T21:56:12Z",
-  "updatedAtParis": "28/12/2026 22:56",
+  "generatedAt": "2026-12-28T23:45:36Z",
+  "updatedAtParis": "29/12/2026 00:45",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-229a4b9f02b9",
+      "title": "Frappes américaines sur Cuba : Washington et La Havane s'affirment au bord du gouffre",
+      "summary": "Les États-Unis ont mené des frappes aériennes contre La Havane dans la nuit, provoquant la rupture des relations diplomatiques par Cuba et une onde de choc géopolitique internationale.",
+      "paragraphs": [
+        "Dans un retour spectaculaire aux heures les plus tendues de la guerre froide, l'administration de Donald Trump a ordonné des bombardements ciblés sur le port et des infrastructures militaires à La Havane, invoquant une impérieuse menace sécuritaire.",
+        "Le président cubain Miguel Diaz-Canel a immédiatement réagi en rompant les liens diplomatiques avec Washington, tout en affirmant que son pays ne céderait à aucune intimidation, tandis que Donald Trump n'exclut pas de nouvelles actions.",
+        "Cette escalade soudaine provoque des ondes de choc diplomatiques mondiales, le Mexique exigeant le respect de la souveraineté cubaine et l'Europe s'inquiétant de la déstabilisation de la région des Caraïbes."
+      ],
+      "author": "France 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.5,
+      "isBreaking": true,
+      "publishedAt": "2026-12-28T22:39:27Z",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261228-usa-cuba-le-retour-d-un-bras-de-fer-historique",
+      "imageUrl": "https://s.france24.com/media/display/a963f9e4-030e-11f2-b2d5-b345180e84f4/w:1024/p:16x9/JT00025183-VOD-00062158-CS2200.jpg"
+    },
     {
       "id": "pnews-8154799e3234",
       "title": "Frappes américaines à Cuba : La Havane visée, vives réactions internationales",
@@ -31,25 +52,46 @@
       "imageUrl": "https://s.france24.com/media/display/2b7b332c-02fe-11f2-a65a-c96e65c7c051/w:1024/p:16x9/image2-159.png"
     },
     {
-      "id": "pnews-1676a1786fa1",
-      "title": "Frappes américaines sur Cuba : Donald Trump évoque de futures négociations tout en menaçant…",
-      "summary": "Au lendemain des frappes menées par Washington contre des installations à La Havane, le président américain défend son intervention militaire tout en agitant la menace d'une nouvelle offensive.",
+      "id": "pnews-d98d15f21a0a",
+      "title": "Cyberattaque massive au Japon : 300 000 dossiers compromis sur le portail gouvernemental",
+      "summary": "L'Agence numérique japonaise a suspendu plusieurs services en ligne après une intrusion non autorisée ayant potentiellement exposé des données sensibles.",
       "paragraphs": [
-        "Quelques heures après l'attaque menée par des chasseurs F-35 contre des infrastructures militaires et navales cubaines, Donald Trump s'est exprimé depuis sa résidence de Mar-a-Lago. Tout en affirmant que de futures négociations restent envisageables, il a averti le régime castriste que d'autres actions d'envergure pourraient suivre si nécessaire.",
-        "De son côté, le gouvernement cubain a vigoureusement dénoncé une agression qu'il qualifie de lâche et infondée, niant catégoriquement développer des armes offensives menaçant le territoire américain. Les autorités locales soulignent que les forces armées de l'île se tiennent prêtes à riposter face à toute escalade supplémentaire.",
-        "Cette intervention surprise suscite de vives réactions à l'international. Alors que plusieurs gouvernements latino-américains expriment leur profonde préoccupation, l'Union européenne et les États-Unis ont pris des mesures restrictives interdisant le survol de l'espace aérien cubain par leurs compagnies aériennes commerciales."
+        "L'incident de cybersécurité touche directement le « My Number Portal », un système d'application gouvernemental centralisé qui sert de pierre angulaire aux services administratifs numériques au Japon.",
+        "Près de 300 000 personnes pourraient voir leurs informations personnelles compromises, obligeant les autorités à couper en urgence les passerelles informatiques concernées pour mener des investigations approfondies.",
+        "Cet événement relance le débat crucial sur la résilience des infrastructures numériques étatiques face à la sophistication croissante des cyberattaques ciblant les services publics."
       ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
+      "author": "BleepingComputer",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T22:51:08Z",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/28/japan.jpg"
+    },
+    {
+      "id": "pnews-05570a74186c",
+      "title": "Frappes contre Cuba : la présidente du Mexique brise la neutralité et exige le dialogue",
+      "summary": "Claudia Sheinbaum a condamné l'intervention américaine et rappelé l'aide humanitaire fournie par son pays, actant un virage diplomatique régional majeur.",
+      "paragraphs": [
+        "Rompant avec la tradition de non-ingérence stricte observée jusqu'ici par Mexico, la présidente mexicaine Claudia Sheinbaum a exigé le respect inconditionnel de la souveraineté cubaine au lendemain des frappes de Washington.",
+        "Le Mexique, qui fournit déjà un soutien énergétique et humanitaire à l'île, s'inquiète ouvertement de l'embrasement de sa zone frontalière et appelle à une désescalade immédiate par la voie diplomatique.",
+        "Cette prise de position isole un peu plus la stratégie unilatérale américaine en Amérique latine et place les gouvernements voisins face à un choix géopolitique délicat."
+      ],
+      "author": "France 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
       "pillar": "geopolitique",
       "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.4,
-      "isBreaking": true,
-      "publishedAt": "2026-12-28T16:59:50Z",
-      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-donald-trump-defend-les-attaques-sur-cuba_8347289.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/LngFhpZZK7vQ2QDjlR_R9s_Ihdk/0x0:7852x4416/432x243/filters:format(jpg)/2026/12/28/6b3280d52b528648635960.jpg"
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T22:21:37Z",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-la-pr%C3%A9sidente-du-mexique-sort-de-sa-position-de-non-ing%C3%A9rence-et-appelle-au-dialogue",
+      "imageUrl": "https://s.france24.com/media/display/038a4dfc-0309-11f2-9061-b345180e84f4/w:1024/p:16x9/NW329967-O-01-20261228-01.jpg"
     },
     {
       "id": "pnews-7a31939b71a3",
@@ -73,6 +115,27 @@
       "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048"
     },
     {
+      "id": "pnews-4d67993bdc1e",
+      "title": "Panne mondiale des plateformes LMS : Blackboard confirme une cyberattaque",
+      "summary": "Le géant de l'éducation en ligne a coupé ses services pour contenir une intrusion informatique ayant affecté plusieurs environnements clients.",
+      "paragraphs": [
+        "Les utilisateurs de Blackboard à travers le monde ont fait face à une interruption prolongée de leurs services de gestion d'apprentissage (LMS), impactant de nombreuses universités et institutions.",
+        "La firme a fini par admettre qu'une brèche de sécurité était à l'origine de cette coupure d'urgence, nécessitant la mise hors ligne de pans entiers de son infrastructure pour sécuriser les données.",
+        "Cette attaque envers un acteur central de l'EdTech illustre la vulnérabilité chronique des plateformes éducatives face aux intrusions ciblées."
+      ],
+      "author": "BleepingComputer",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 6.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T21:37:41Z",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/28/blackboard.jpg"
+    },
+    {
       "id": "pnews-b1fa2c890553",
       "title": "La Clusaz porte plainte après une fausse vidéo virale d'accident mortel",
       "summary": "La station de ski dénonce la diffusion malveillante d'une infox publiée le jour de Noël.",
@@ -92,6 +155,27 @@
       "publishedAt": "2026-12-28T20:59:18Z",
       "url": "https://www.franceinfo.fr/faits-divers/la-station-de-la-clusaz-porte-plainte-apres-la-diffusion-d-une-fausse-video-annoncant-un-accident-mortel-sur-une-attraction-du-domaine-skiable_8347637.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/iIEgvkL9qEWtBWrMYuodTCTj_Zc/0x0:800x450/432x243/filters:format(jpg)/2026/12/28/6b32cd858f9b2406697961.jpeg"
+    },
+    {
+      "id": "pnews-0766c2e98e6b",
+      "title": "Sécurité crypto : Bitget Wallet dément toute compromission après une vague de faux agents IA",
+      "summary": "Des clones malveillants d'outils d'intelligence artificielle ont été diffusés pour siphonner les clés privées des utilisateurs de portefeuilles numériques.",
+      "paragraphs": [
+        "La plateforme Bitget Wallet a dû monter au créneau pour clarifier sa situation après la découverte de faux outils d'agents IA mis en ligne le jour de Noël dans le but manifeste de dérober des fonds.",
+        "Ces répliques trompeuses visaient à intercepter les clés privées des investisseurs et à détourner automatiquement les transferts de cryptomonnaies vers des adresses aux mains de pirates informatiques.",
+        "L'incident souligne la recrudescence des arnaques sophistiquées combinant l'ingénierie sociale et l'écosystème en plein essor des assistants dopés à l'intelligence artificielle."
+      ],
+      "author": "Cointelegraph",
+      "sourceName": "Cointelegraph",
+      "sourceShort": "CT",
+      "sourceColor": "#B8860B",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.1,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T21:14:45Z",
+      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZ5JS0HKNFAFYF7ZADZPX2N/hi-can-ai-bots-verify-you.png"
     },
     {
       "id": "pnews-dab35e2fa912",
@@ -136,6 +220,69 @@
       "imageUrl": "https://img.lemde.fr/2026/12/28/23/0/5683/2841/644/322/60/0/07232fe_ftp-1-637wun3jiiqn-2312016380.jpg"
     },
     {
+      "id": "pnews-c30bed34fb48",
+      "title": "Aviation civile : l'espace aérien cubain fermé après les frappes, chaos en vue dans les Cara…",
+      "summary": "Les autorités aéronautiques mondiales ont interdit le survol de Cuba, perturbant durablement les couloirs aériens de la région.",
+      "paragraphs": [
+        "Conséquence directe des frappes américaines et des risques avérés de tirs de missiles et de défense antiaérienne, les principales agences de régulation aérienne ont ordoncé le contournement total de l'espace aérien cubain.",
+        "Cette décision paralyse les routes commerciales reliant l'Amérique du Nord et du Sud à l'arc caribéen, forçant les compagnies aériennes à de grands détours et alourdissant leurs coûts opérationnels.",
+        "La mesure aggrave un peu plus la situation économique et logistique d'une île déjà asphyxiée par les sanctions et désormais coupée des grands axes de transit mondiaux."
+      ],
+      "author": "Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T20:28:17Z",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/24/308/0/6851/3425/644/322/60/0/08545ba_ftp-1-rhosqs0um3ra-afp-e3db3qd.jpg"
+    },
+    {
+      "id": "pnews-1676a1786fa1",
+      "title": "Frappes américaines sur Cuba : Donald Trump évoque de futures négociations tout en menaçant…",
+      "summary": "Au lendemain des frappes menées par Washington contre des installations à La Havane, le président américain défend son intervention militaire tout en agitant la menace d'une nouvelle offensive.",
+      "paragraphs": [
+        "Quelques heures après l'attaque menée par des chasseurs F-35 contre des infrastructures militaires et navales cubaines, Donald Trump s'est exprimé depuis sa résidence de Mar-a-Lago. Tout en affirmant que de futures négociations restent envisageables, il a averti le régime castriste que d'autres actions d'envergure pourraient suivre si nécessaire.",
+        "De son côté, le gouvernement cubain a vigoureusement dénoncé une agression qu'il qualifie de lâche et infondée, niant catégoriquement développer des armes offensives menaçant le territoire américain. Les autorités locales soulignent que les forces armées de l'île se tiennent prêtes à riposter face à toute escalade supplémentaire.",
+        "Cette intervention surprise suscite de vives réactions à l'international. Alors que plusieurs gouvernements latino-américains expriment leur profonde préoccupation, l'Union européenne et les États-Unis ont pris des mesures restrictives interdisant le survol de l'espace aérien cubain par leurs compagnies aériennes commerciales."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.4,
+      "isBreaking": true,
+      "publishedAt": "2026-12-28T16:59:50Z",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-donald-trump-defend-les-attaques-sur-cuba_8347289.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/LngFhpZZK7vQ2QDjlR_R9s_Ihdk/0x0:7852x4416/432x243/filters:format(jpg)/2026/12/28/6b3280d52b528648635960.jpg"
+    },
+    {
+      "id": "pnews-769f87ec4ab5",
+      "title": "Alerte critique : HaloPSA exhorte ses utilisateurs à déconnecter leurs serveurs",
+      "summary": "Une faille zero-day critique exploitée activement dans la nature pousse l'éditeur à recommander une déconnexion immédiate des plateformes auto-hébergées.",
+      "paragraphs": [
+        "Les équipes de HaloPSA publient un avertissement pressant à l'attention des fournisseurs de services gérés (MSP) utilisant des instances auto-hébergées de leur logiciel, suite à la publication en ligne d'un exploit fonctionnel.",
+        "La vulnérabilité zero-day permet à des attaquants de compromettre l'intégrité des serveurs non patchés, constituant une porte d'entrée royale vers les réseaux des clients de ces prestataires informatiques.",
+        "Une migration d'urgence hors ligne des environnements vulnérables est exigée en attendant le déploiement de correctifs de sécurité robustes."
+      ],
+      "author": "BleepingComputer",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T19:59:35Z",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/10/21/cloud-servers.jpg"
+    },
+    {
       "id": "pnews-7ed0495dbc15",
       "title": "Aide au logement ou avantage fiscal : le choix difficile de 173 000 étudiants",
       "summary": "Une mesure budgétaire votée pour la rentrée 2027 oblige de nombreux foyers à arbitrer entre deux dispositifs.",
@@ -157,6 +304,27 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/phNjg_SfsfdQ7aNiGucSjtxvIOs/0x219:4256x2613/432x243/filters:format(jpg)/2026/12/28/6b32b798ee5a0341951325.jpg"
     },
     {
+      "id": "pnews-ec83ee15fccb",
+      "title": "Le site des données cadastrales français frappé par une cyberattaque",
+      "summary": "La Direction générale des Finances publiques a confirmé l'incident tout en rassurant sur l'étanchéité des portails fiscaux des particuliers.",
+      "paragraphs": [
+        "Le site internet gérant les données cadastrales a fait l'objet d'une cyberattaque d'envergure, poussant les équipes techniques à isoler les systèmes pour contenir la brèche et évaluer l'étendue des dégâts.",
+        "L'administration fiscale a toutefois tenu à apaiser les craintes en garantissant que les espaces sécurisés des particuliers et des professionnels sur impots.gouv.fr demeurent totalement hermétiques à cette incursion.",
+        "L'incident met une nouvelle fois en lumière la vulnérabilité des portails publics périphériques face à la menace persistante d'exfiltration de données administratives sensibles."
+      ],
+      "author": "Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T19:37:27Z",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-des-donnees-cadastrales-victime-d-une-cyberattaque_8347592.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/LGN23s3xS-3IrRAchQwl3w2A8lU/0x302:5808x3569/432x243/filters:format(jpg)/2026/08/08/6a76e6be8f1f3251959310.jpg"
+    },
+    {
       "id": "pnews-38f64de8fad9",
       "title": "L'or enregistre sa pire année depuis 2013 tandis que le bitcoin vacille",
       "summary": "Les marchés des métaux précieux et des cryptomonnaies subissent des pressions baissières notables en fin d'année.",
@@ -176,6 +344,27 @@
       "publishedAt": "2026-12-28T19:17:10Z",
       "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
       "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg"
+    },
+    {
+      "id": "pnews-c4902c59789a",
+      "title": "Tensions transatlantiques : Trump tacle Macron après les critiques françaises sur Cuba",
+      "summary": "En réaction aux condamnations de Paris, Donald Trump a vertement enjoint le président français de recentrer son attention sur les affaires intérieures.",
+      "paragraphs": [
+        "L'Elysée avait qualifié l'action militaire américaine à La Havane de violation flagrante du droit international, provoquant l'ire immédiate du locataire de la Maison-Blanche.",
+        "Interpellé sur cette position, Donald Trump a publiquement conseillé à Emmanuel Macron de se concentrer en priorité sur la gestion de la France plutôt que de s'immiscer dans les dossiers cubains.",
+        "Cet échange verbal illustre la fracture diplomatique grandissante entre Washington et ses alliés européens traditionnels face aux méthodes unilatérales de l'administration américaine."
+      ],
+      "author": "Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T19:19:55Z",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-sur-cuba-donald-trump-appelle-emmanuel-macron-a-se-concentrer-sur-la-france-plutot-que-sur-cuba_8347568.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/qTYGNN1Rdd3opvxSISFqSoN5SEc/0x412:1200x1087/432x243/filters:format(jpg)/2026/12/28/6b32b27153f0d857908191.jpg"
     },
     {
       "id": "pnews-5a9be909f527",
@@ -1079,195 +1268,6 @@
       "publishedAt": "2026-12-27T15:37:46Z",
       "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
       "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/27/rogers-header.jpg"
-    },
-    {
-      "id": "pnews-3c3fbe90d6e6",
-      "title": "Faible participation à la présidentielle en Serbie après les explosions",
-      "summary": "Les électeurs serbes boudent les urnes pour un scrutin crucial, assombri par la catastrophe industrielle qui a fait vingt morts début décembre.",
-      "paragraphs": [
-        "L'élection présidentielle serbe se déroule dans un climat de forte abstention, constituant un premier test électoral périlleux pour la Liste étudiante désormais majoritaire au Parlement.",
-        "Ce désintérêt des électeurs s'explique en grande partie par le traumatisme et la colère persistants suite aux explosions survenues le 12 décembre dans une usine d'armement, ayant coûté la vie à vingt personnes.",
-        "Le pouvoir en place peine à mobiliser face aux questions insistantes sur la sécurité industrielle et la transparence de l'État, fragilisant un peu plus le paysage politique du pays."
-      ],
-      "author": "FRANCE24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T16:14:53Z",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-en-serbie-faible-participation-%C3%A0-la-pr%C3%A9sidentielle-apr%C3%A8s-les-explosions",
-      "imageUrl": "https://s.france24.com/media/display/46ffa86a-0210-11f2-a799-b345180e84f4/w:1024/p:16x9/capture-469a7717.jpg"
-    },
-    {
-      "id": "pnews-a6c042652c55",
-      "title": "La BCE conseille de conserver du cash face à la menace des cyberattaques",
-      "summary": "Face à la recrudescence des attaques informatiques ciblant les infrastructures bancaires, la Banque centrale européenne recommande d'avoir des liquidités chez soi.",
-      "paragraphs": [
-        "La Banque centrale européenne (BCE) adopte une position prudente et recommande aux citoyens de conserver entre 70 et 100 euros en espèces par personne au sein de leur foyer.",
-        "Cette consigne intervient dans un contexte de multiplication des cyberattaques sophistiquées qui font craindre des pannes généralisées ou des blocages temporaires des réseaux de paiement numérique.",
-        "Si l'usage du paiement électronique ne cesse de progresser, cet avertissement souligne la vulnérabilité persistante des infrastructures financières face aux risques cyber."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T15:01:52Z",
-      "url": "https://www.bfmtv.com/economie/economie-social/france/la-bce-conseille-de-garder-70-a-100-euros-en-especes-par-personne-dans-un-foyer-les-cyberattaques-a-repetition-pourraient-finalement-enrayer-le-declin-du-cash_AD-202612270156.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/h-hPNPLOn2TaKWwye-HPVpVxkeE=/0x53:2048x1205/800x0/images/Une-liasse-de-billets-de-banque-especes-cash-2380644.jpg"
-    },
-    {
-      "id": "pnews-7ae5d5093d75",
-      "title": "Google déploie des garanties de cryptanalyse renforcées pour Gemini",
-      "summary": "Google DeepMind annonce de nouveaux garde-fous cryptographiques pour sécuriser son modèle d'IA Gemini contre les attaques sophistiquées.",
-      "paragraphs": [
-        "Face aux risques croissants de détournement et d'attaques par injection de code sur les grands modèles de langage, Google DeepMind a dévoilé de nouvelles barrières de sécurité dédiées à Gemini. Ces protocoles de cryptanalyse visent à auditer en continu les vulnérabilités algorithmiques.",
-        "L'initiative intervient alors que les chercheurs en cybersécurité peinent à suivre le rythme des innovations en intelligence artificielle, créant de nouvelles surfaces d'attaque pour les acteurs malveillants étatiques et non étatiques.",
-        "Ces travaux de sécurisation illustrent la prise de conscience des géants de la tech quant aux risques systémiques posés par le déploiement à grande échelle de modèles d'IA autonomes et interconnectés."
-      ],
-      "author": "rbinv",
-      "sourceName": "Hacker News",
-      "sourceShort": "HN",
-      "sourceColor": "#E05A2B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T15:01:07Z",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "imageUrl": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw"
-    },
-    {
-      "id": "pnews-2439b5d51133",
-      "title": "Nvidia s'accapare une part record de la capacité mondiale de puces EUV",
-      "summary": "Le géant des semi-conducteurs absorbe désormais près de 10 % de la capacité mondiale de lithographie extrême, illustrant l'appétit insatiable de l'IA.",
-      "paragraphs": [
-        "Les dernières données publiées mettent en lumière la domination écrasante de Nvidia dans l'écosystème mondial des semi-conducteurs. L'entreprise utilise désormais entre 6 et 9 % de la capacité mondiale de production par lithographie dans l'ultraviolet extrême (EUV), une technologie de pointe indispensable à la fabrication des puces les plus avancées.",
-        "En comparaison, cette part ne s'élevait qu'à 1 % en 2023, illustrant l'accélération fulgurante des investissements dans l'intelligence artificielle générative et la course aux processeurs graphiques de nouvelle génération.",
-        "Cette concentration des ressources de pointe pose toutefois des questions logistiques et stratégiques majeures pour l'industrie, alors que l'accès aux machines EUV, principalement fabriquées par ASML, reste le principal goulot d'étranglement de toute l'industrie technologique mondiale."
-      ],
-      "author": "acossta",
-      "sourceName": "Hacker News",
-      "sourceShort": "HN",
-      "sourceColor": "#E05A2B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T13:29:24Z",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "imageUrl": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png"
-    },
-    {
-      "id": "pnews-12ed382ae8ae",
-      "title": "Fromages AOP menacés aux USA : Paris réclame une riposte européenne",
-      "summary": "Une nouvelle loi agricole américaine autorise l'utilisation de noms protégés, provoquant la colère des producteurs français et européens.",
-      "paragraphs": [
-        "Entrée en vigueur le 23 décembre, une nouvelle législation agricole américaine autorise les producteurs locaux à utiliser des dénominations jusqu'ici strictement protégées par les labels AOP. Sont directement visés des fromages emblématiques comme le camembert et le brie, mais aussi des spécialités charcutières européennes.",
-        "Face à ce camouflet pour le patrimoine gastronomique du Vieux Continent, le gouvernement français est monté au créneau pour exiger une réponse ferme et coordonnée à l'échelle de l'Union européenne. Les syndicats agricoles réclament déjà l'instauration de surtaxes ciblées sur les produits américains importés.",
-        "Ce différend commercial s'ajoute à une liste déjà longue de contentieux transatlantiques sur la protection des indications géographiques, un sujet jugé stratégique pour la préservation de la valeur ajoutée agricole européenne."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T13:52:37Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/agriculture/bientot-des-camemberts-et-du-brie-americains-le-gouvernement-appelle-a-une-reponse-europeenne-les-agriculteurs-francais-reclament-deja-des-surtaxes_AD-202612270144.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/2NP8taHnHOTWJXghNbLDzM9dcnU=/0x40:768x472/800x0/images/Un-camembert-a-Quimper-le-13-aout-2025-2122422.jpg"
-    },
-    {
-      "id": "pnews-ebe9f4b969ef",
-      "title": "Un \"Milei 2.0\" en Colombie : le président veut tailler dans la bureaucratie",
-      "summary": "Élu avec un programme ultralibéral, le nouveau président colombien annonce une réduction drastique des dépenses publiques grâce au numérique.",
-      "paragraphs": [
-        "Inspiré par les méthodes radicales de Javier Milei en Argentine, le président colombien Abelardo De La Espriella a érigé la lutte contre la bureaucratie en priorité absolue de son mandat.",
-        "L'exécutif prévoit de réduire de 40 % le coût global de l'appareil bureaucratique de l'État, assumant pleinement la suppression de nombreux postes de fonctionnaires au nom de l'efficacité budgétaire.",
-        "Pour opérer cette transformation, le gouvernement compte s'appuyer massivement sur l'intelligence artificielle et l'automatisation des services publics, une approche technologique et politique qui bouscule les équilibres sociaux traditionnels du pays."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T13:20:27Z",
-      "url": "https://www.bfmtv.com/economie/international/un-milei-2-0-en-amerique-latine-le-president-colombien-veut-reduire-de-40-le-cout-de-la-bureaucratie-et-la-transformer-grace-a-l-ia_AV-202612270140.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5t7Ca7wgy1lfU1C3g9oE_ssfqjo=/0x106:2048x1258/800x0/images/Abelardo-de-la-Espriella-est-devenu-ce-vendredi-7-aout-le-nouveau-president-de-la-Colombie-2330083.jpg"
-    },
-    {
-      "id": "pnews-b3d869fb5c2f",
-      "title": "Korean Air absorbe Asiana et intègre le gotha mondial du transport",
-      "summary": "La compagnie sud-coréenne finalise sa fusion stratégique et s'impose durablement parmi les vingt géants mondiaux du secteur aérien.",
-      "paragraphs": [
-        "Le paysage de l'aviation civile asiatique se recompose avec la finalisation du rapprochement entre Korean Air et sa compatriote Asiana, effective depuis le milieu du mois de décembre.",
-        "Grâce à cette acquisition d'envergure, la compagnie nationale intègre le top 20 mondial des transporteurs réguliers en nombre de sièges offerts, consolidant le statut de Séoul comme un hub incontournable.",
-        "Cette concentration des acteurs majeurs intervient dans un contexte de forte reprise du trafic international, permettant au transporteur de renforcer sa compétitivité face aux mastodontes du Golfe et occidentaux."
-      ],
-      "author": "Rédaction Le Monde Économie",
-      "sourceName": "Le Monde Économie",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T13:00:08Z",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/21/0/0/7467/3733/644/322/60/0/f8f92ae_upload-1-e3i9ftxt20u0-2026-03-31t054122z-1666109634-rc2hfkai4qa7-rtrmadp-3-koreanair-management.JPG"
-    },
-    {
-      "id": "pnews-bda3dfdff5ea",
-      "title": "« StravaLeaks » : les déplacements de Poutine trahis par ses gardes du corps",
-      "summary": "Des données issues d'applications sportives révèlent par inadvertance des informations sensibles sur le Kremlin.",
-      "paragraphs": [
-        "Une nouvelle investigation confirme les failles de sécurité majeures engendrées par l'utilisation de services de suivi sportif connectés au sein des cercles de pouvoir russes.",
-        "Malgré les précédents avertissements, des membres de la garde rapprochée de Vladimir Poutine ont continué de publier leurs parcours d'entraînement, trahissant des résidences et déplacements top-secrets.",
-        "Cette fuite involontaire illustre la difficulté persistante pour les services de renseignement d'imposer une stricte hygiène numérique face à l'omniprésence des objets connectés."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T11:00:13Z",
-      "url": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/22/61/0/1920/960/644/322/60/0/a2446d2_upload-1-ckn1yybzaxsc-strava-villas-poutine-sans.png"
-    },
-    {
-      "id": "pnews-557f2e448c02",
-      "title": "Disparition de Joy en Meurthe-et-Moselle : les recherches s'intensifient",
-      "summary": "La piste accidentelle est privilégiée par les enquêteurs alors que le canal de Bauzemont est sondé.",
-      "paragraphs": [
-        "Les investigations se poursuivent activement en Meurthe-et-Moselle pour retrouver l'adolescente de 15 ans, portée disparue depuis jeudi au milieu de la nuit.",
-        "La découverte de la trottinette électrique, du téléphone portable et de la cigarette électronique de la jeune fille près d'un canal oriente les recherches des forces de l'ordre vers cette zone aquatique.",
-        "Les autorités locales procèdent à des opérations minutieuses et au vidage progressif du cours d'eau, tandis que les proches refusent d'envisager la thèse d'une fugue volontaire."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T11:31:17Z",
-      "url": "https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/A7V_yOYEc6RxanCjcwBDcLMBJZQ/0x0:8156x4587/432x243/filters:format(jpg)/2026/12/27/6b30eacd09d16510164042.jpg"
     }
   ],
   "briefings": [
