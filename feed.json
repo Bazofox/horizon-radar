@@ -1,8 +1,96 @@
 {
-  "generatedAt": "2026-12-27T12:35:06Z",
-  "latestDate": "2026-12-27",
-  "totalBriefings": 3,
+  "generatedAt": "2026-12-28T15:29:03Z",
+  "latestDate": "2026-12-28",
+  "totalBriefings": 4,
   "items": [
+    {
+      "id": "2026-12-28-amendes-gouv-fr-suspendu-suite-a-une-suspi-c7718a43",
+      "date": "2026-12-28",
+      "profile": "resilience-fr",
+      "profileLabel": "Résilience & Crises France",
+      "title": "Amendes.gouv.fr suspendu suite à une suspicion d'attaque",
+      "score": 6.0,
+      "summary": "Le site institutionnel amendes.gouv.fr est suspendu depuis quatre jours, soit le 24 décembre, à la suite d'une suspicion d'attaque et d'une revendication concernant un vol potentiellement lié aux infrastructures d'un prestataire. Les autorités confirment qu'aucune prolongation automatique des délais n'est accordée pour l'instant, invitant les usagers à se tourner vers des alternatives physiques ou téléphoniques (chèque, serveur vocal, buralistes ou terminaux de La Française des Jeux).",
+      "url": "https://next.ink/275689/amendes-gouv-fr-toujours-suspendu-quatre-jours-apres-une-suspicion-dattaque/",
+      "hookIdea": "Hook (3s) : « Impossible de payer votre amende en ligne ? » — Angle : Le site amendes.gouv.fr est hors service, voici comment régler vos PV par courrier ou chez le buraliste sans rater les délais minorés.",
+      "seoAngle": "",
+      "tags": [
+        "cyberattaque",
+        "service-public",
+        "securite-informatique",
+        "numerique"
+      ]
+    },
+    {
+      "id": "2026-12-28-la-dette-technique-face-aux-agents-de-code-dc93127d",
+      "date": "2026-12-28",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "La dette technique face aux agents de code",
+      "score": 7.0,
+      "summary": "Simon Willison explique que son utilisation intensive des agents de code a considérablement réduit sa tolérance envers la dette technique. Alors qu'elle constituait auparavant un compromis de développement à long terme, la restructuration de code peut désormais être déléguée à un agent en quelques minutes sous forme de simple « quête secondaire ».",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "coding-agents",
+        "dev-tools",
+        "technical-debt",
+        "productivity"
+      ]
+    },
+    {
+      "id": "2026-12-28-sortie-d-openssh-10-7-c91111c8",
+      "date": "2026-12-28",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Sortie d'OpenSSH 10.7",
+      "score": 6.0,
+      "summary": "OpenSSH 10.7 est sorti avec un nombre inédit de corrections de bugs et de correctifs de sécurité, cumulant en 2,5 mois plus de changements que sur l'ensemble de l'année 2025. Cette version apporte également une première réponse face aux incertitudes pesant sur la cryptographie classique (corps finis et courbes elliptiques en 256 bits). La suppression de certaines options de compression et l'évolution des types de clés par défaut génèrent toutefois des inquiétudes dans la communauté.",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "security",
+        "dev-tools",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "2026-12-28-m4-max-sous-linux-jusqu-a-2-8-fois-d-auton-82c2939b",
+      "date": "2026-12-28",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "M4 Max sous Linux : jusqu'à 2,8 fois d'autonomie en plus",
+      "score": 6.0,
+      "summary": "Des tests préliminaires indiquent que faire tourner Linux sur un M4 Max permet d'atteindre une autonomie au repos nettement supérieure à macOS, avec une consommation de 2,56 W contre 4,78 W (soit 39 heures d'autonomie au repos contre 21). Ces résultats reposent toutefois sur des échantillons courts de 12 secondes avec une faible luminosité.",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "linux",
+        "hardware",
+        "dev-tools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "2026-12-28-publication-de-depots-git-via-un-generateu-e9cd88cc",
+      "date": "2026-12-28",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Publication de dépôts Git via un générateur de site statique",
+      "score": 6.0,
+      "summary": "Alex Chan détaille la migration de ses projets publics hébergés sur GitHub vers un stockage statique personnel. Cette méthode s'appuie sur le protocole « dumb » de Git, permettant de diffuser une copie en lecture seule d'un dépôt par simple HTTP statique.",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "open-source",
+        "git",
+        "dev-tools"
+      ]
+    },
     {
       "id": "2026-12-27-impact-des-agents-de-code-sur-la-tolerance-6804ee96",
       "date": "2026-12-27",
