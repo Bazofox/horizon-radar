@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T13:59:17Z",
-  "updatedAtParis": "28/12/2026 14:59",
+  "generatedAt": "2026-12-28T17:08:01Z",
+  "updatedAtParis": "28/12/2026 18:08",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-1676a1786fa1",
+      "title": "Frappes américaines sur Cuba : Donald Trump évoque de futures négociations tout en menaçant…",
+      "summary": "Au lendemain des frappes menées par Washington contre des installations à La Havane, le président américain défend son intervention militaire tout en agitant la menace d'une nouvelle offensive.",
+      "paragraphs": [
+        "Quelques heures après l'attaque menée par des chasseurs F-35 contre des infrastructures militaires et navales cubaines, Donald Trump s'est exprimé depuis sa résidence de Mar-a-Lago. Tout en affirmant que de futures négociations restent envisageables, il a averti le régime castriste que d'autres actions d'envergure pourraient suivre si nécessaire.",
+        "De son côté, le gouvernement cubain a vigoureusement dénoncé une agression qu'il qualifie de lâche et infondée, niant catégoriquement développer des armes offensives menaçant le territoire américain. Les autorités locales soulignent que les forces armées de l'île se tiennent prêtes à riposter face à toute escalade supplémentaire.",
+        "Cette intervention surprise suscite de vives réactions à l'international. Alors que plusieurs gouvernements latino-américains expriment leur profonde préoccupation, l'Union européenne et les États-Unis ont pris des mesures restrictives interdisant le survol de l'espace aérien cubain par leurs compagnies aériennes commerciales."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.4,
+      "isBreaking": true,
+      "publishedAt": "2026-12-28T16:59:50Z",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-donald-trump-defend-les-attaques-sur-cuba_8347289.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/LngFhpZZK7vQ2QDjlR_R9s_Ihdk/0x0:7852x4416/432x243/filters:format(jpg)/2026/12/28/6b3280d52b528648635960.jpg"
+    },
     {
       "id": "pnews-c8a76da0d2d0",
       "title": "Frappes américaines à Cuba : Washington cible des entrepôts de drones à La Havane",
@@ -29,6 +50,195 @@
       "publishedAt": "2026-12-28T13:55:04Z",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-sur-l-%C3%AEle-communiste",
       "imageUrl": "https://s.france24.com/media/display/73b74d66-02bc-11f2-ad5e-216aed18483f/w:1024/p:16x9/AP26362455428134.jpg"
+    },
+    {
+      "id": "pnews-5a9be909f527",
+      "title": "Viol de l'espace aérien finlandais : Poutine invoque une « défaillance technique » auprès d'…",
+      "summary": "Vladimir Poutine a contacté son homologue finlandais pour lui confirmer qu'un missile russe avait pénétré l'espace aérien de l'OTAN par accident, un incident inédit depuis la Seconde Guerre mondiale.",
+      "paragraphs": [
+        "L'incident diplomatique et militaire survenu le 23 décembre dernier connaît un premier rebondissement officiel. Lors d'un échange téléphonique à son initiative, le président russe Vladimir Poutine a admis auprès du président finlandais Alexander Stubb qu'un missile de croisière avait bien violé la frontière aérienne finlandaise.",
+        "Pour justifier cette incursion, le Kremlin a défendu la thèse d'une simple « défaillance technique », cherchant ainsi à désamorcer les tensions avec les pays de l'Union européenne et l'Alliance atlantique qui avaient immédiatement condamné l'acte avec la plus grande fermeté.",
+        "Le chef de l'État finlandais a toutefois tenu à rappeler la gravité de cet événement inédit depuis la fin de la Seconde Guerre mondiale. Il a prévenu Moscou qu'aucune intrusion de cette nature ne saurait être tolérée à l'avenir, maintenant le niveau de vigilance des forces de défense à son maximum."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T17:00:38Z",
+      "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/PYLPs9MEEwiDFzc07UTKREnOa80/0x0:4888x2749/432x243/filters:format(jpg)/2026/12/28/6b3288f103933068455593.jpg"
+    },
+    {
+      "id": "pnews-692b99ff4a16",
+      "title": "Bilan à Gaza : l'ONU juge fiables les chiffres faisant état de 75 000 Palestiniens tués",
+      "summary": "Les autorités de l'enclave ont actualisé le bilan des victimes des opérations militaires menées par Israël, un décompte validé par l'Organisation des Nations unies.",
+      "paragraphs": [
+        "Un nouveau bilan officiel publié par les autorités de l'enclave palestinienne fait état de 75 000 morts depuis le début de la guerre, auxquels s'ajoutent des milliers de personnes toujours portées disparues sous les décombres.",
+        "Ce décompte comptabilise exclusivement les décès directement imputables aux opérations militaires menées par l'armée israélienne, excluant de fait les victimes collatérales de la famine, du froid, des maladies ou de l'effondrement des structures sanitaires.",
+        "Malgré la complexité du terrain, ces statistiques transmises par l'enclave continuent d'être considérées comme rigoureuses et fiables par les observateurs de l'ONU, témoignant de l'ampleur humanitaire dramatique du conflit en cours."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T17:03:28Z",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-milliers-de-personnes-toujours-portees-disparues-le-nombre-de-palestiniens-tues-a-gaza-atteint-75-000-selon-le-decompte-du-ministere-de-la-sante-de-l-enclave_8347403.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/n2gRNa0beunzZmsyQXWRmEUIp_c/0x516:4961x3307/432x243/filters:format(jpg)/2026/12/28/6b3293cec2b3d881949431.jpg"
+    },
+    {
+      "id": "pnews-9a1e48027e23",
+      "title": "Cybersécurité : des attaquants dérobent une clé maîtresse d'infrastructure IA et créent un p…",
+      "summary": "Une campagne malveillante sophistiquée a ciblé des environnements d'intelligence artificielle, compromettant des clés d'API et créant des accès illimités dotés de budgets considérables.",
+      "paragraphs": [
+        "Des chercheurs en cybersécurité ont révélé l'existence d'une cyberattaque d'envergure menée contre des infrastructures d'intelligence artificielle de premier plan. Les acteurs malveillants ont notamment réussi à subtiliser une clé maîtresse LiteLLM pour générer des comptes virtuels dotés d'un budget fictif d'un million de dollars.",
+        "Cette incursion met en lumière la vulnérabilité croissante des écosystèmes d'IA, pris d'assaut par des pirates informatiques cherchant à s'emparer d'identifiants cloud et de secrets d'entreprise hébergés sur des plateformes de développement.",
+        "Face à ces menaces persistantes, les entreprises éditrices de solutions logicielles et de grands modèles de langage renforcent en urgence leurs protocoles de sécurité, tandis que les experts appellent à une traçabilité accrue des jetons d'authentification."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg"
+    },
+    {
+      "id": "pnews-597f4a3f34b2",
+      "title": "Cyberattaque contre le Grand Orient de France : un suspect de 22 ans jugé le 8 janvier",
+      "summary": "Présenté comme le responsable d'un collectif d'hacktivistes, un jeune homme comparaîtra devant la justice parisienne pour une intrusion informatique visant la célèbre obédience maçonnique.",
+      "paragraphs": [
+        "L'affaire judiciaire fait suite à une cyberattaque revendiquée contre le Grand Orient de France. Un jeune homme âgé de 22 ans, identifié par les enquêteurs comme le chef autoproclamé d'un groupe d'hacktivistes aux motivations pro-palestiniennes et pro-iraniennes, sera jugé le 8 janvier prochain.",
+        "Selon les éléments communiqués par le parquet de Paris, le précurseur de cette action devra répondre de ses actes devant le tribunal correctionnel pour l'accès et le maintien frauduleux dans un système de traitement automatisé de données.",
+        "De son côté, l'obédience maçonnique a tenu à rassurer ses membres en affirmant que les fichiers dérobés lors de l'incident ne contenaient aucune information sensible ou critique pour l'institution."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T16:21:01Z",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/un-homme-de-22-ans-soupconne-d-avoir-mene-une-cyberattaque-contre-le-grand-orient-de-france-sera-juge-le-8-janvier_8347370.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/V5Vwpn1l0JU7juA4NXQKUmAQv0U/0x196:5893x3510/432x243/filters:format(jpg)/2026/12/28/6b328c399b0e2077828573.jpg"
+    },
+    {
+      "id": "pnews-b46851bcbce2",
+      "title": "Cuba : l'armée et son conglomérat GAESA dans le collimateur économique de Washington",
+      "summary": "Contrôlant une part majeure de l'économie cubaine, le conglomérat militaire GAESA est devenu la cible centrale des sanctions et de la stratégie de pression financière menée par les États-Unis.",
+      "paragraphs": [
+        "Depuis les années 1990, l'armée cubaine a méthodiquement étendu son emprise sur les secteurs les plus lucratifs de l'île à travers GAESA, un conglomérat tout-puissant estimé à près de 18 milliards de dollars. Ce mastodonte gère aujourd'hui une part substantielle du tourisme, de la banque, de l'immobilier et de la logistique nationale.",
+        "Cette omniprésence économique des forces armées se trouve désormais au cœur des justifications géopolitiques invoquées par Washington pour justifier le durcissement de ses sanctions et de ses interventions ciblées contre le régime de La Havane.",
+        "Pour l'économie locale déjà asphyxiée par les pénuries chroniques d'énergie et de carburant, la mise au ban de cet empire financier aggrave considérablement la situation sociale et paralyse les flux commerciaux essentiels de l'archipel."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T15:47:26Z",
+      "url": "https://www.bfmtv.com/economie/international/jusqu-a-70-de-l-economie-cubaine-sous-son-controle-comment-l-armee-a-fait-main-basse-sur-les-richesses-de-l-ile-et-bati-un-empire-financier-de-pres-de-18-milliards-de-dollars-dans-le-viseur-de-washington_AN-202612280370.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/guw4p7ESZ5LvvYrP--hbvNylc2Q=/0x0:2048x1152/800x0/images/Comment-l-armee-a-pris-le-controle-de-jusqu-a-70-de-l-economie-et-bati-un-empire-financier-dans-le-viseur-de-Washington-illustration-BFM-BUSINESS-2407957.jpg"
+    },
+    {
+      "id": "pnews-ef7a1a5b4d10",
+      "title": "Sécurité des modèles : Google limite l'utilisation de Gemini pour le craquage de chiffrements",
+      "summary": "Suivant l'exemple d'OpenAI et d'Anthropic, Google intègre des barrières de sécurité drastiques dans ses modèles Gemini afin d'interdire leur usage dans la compromission de protocoles cryptographiques.",
+      "paragraphs": [
+        "La course aux garde-fous éthiques se poursuit chez les géants de l'intelligence artificielle. Google a annoncé le déploiement de nouveaux filtres au sein de ses modèles Gemini pour empêcher qu'ils ne soient détournés au profit d'activités malveillantes de décryptage.",
+        "Cette mise à jour des politiques d'utilisation acceptable aligne l'entreprise sur les standards adoptés par ses concurrents directs, Anthropic et OpenAI, face aux risques croissants d'utilisation offensive de l'IA générative par des groupes criminels.",
+        "Les restrictions visent spécifiquement à bloquer toute assistance technique visant à briser ou affaiblir les architectures cryptographiques largement utilisées pour sécuriser les données bancaires et gouvernementales mondiales."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T15:47:05Z",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
+    },
+    {
+      "id": "pnews-15b7a4e9afca",
+      "title": "Contrôles stricts sur les puces IA : Donald Trump refuse de signer mais laisse passer la loi",
+      "summary": "Le président américain a qualifié de « malavisée » la législation limitant l'accès de la Chine aux semi-conducteurs avancés, choisissant de la laisser entrer en vigueur sans apposer sa signature.",
+      "paragraphs": [
+        "Un nouveau tournant réglementaire se dessine pour l'industrie des technologies de pointe aux États-Unis. Donald Trump a fait savoir qu'il refuserait de signer le projet de loi visant à renforcer les contrôles à l'exportation sur les puces d'intelligence artificielle avancées, tout en confirmant qu'il ne s'opposerait pas à son adoption définitive.",
+        "Exprimant son désaccord sur les réseaux sociaux, le locataire de la Maison-Blanche a jugé le texte « malavisé », estimant qu'il risquait d'infliger de sérieux dommages aux relations économiques et diplomatiques de Washington avec Pékin.",
+        "Cette décision met en lumière les arbitrages délicats entre sécurité nationale et intérêts commerciaux. Les acteurs de la tech, qui investissent massivement dans les infrastructures de calcul, suivent de près les répercussions de ce compromis sur leurs chaînes d'approvisionnement mondiales."
+      ],
+      "author": "Emma Roth",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T15:13:10Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "pnews-f3c6257c1cd3",
+      "title": "Budget de l'État et de la Sécurité sociale : le Conseil constitutionnel s'apprête à trancher",
+      "summary": "Saisi à onze reprises par des parlementaires, le Conseil constitutionnel doit rendre sa décision sur plusieurs mesures fiscales sensibles, dont la « taxe lapin ».",
+      "paragraphs": [
+        "C'est un examen crucial pour l'exécutif en cette fin d'année. Le Conseil constitutionnel doit se prononcer sur la conformité de la loi de finances et du budget de la Sécurité sociale, après avoir fait l'objet d'un nombre record de onze saisines de la part de parlementaires.",
+        "Parmi les dispositions les plus scrutées figurent la fiscalité applicable aux indemnités de licenciement ainsi que la très controversée « taxe lapin », censée pénaliser les rendez-vous médicaux non honorés.",
+        "Les Sages de la rue de Montpensier devront départager les griefs soulevés par l'opposition sur la constitutionnalité de ces articles, avec des répercussions immédiates sur le calendrier d'application des réformes budgétaires du gouvernement."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T15:39:15Z",
+      "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/fiscalite-sur-les-indemnites-de-licenciements-taxe-lapin-face-a-un-nombre-record-de-11-saisines-le-conseil-constitutionnel-rendra-son-verdict-mercredi_AD-202612280367.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/uxb-AZ5vM6K4gQ3kuTmXGk7X3Zw=/0x40:768x472/800x0/images/Les-deputes-socialistes-ont-porte-devant-le-Conseil-constitutionnel-la-loi-instaurant-une-presomption-d-usage-legitime-des-armes-a-feu-par-les-forces-de-l-ordre-2389145.jpg"
+    },
+    {
+      "id": "pnews-420e7550af4d",
+      "title": "Défense : Rennes s'impose comme le futur hub international de l'intelligence artificielle mi…",
+      "summary": "Discret mais stratégique, un nouveau centre international dédié à l'IA militaire s'implante dans la métropole bretonne, marquant une avancée majeure pour la souveraineté technologique française.",
+      "paragraphs": [
+        "Au cœur d'une actualité technologique particulièrement dense, la France marque un point décisif en matière de souveraineté. C’est en effet à Rennes que s’installe le futur centre international de l’intelligence artificielle militaire, un projet d'envergure structurant pour les années à venir.",
+        "Cette implantation vise à regrouper des expertises de pointe pour concevoir des systèmes de défense autonomes, sécurisés et adaptés aux nouveaux paradigmes des conflits modernes, où l'analyse des données en temps réel s'avère critique.",
+        "L'initiative française témoigne de la volonté européenne d'accélérer dans le domaine des technologies duales, garantissant ainsi une autonomie stratégique face aux géants technologiques étrangers et aux mutations rapides de la cyberdéfense."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T14:55:23Z",
+      "url": "https://www.bfmtv.com/economie/replay-emissions/air-et-defense/video-rennes-futur-centre-international-de-l-ia-militaire_VN-202612280343.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/h-k2KesAkZrTQQABlpujU2c6h7w=/0x0:1280x720/800x0/images/Rennes-futur-centre-international-de-l-IA-militaire-2407992.jpg"
     },
     {
       "id": "pnews-9eb2ebe5dde8",
@@ -1037,51 +1247,235 @@
       "publishedAt": "2026-12-27T05:05:00Z",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
       "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip"
-    },
-    {
-      "id": "pnews-ada30f1d438a",
-      "title": "Cyberattaque par IA : le système de santé Orlando Health touché",
-      "summary": "Un groupe de pirates a eu recours à des outils d'intelligence artificielle sophistiqués pour paralyser les infrastructures médicales.",
-      "paragraphs": [
-        "Le réseau de santé américain Orlando Health a confirmé que ses récentes perturbations informatiques majeures étaient le fruit d'une cyberattaque qualifiée d'avancée et propulsée par l'intelligence artificielle (ARTEX).",
-        "L'incident a contraint l'organisation à déconnecter d'urgence une partie de ses systèmes informatiques pour endiguer la propagation de la menace et protéger les données des patients.",
-        "Cette attaque illustre l'utilisation croissante par les cybercriminels de technologies d'IA pour automatiser et optimiser leurs offensives contre des infrastructures critiques."
-      ],
-      "author": "Lawrence Abrams",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-26T16:49:38Z",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg"
-    },
-    {
-      "id": "pnews-17a9de14ad22",
-      "title": "Coinbase victime d'une cyberattaque majeure le jour de Noël",
-      "summary": "La plateforme crypto confirme un exploit technique ayant entraîné des retraits non autorisés de dizaines de millions de dollars.",
-      "paragraphs": [
-        "La plateforme d'échange de cryptomonnaies Coinbase a reconnu avoir subi une faille de sécurité critique exploitée par des acteurs malveillants le 25 décembre.",
-        "L'incident a permis le détournement de fonds institutionnels et des retraits suspects dépassant globalement les 80 millions de dollars à travers la faille ciblée.",
-        "Les équipes techniques affirment avoir colmaté la brèche et pris les mesures nécessaires pour sécuriser l'infrastructure, tout en collaborant avec les régulateurs et les experts en cybersécurité."
-      ],
-      "author": "Lawrence Abrams",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 9.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-26T15:32:34Z",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2026-12-28-morning",
+      "date": "2026-12-28",
+      "slot": "morning",
+      "slotLabel": "Édition du Matin",
+      "generatedAt": "2026-12-28T17:08:01Z",
+      "generatedAtParis": "28/12/2026 18:08",
+      "headline": "Frappes américaines sur Cuba et tensions géopolitiques majeures : l'Édition du Matin",
+      "highlights": [
+        "Frappes aériennes ciblées des États-Unis à La Havane : vives condamnations internationales et onde de choc sur les marchés.",
+        "Fraude critique sur l'infrastructure IA : des clés maîtresses dérobées et de multiples bibliothèques compromises.",
+        "Vladimir Poutine reconnaît une défaillance technique après l'intrusion d'un missile russe en espace aérien finlandais."
+      ],
+      "articles": [
+        {
+          "id": "pnews-1676a1786fa1",
+          "title": "Frappes américaines sur Cuba : Donald Trump évoque de futures négociations tout en menaçant…",
+          "summary": "Au lendemain des frappes menées par Washington contre des installations à La Havane, le président américain défend son intervention militaire tout en agitant la menace d'une nouvelle offensive.",
+          "paragraphs": [
+            "Quelques heures après l'attaque menée par des chasseurs F-35 contre des infrastructures militaires et navales cubaines, Donald Trump s'est exprimé depuis sa résidence de Mar-a-Lago. Tout en affirmant que de futures négociations restent envisageables, il a averti le régime castriste que d'autres actions d'envergure pourraient suivre si nécessaire.",
+            "De son côté, le gouvernement cubain a vigoureusement dénoncé une agression qu'il qualifie de lâche et infondée, niant catégoriquement développer des armes offensives menaçant le territoire américain. Les autorités locales soulignent que les forces armées de l'île se tiennent prêtes à riposter face à toute escalade supplémentaire.",
+            "Cette intervention surprise suscite de vives réactions à l'international. Alors que plusieurs gouvernements latino-américains expriment leur profonde préoccupation, l'Union européenne et les États-Unis ont pris des mesures restrictives interdisant le survol de l'espace aérien cubain par leurs compagnies aériennes commerciales."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 9.4,
+          "isBreaking": true,
+          "publishedAt": "2026-12-28T16:59:50Z",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-donald-trump-defend-les-attaques-sur-cuba_8347289.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/LngFhpZZK7vQ2QDjlR_R9s_Ihdk/0x0:7852x4416/432x243/filters:format(jpg)/2026/12/28/6b3280d52b528648635960.jpg"
+        },
+        {
+          "id": "pnews-5a9be909f527",
+          "title": "Viol de l'espace aérien finlandais : Poutine invoque une « défaillance technique » auprès d'…",
+          "summary": "Vladimir Poutine a contacté son homologue finlandais pour lui confirmer qu'un missile russe avait pénétré l'espace aérien de l'OTAN par accident, un incident inédit depuis la Seconde Guerre mondiale.",
+          "paragraphs": [
+            "L'incident diplomatique et militaire survenu le 23 décembre dernier connaît un premier rebondissement officiel. Lors d'un échange téléphonique à son initiative, le président russe Vladimir Poutine a admis auprès du président finlandais Alexander Stubb qu'un missile de croisière avait bien violé la frontière aérienne finlandaise.",
+            "Pour justifier cette incursion, le Kremlin a défendu la thèse d'une simple « défaillance technique », cherchant ainsi à désamorcer les tensions avec les pays de l'Union européenne et l'Alliance atlantique qui avaient immédiatement condamné l'acte avec la plus grande fermeté.",
+            "Le chef de l'État finlandais a toutefois tenu à rappeler la gravité de cet événement inédit depuis la fin de la Seconde Guerre mondiale. Il a prévenu Moscou qu'aucune intrusion de cette nature ne saurait être tolérée à l'avenir, maintenant le niveau de vigilance des forces de défense à son maximum."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T17:00:38Z",
+          "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/PYLPs9MEEwiDFzc07UTKREnOa80/0x0:4888x2749/432x243/filters:format(jpg)/2026/12/28/6b3288f103933068455593.jpg"
+        },
+        {
+          "id": "pnews-15b7a4e9afca",
+          "title": "Contrôles stricts sur les puces IA : Donald Trump refuse de signer mais laisse passer la loi",
+          "summary": "Le président américain a qualifié de « malavisée » la législation limitant l'accès de la Chine aux semi-conducteurs avancés, choisissant de la laisser entrer en vigueur sans apposer sa signature.",
+          "paragraphs": [
+            "Un nouveau tournant réglementaire se dessine pour l'industrie des technologies de pointe aux États-Unis. Donald Trump a fait savoir qu'il refuserait de signer le projet de loi visant à renforcer les contrôles à l'exportation sur les puces d'intelligence artificielle avancées, tout en confirmant qu'il ne s'opposerait pas à son adoption définitive.",
+            "Exprimant son désaccord sur les réseaux sociaux, le locataire de la Maison-Blanche a jugé le texte « malavisé », estimant qu'il risquait d'infliger de sérieux dommages aux relations économiques et diplomatiques de Washington avec Pékin.",
+            "Cette décision met en lumière les arbitrages délicats entre sécurité nationale et intérêts commerciaux. Les acteurs de la tech, qui investissent massivement dans les infrastructures de calcul, suivent de près les répercussions de ce compromis sur leurs chaînes d'approvisionnement mondiales."
+          ],
+          "author": "Emma Roth",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T15:13:10Z",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-9a1e48027e23",
+          "title": "Cybersécurité : des attaquants dérobent une clé maîtresse d'infrastructure IA et créent un p…",
+          "summary": "Une campagne malveillante sophistiquée a ciblé des environnements d'intelligence artificielle, compromettant des clés d'API et créant des accès illimités dotés de budgets considérables.",
+          "paragraphs": [
+            "Des chercheurs en cybersécurité ont révélé l'existence d'une cyberattaque d'envergure menée contre des infrastructures d'intelligence artificielle de premier plan. Les acteurs malveillants ont notamment réussi à subtiliser une clé maîtresse LiteLLM pour générer des comptes virtuels dotés d'un budget fictif d'un million de dollars.",
+            "Cette incursion met en lumière la vulnérabilité croissante des écosystèmes d'IA, pris d'assaut par des pirates informatiques cherchant à s'emparer d'identifiants cloud et de secrets d'entreprise hébergés sur des plateformes de développement.",
+            "Face à ces menaces persistantes, les entreprises éditrices de solutions logicielles et de grands modèles de langage renforcent en urgence leurs protocoles de sécurité, tandis que les experts appellent à une traçabilité accrue des jetons d'authentification."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.7,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T16:27:40Z",
+          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg"
+        },
+        {
+          "id": "pnews-b46851bcbce2",
+          "title": "Cuba : l'armée et son conglomérat GAESA dans le collimateur économique de Washington",
+          "summary": "Contrôlant une part majeure de l'économie cubaine, le conglomérat militaire GAESA est devenu la cible centrale des sanctions et de la stratégie de pression financière menée par les États-Unis.",
+          "paragraphs": [
+            "Depuis les années 1990, l'armée cubaine a méthodiquement étendu son emprise sur les secteurs les plus lucratifs de l'île à travers GAESA, un conglomérat tout-puissant estimé à près de 18 milliards de dollars. Ce mastodonte gère aujourd'hui une part substantielle du tourisme, de la banque, de l'immobilier et de la logistique nationale.",
+            "Cette omniprésence économique des forces armées se trouve désormais au cœur des justifications géopolitiques invoquées par Washington pour justifier le durcissement de ses sanctions et de ses interventions ciblées contre le régime de La Havane.",
+            "Pour l'économie locale déjà asphyxiée par les pénuries chroniques d'énergie et de carburant, la mise au ban de cet empire financier aggrave considérablement la situation sociale et paralyse les flux commerciaux essentiels de l'archipel."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T15:47:26Z",
+          "url": "https://www.bfmtv.com/economie/international/jusqu-a-70-de-l-economie-cubaine-sous-son-controle-comment-l-armee-a-fait-main-basse-sur-les-richesses-de-l-ile-et-bati-un-empire-financier-de-pres-de-18-milliards-de-dollars-dans-le-viseur-de-washington_AN-202612280370.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/guw4p7ESZ5LvvYrP--hbvNylc2Q=/0x0:2048x1152/800x0/images/Comment-l-armee-a-pris-le-controle-de-jusqu-a-70-de-l-economie-et-bati-un-empire-financier-dans-le-viseur-de-Washington-illustration-BFM-BUSINESS-2407957.jpg"
+        },
+        {
+          "id": "pnews-420e7550af4d",
+          "title": "Défense : Rennes s'impose comme le futur hub international de l'intelligence artificielle mi…",
+          "summary": "Discret mais stratégique, un nouveau centre international dédié à l'IA militaire s'implante dans la métropole bretonne, marquant une avancée majeure pour la souveraineté technologique française.",
+          "paragraphs": [
+            "Au cœur d'une actualité technologique particulièrement dense, la France marque un point décisif en matière de souveraineté. C’est en effet à Rennes que s’installe le futur centre international de l’intelligence artificielle militaire, un projet d'envergure structurant pour les années à venir.",
+            "Cette implantation vise à regrouper des expertises de pointe pour concevoir des systèmes de défense autonomes, sécurisés et adaptés aux nouveaux paradigmes des conflits modernes, où l'analyse des données en temps réel s'avère critique.",
+            "L'initiative française témoigne de la volonté européenne d'accélérer dans le domaine des technologies duales, garantissant ainsi une autonomie stratégique face aux géants technologiques étrangers et aux mutations rapides de la cyberdéfense."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 7.9,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T14:55:23Z",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/air-et-defense/video-rennes-futur-centre-international-de-l-ia-militaire_VN-202612280343.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/h-k2KesAkZrTQQABlpujU2c6h7w=/0x0:1280x720/800x0/images/Rennes-futur-centre-international-de-l-IA-militaire-2407992.jpg"
+        },
+        {
+          "id": "pnews-ef7a1a5b4d10",
+          "title": "Sécurité des modèles : Google limite l'utilisation de Gemini pour le craquage de chiffrements",
+          "summary": "Suivant l'exemple d'OpenAI et d'Anthropic, Google intègre des barrières de sécurité drastiques dans ses modèles Gemini afin d'interdire leur usage dans la compromission de protocoles cryptographiques.",
+          "paragraphs": [
+            "La course aux garde-fous éthiques se poursuit chez les géants de l'intelligence artificielle. Google a annoncé le déploiement de nouveaux filtres au sein de ses modèles Gemini pour empêcher qu'ils ne soient détournés au profit d'activités malveillantes de décryptage.",
+            "Cette mise à jour des politiques d'utilisation acceptable aligne l'entreprise sur les standards adoptés par ses concurrents directs, Anthropic et OpenAI, face aux risques croissants d'utilisation offensive de l'IA générative par des groupes criminels.",
+            "Les restrictions visent spécifiquement à bloquer toute assistance technique visant à briser ou affaiblir les architectures cryptographiques largement utilisées pour sécuriser les données bancaires et gouvernementales mondiales."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T15:47:05Z",
+          "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
+        },
+        {
+          "id": "pnews-692b99ff4a16",
+          "title": "Bilan à Gaza : l'ONU juge fiables les chiffres faisant état de 75 000 Palestiniens tués",
+          "summary": "Les autorités de l'enclave ont actualisé le bilan des victimes des opérations militaires menées par Israël, un décompte validé par l'Organisation des Nations unies.",
+          "paragraphs": [
+            "Un nouveau bilan officiel publié par les autorités de l'enclave palestinienne fait état de 75 000 morts depuis le début de la guerre, auxquels s'ajoutent des milliers de personnes toujours portées disparues sous les décombres.",
+            "Ce décompte comptabilise exclusivement les décès directement imputables aux opérations militaires menées par l'armée israélienne, excluant de fait les victimes collatérales de la famine, du froid, des maladies ou de l'effondrement des structures sanitaires.",
+            "Malgré la complexité du terrain, ces statistiques transmises par l'enclave continuent d'être considérées comme rigoureuses et fiables par les observateurs de l'ONU, témoignant de l'ampleur humanitaire dramatique du conflit en cours."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T17:03:28Z",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-milliers-de-personnes-toujours-portees-disparues-le-nombre-de-palestiniens-tues-a-gaza-atteint-75-000-selon-le-decompte-du-ministere-de-la-sante-de-l-enclave_8347403.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/n2gRNa0beunzZmsyQXWRmEUIp_c/0x516:4961x3307/432x243/filters:format(jpg)/2026/12/28/6b3293cec2b3d881949431.jpg"
+        },
+        {
+          "id": "pnews-f3c6257c1cd3",
+          "title": "Budget de l'État et de la Sécurité sociale : le Conseil constitutionnel s'apprête à trancher",
+          "summary": "Saisi à onze reprises par des parlementaires, le Conseil constitutionnel doit rendre sa décision sur plusieurs mesures fiscales sensibles, dont la « taxe lapin ».",
+          "paragraphs": [
+            "C'est un examen crucial pour l'exécutif en cette fin d'année. Le Conseil constitutionnel doit se prononcer sur la conformité de la loi de finances et du budget de la Sécurité sociale, après avoir fait l'objet d'un nombre record de onze saisines de la part de parlementaires.",
+            "Parmi les dispositions les plus scrutées figurent la fiscalité applicable aux indemnités de licenciement ainsi que la très controversée « taxe lapin », censée pénaliser les rendez-vous médicaux non honorés.",
+            "Les Sages de la rue de Montpensier devront départager les griefs soulevés par l'opposition sur la constitutionnalité de ces articles, avec des répercussions immédiates sur le calendrier d'application des réformes budgétaires du gouvernement."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 7.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T15:39:15Z",
+          "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/fiscalite-sur-les-indemnites-de-licenciements-taxe-lapin-face-a-un-nombre-record-de-11-saisines-le-conseil-constitutionnel-rendra-son-verdict-mercredi_AD-202612280367.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/uxb-AZ5vM6K4gQ3kuTmXGk7X3Zw=/0x40:768x472/800x0/images/Les-deputes-socialistes-ont-porte-devant-le-Conseil-constitutionnel-la-loi-instaurant-une-presomption-d-usage-legitime-des-armes-a-feu-par-les-forces-de-l-ordre-2389145.jpg"
+        },
+        {
+          "id": "pnews-597f4a3f34b2",
+          "title": "Cyberattaque contre le Grand Orient de France : un suspect de 22 ans jugé le 8 janvier",
+          "summary": "Présenté comme le responsable d'un collectif d'hacktivistes, un jeune homme comparaîtra devant la justice parisienne pour une intrusion informatique visant la célèbre obédience maçonnique.",
+          "paragraphs": [
+            "L'affaire judiciaire fait suite à une cyberattaque revendiquée contre le Grand Orient de France. Un jeune homme âgé de 22 ans, identifié par les enquêteurs comme le chef autoproclamé d'un groupe d'hacktivistes aux motivations pro-palestiniennes et pro-iraniennes, sera jugé le 8 janvier prochain.",
+            "Selon les éléments communiqués par le parquet de Paris, le précurseur de cette action devra répondre de ses actes devant le tribunal correctionnel pour l'accès et le maintien frauduleux dans un système de traitement automatisé de données.",
+            "De son côté, l'obédience maçonnique a tenu à rassurer ses membres en affirmant que les fichiers dérobés lors de l'incident ne contenaient aucune information sensible ou critique pour l'institution."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 7.6,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T16:21:01Z",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/un-homme-de-22-ans-soupconne-d-avoir-mene-une-cyberattaque-contre-le-grand-orient-de-france-sera-juge-le-8-janvier_8347370.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/V5Vwpn1l0JU7juA4NXQKUmAQv0U/0x196:5893x3510/432x243/filters:format(jpg)/2026/12/28/6b328c399b0e2077828573.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-27-evening",
       "date": "2026-12-27",
