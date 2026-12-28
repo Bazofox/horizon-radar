@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T02:02:11Z",
-  "updatedAtParis": "28/12/2026 03:02",
+  "generatedAt": "2026-12-28T13:59:17Z",
+  "updatedAtParis": "28/12/2026 14:59",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,111 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-c8a76da0d2d0",
+      "title": "Frappes américaines à Cuba : Washington cible des entrepôts de drones à La Havane",
+      "summary": "Les forces américaines ont mené des frappes aériennes de précision dans le port de La Havane, ciblant des infrastructures militaires et des stocks de drones. Une escalade historique qui provoque de vives réactions internationales.",
+      "paragraphs": [
+        "L'administration américaine a frappé ce 28 décembre des entrepôts situés dans le port de La Havane, abritant selon Washington des drones considérés comme une menace directe pour la sécurité des États-Unis. L'attaque, menée au moyen d'avions de chasse F-35, constitue une action militaire directe d'une ampleur inédite sur le sol cubain depuis des décennies.",
+        "Le président cubain a dénoncé une agression intolérable contre la souveraineté de l'île, faisant état d'au moins un blessé. En réponse, les autorités locales ont appelé à de vastes rassemblements de protestation devant l'ambassade américaine, tandis que Washington a enjoint à ses ressortissants de se mettre immédiatement à l'abri.",
+        "Cette opération fait craindre une déstabilisation durable de la région des Caraïbes. De nombreux observateurs et diplomates redoutent que la Maison-Blanche cherche à isoler économiquement et militairement le régime cubain pour le placer sous tutelle, faisant voler en éclats le droit international."
+      ],
+      "author": "FRANCE24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-28T13:55:04Z",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-sur-l-%C3%AEle-communiste",
+      "imageUrl": "https://s.france24.com/media/display/73b74d66-02bc-11f2-ad5e-216aed18483f/w:1024/p:16x9/AP26362455428134.jpg"
+    },
+    {
+      "id": "pnews-9eb2ebe5dde8",
+      "title": "Bade-Wurtemberg : les robots chinois s'imposent dans les usines allemandes",
+      "summary": "Le géant chinois de la robotique Estun s'est implanté dans une ancienne usine Bosch en Allemagne. Un symbole marquant du renversement commercial intervenu en 2026.",
+      "paragraphs": [
+        "C'est un véritable séisme industriel au cœur de la puissance manufacturière européenne. L'entreprise chinoise Estun a pris possession des locaux laissés vacants par Bosch à Schwäbisch Gmünd, dans le Bade-Wurtemberg, illustrant l'avancée fulgurante de la robotique chinoise sur le sol européen.",
+        "Cette implantation met en lumière une réalité statistique inédite : pour la première fois en 2026, l'Allemagne devrait importer davantage de machines industrielles et d'équipements automatisés en provenance de Chine qu'elle n'en exporte vers l'Empire du Milieu.",
+        "Ce renversement des flux commerciaux pose la question de la compétitivité à long terme de l'industrie mécanique européenne, prise en étau entre des coûts énergétiques élevés et une concurrence technologique agressive venue d'Asie."
+      ],
+      "author": "Rédaction Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T12:38:29Z",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/25/667/0/4000/2000/644/322/60/0/ae914c7_upload-1-sjmlah8r4ct4-abaca-944243-002.jpg"
+    },
+    {
+      "id": "pnews-1b996c822763",
+      "title": "Souveraineté sanitaire : Seqens relance l'usine iséroise du paracétamol",
+      "summary": "Après vingt ans de fermeture, le site isérois de Seqens rouvre ses portes grâce à un investissement de 120 millions d'euros pour produire du paracétamol made in France.",
+      "paragraphs": [
+        "Sept ans après les premières velléités de relocalisation nées de la crise du Covid-19, le paracétamol s'apprête à faire son grand retour dans les officines françaises. Le groupe Seqens a injecté 120 millions d'euros pour ressusciter son usine historique en Isère, fermée il y a près de deux décennies.",
+        "Le défi s'annonce toutefois titanesque pour l'industriel. Il lui faudra rivaliser avec les volumes et les prix imbattables de la production chinoise, malgré l'appui financier substantiel de l'État et la négociation de tarifs revalorisés avec les laboratoires pharmaceutiques.",
+        "Cette initiative constitue un test grandeur nature pour la stratégie de souveraineté sanitaire européenne, visant à sécuriser l'approvisionnement en molécules essentielles face aux ruptures de stock mondiales."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T12:37:15Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/industries/un-pari-industriel-a-120-millions-d-euros-fermee-il-y-a-pres-de-20-ans-l-usine-iseroise-de-seqens-renait-pour-concurrencer-la-chine-sur-le-paracetamol_AV-202612280293.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qByP_YOk1jldBqoxymqLPihHWf0=/0x0:2032x1143/800x0/images/Seqens-2407945.jpg"
+    },
+    {
+      "id": "pnews-9ea0865abeae",
+      "title": "Tensions Washington-Téhéran : l'Iran dénonce une « guerre psychologique »",
+      "summary": "Téhéran a confirmé avoir reçu une proposition de négociations directes de la part du vice-président américain J.D. Vance, tout en rejetant vigoureusement la démarche.",
+      "paragraphs": [
+        "Le gouvernement iranien a officialisé la réception d'un message émanant de Washington, transmis par l'intermédiaire du vice-président américain J.D. Vance, proposant l'ouverture de pourparlers bilatéraux directs pour désamorcer les tensions régionales.",
+        "La réaction iranienne n'a pas tardé : Téhéran a qualifié cette initiative de simple manœuvre relevant de « la guerre cognitive et psychologique ». Les autorités locales reprochent aux États-Unis de chercher à inverser les rôles en se posant en hérauts de la diplomatie tout en maintenant la pression.",
+        "Cette fin de non-recevoir confirme le blocage persistant entre les deux nations, alors que le contexte géopolitique mondial reste sous haute tension avec l'implication croissante des superpuissances sur plusieurs théâtres de crise."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T12:46:15Z",
+      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/apres-10-mois-de-guerre-l-iran-confirme-avoir-recu-un-message-du-vice-president-americain-j-d-vance-pour-des-negociations-directes_8347100.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/BteRtGeZ2JZOJbJ2Yj66SncoOP4/0x304:9504x5650/432x243/filters:format(jpg)/2026/12/28/6b3256370efb5639061304.jpg"
+    },
+    {
+      "id": "pnews-c16969f7c5b6",
+      "title": "Cyberattaque : le géant de l'édition scientifique Springer Nature hors ligne",
+      "summary": "L'éditeur académique mondial Springer Nature a été contraint de couper une partie de ses plateformes numériques à la suite d'une cyberattaque détectée le soir de Noël.",
+      "paragraphs": [
+        "Le géant de l'édition scientifique Springer Nature fait face à une panne majeure de ses services numériques après avoir détecté une cyberattaque d'envergure le 24 décembre au soir. Par mesure de précaution, plusieurs systèmes informatiques et portails de diffusion ont été immédiatement déconnectés.",
+        "Les équipes de cybersécurité de l'entreprise sont à pied d'œuvre pour identifier l'origine de l'intrusion, évaluer l'éventuelle fuite de données sensibles et nettoyer les infrastructures compromises. Aucun détail n'a pour l'instant filtré sur la nature exacte de l'attaque ou une potentielle demande de rançon.",
+        "Cet incident met une nouvelle fois en lumière la vulnérabilité des grands acteurs de la recherche et de l'éducation face aux menaces cyber, susceptibles de paralyser la diffusion mondiale des publications scientifiques."
+      ],
+      "author": "Sergiu Gatlan",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T12:23:41Z",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Springer-Nature-laptop.jpg"
+    },
     {
       "id": "pnews-62a2a8640f1d",
       "title": "Beyrouth : de fortes explosions secouent la banlieue sud",
@@ -29,27 +134,6 @@
       "publishedAt": "2026-12-28T01:52:16Z",
       "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
       "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b31b4899cf4-1798419593.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": "pnews-dfa68c275468",
-      "title": "Tragédie à Yaoundé : 21 morts dans une bousculade avant un concert de Tiakola",
-      "summary": "Un mouvement de foule mortel aux abords du stade militaire de Yaoundé a fait 21 morts et 31 blessés, contraignant le rappeur Tiakola à annuler sa tournée.",
-      "paragraphs": [
-        "Une bousculade dramatique a éclaté ce week-end aux abords du stade militaire de Yaoundé, au Cameroun, peu avant un concert très attendu du rappeur français Tiakola. Le bilan officiel fait état de 21 morts et de 31 blessés, dont plusieurs se trouvent dans un état critique au sein des hôpitaux de la capitale.",
-        "Face à cette catastrophe humanitaire, l'artiste et son équipe ont immédiatement annoncé l'annulation de toute la suite de leur tournée africaine. Les premiers éléments de l'enquête pointent de graves défaillances dans la gestion des flux de spectateurs et des mesures de sécurité aux entrées du site.",
-        "Ce drame relance le débat crucial sur la sécurisation des grands événements culturels sur le continent, alors que les infrastructures locales peinent parfois à absorber l'afflux massif de fans lors de concerts d'artistes internationaux d'envergure."
-      ],
-      "author": "France 24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.5,
-      "isBreaking": true,
-      "publishedAt": "2026-12-27T21:36:21Z",
-      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
-      "imageUrl": "https://s.france24.com/media/display/a429bfbe-023b-11f2-85e6-dda51d11c6f2/w:1024/p:16x9/DN00015960-VOD-00043865-01.jpg"
     },
     {
       "id": "pnews-f3166c87aa07",
@@ -134,6 +218,27 @@
       "publishedAt": "2026-12-28T00:37:14Z",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
       "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798418143.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
+      "id": "pnews-dfa68c275468",
+      "title": "Tragédie à Yaoundé : 21 morts dans une bousculade avant un concert de Tiakola",
+      "summary": "Un mouvement de foule mortel aux abords du stade militaire de Yaoundé a fait 21 morts et 31 blessés, contraignant le rappeur Tiakola à annuler sa tournée.",
+      "paragraphs": [
+        "Une bousculade dramatique a éclaté ce week-end aux abords du stade militaire de Yaoundé, au Cameroun, peu avant un concert très attendu du rappeur français Tiakola. Le bilan officiel fait état de 21 morts et de 31 blessés, dont plusieurs se trouvent dans un état critique au sein des hôpitaux de la capitale.",
+        "Face à cette catastrophe humanitaire, l'artiste et son équipe ont immédiatement annoncé l'annulation de toute la suite de leur tournée africaine. Les premiers éléments de l'enquête pointent de graves défaillances dans la gestion des flux de spectateurs et des mesures de sécurité aux entrées du site.",
+        "Ce drame relance le débat crucial sur la sécurisation des grands événements culturels sur le continent, alors que les infrastructures locales peinent parfois à absorber l'afflux massif de fans lors de concerts d'artistes internationaux d'envergure."
+      ],
+      "author": "France 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.5,
+      "isBreaking": true,
+      "publishedAt": "2026-12-27T21:36:21Z",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
+      "imageUrl": "https://s.france24.com/media/display/a429bfbe-023b-11f2-85e6-dda51d11c6f2/w:1024/p:16x9/DN00015960-VOD-00043865-01.jpg"
     },
     {
       "id": "pnews-f3550ae5cd72",
