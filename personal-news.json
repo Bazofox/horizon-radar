@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T22:35:50Z",
-  "updatedAtParis": "27/12/2026 23:35",
+  "generatedAt": "2026-12-28T02:02:11Z",
+  "updatedAtParis": "28/12/2026 03:02",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-62a2a8640f1d",
+      "title": "Beyrouth : de fortes explosions secouent la banlieue sud",
+      "summary": "Trois violentes détonations ont détruit plusieurs bâtiments dans un bastion du Hezbollah, sur fond de déclarations contradictoires entre autorités libanaises et israéliennes.",
+      "paragraphs": [
+        "La banlieue sud de la capitale libanaise a été le théâtre de trois explosions successives d'une rare violence, entraînant l'effondrement partiel de plusieurs infrastructures immobilières dans cette zone sous haute tension.",
+        "L'origine exacte de ces frappes ou destructions reste pour l'heure incertaine, les services de sécurité libanais et israéliens livrant des versions divergentes quant à la nature de l'incident.",
+        "Cette nouvelle escalade intervient dans un climat déjà lourd, marqué par les promesses du Hezbollah de poursuivre ses opérations et les pressions intérieures exercées sur le gouvernement libanais."
+      ],
+      "author": "Al Jazeera",
+      "sourceName": "Al Jazeera",
+      "sourceShort": "AJ",
+      "sourceColor": "#A16207",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-28T01:52:16Z",
+      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b31b4899cf4-1798419593.jpg?resize=1920%2C1440"
+    },
     {
       "id": "pnews-dfa68c275468",
       "title": "Tragédie à Yaoundé : 21 morts dans une bousculade avant un concert de Tiakola",
@@ -31,46 +52,109 @@
       "imageUrl": "https://s.france24.com/media/display/a429bfbe-023b-11f2-85e6-dda51d11c6f2/w:1024/p:16x9/DN00015960-VOD-00043865-01.jpg"
     },
     {
-      "id": "pnews-a8dceb2c8d95",
-      "title": "Tragédie au Cameroun : 21 morts dans une bousculade à Yaoundé",
-      "summary": "Un mouvement de foule survenu avant un concert du rappeur Tiakola a fait au moins 21 morts et des dizaines de blessés dans la capitale camerounaise.",
+      "id": "pnews-f3166c87aa07",
+      "title": "Puces IA : Trump critique mais laisse passer la loi sur l'export",
+      "summary": "Donald Trump a annoncé qu'il ne signerait pas le projet de loi du Congrès durcissant les restrictions sur les semi-conducteurs, tout en le laissant entrer en vigueur.",
       "paragraphs": [
-        "Le drame s'est produit à l'entrée de la salle de concert à Yaoundé, où une affluence record s'était pressée pour assister à la prestation de l'artiste français Tiakola. Une pression excessive de la foule a provoqué une bousculade mortelle.",
-        "Le bilan provisoire fait état d'au moins 21 personnes tuées et de 31 blessés, pris en charge en urgence par les services de secours locaux. Les autorités ont ouvert une enquête pour déterminer les exactes conditions de sécurité de l'événement.",
-        "Profondément bouleversé par la tragédie, le chanteur a immédiatement annoncé l'annulation de la suite de sa tournée africaine, exprimant sa douleur et son soutien aux familles des victimes."
+        "Adopté à une quasi-unanimité par le Congrès américain, le texte renforce drastiquement les barrières à l'exportation des puces électroniques de pointe, jugées cruciales pour le développement des technologies d'intelligence artificielle.",
+        "Bien qu'il ait refusé d'apposer sa signature, le président américain a choisi de ne pas opposer son veto, permettant ainsi au texte de suivre son cours constitutionnel et d'être converti en loi.",
+        "Donald. Trump a qualifié cette législation de « néfaste et dangereuse » pour la sécurité nationale, craignant qu'elle ne ravive inutilement les tensions diplomatiques et économiques avec Pékin."
       ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.0,
-      "isBreaking": true,
-      "publishedAt": "2026-12-27T17:15:04Z",
-      "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/9ZYgPDgSKfPMhQtA6yZv9hFqVww/0x296:3000x1983/432x243/filters:format(jpg)/2026/12/27/6b30bc4e08145359168334.jpg"
+      "author": "Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T01:08:12Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/24/118/0/8256/4128/644/322/60/0/75973b5_ftp-1-wsjhtzcog9im-afp-e3dr3rt.jpg"
     },
     {
-      "id": "pnews-27efa4f483e1",
-      "title": "Alerte cyber maximale en Asie-Pacifique après une attaque sur le secteur des paiements",
-      "summary": "La région termine l'année sous tension après une série de cyberattaques d'envergure, dont une frappe potentiellement assistée par l'intelligence artificielle.",
+      "id": "pnews-645c1c50532b",
+      "title": "Expansion bancaire : les géants japonais misent sur l'Inde",
+      "summary": "Les mastodontes financiers nippons engagent des milliards de dollars pour capter la manne du crédit en plein essor sur le marché indien.",
       "paragraphs": [
-        "Le secteur financier de la zone Asie-Pacifique fait face à une menace grandissante en cette fin d'année 2026. Une attaque informatique d'un type nouveau, soupçonnée d'impliquer des outils d'intelligence artificielle, a ciblé directement le système des paiements en Chine.",
-        "Cette incursion s'ajoute à une série de violations de données massives qui ont compromis les informations personnelles de millions de citoyens à travers toute la région, provoquant une onde de choc au sein des régulateurs.",
-        "Les experts en cybersécurité appellent à une vigilance accrue, estimant que l'utilisation offensive de l'IA par des groupes malveillants inaugure une nouvelle ère de vulnérabilités pour les infrastructures économiques mondiales."
+        "À l'heure où les établissements occidentaux affichent une prudence marquée face aux incertitudes macroéconomiques mondiales, les plus grandes banques japonaises intensifient leur stratégie d'expansion en Asie du Sud.",
+        "Ces investissements colossaux visent à capitaliser sur la forte dynamique de croissance indienne, portée par une classe moyenne émergente et une demande de crédit aux entreprises en constante augmentation.",
+        "Cette offensive financière illustre un déplacement des équilibres bancaires régionaux, le Japon cherchant à s'imposer comme le partenaire capitalistique privilégié du géant démographique indien."
       ],
-      "author": "Kate Park",
-      "sourceName": "TechCrunch AI",
-      "sourceShort": "TC",
-      "sourceColor": "#0A9E01",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-27T17:00:00Z",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
+      "author": "Rédaction CNBC World",
+      "sourceName": "CNBC World",
+      "sourceShort": "CNB",
+      "sourceColor": "#1B5E9E",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T01:22:23Z",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108575376-1797854008958-gettyimages-536044240-mumbai1431.jpeg?v=1797854019&w=1920&h=1080"
+    },
+    {
+      "id": "pnews-3937c683d7ba",
+      "title": "Haïti : figures politiques écartées de la présidentielle",
+      "summary": "Le conseil électoral haïtien a retoqué plusieurs candidatures majeures en vue du scrutin de juillet 2027, dont celle de Martine Moïse.",
+      "paragraphs": [
+        "L'autorité électorale provisoire d'Haïti a officialisé la liste des candidats validés pour l'élection présidentielle prévue en juillet 2027, ne retenant que 19 dossiers sur les 31 déposés.",
+        "Parmi les figures notablement écartées figurent l'ancienne première dame Martine Moïse ainsi que les anciens présidents Michel Martelly et Jocelerme Privert, disqualifiés en raison de critères de résidence ou de certificats de police jugés non conformes.",
+        "Ce tri sélectif rebat les cartes de l'échiquier politique haïtien alors que le pays tente laborieusement de renouer avec un processus démocratique stable et crédible."
+      ],
+      "author": "FRANCE 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T01:00:34Z",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-haiti-candidats-michel-matelly-jocelerme-privert-martine-moise-ecartes-course-presidentielle",
+      "imageUrl": "https://s.france24.com/media/display/54c70666-0259-11f2-84dd-b345180e84f4/w:1024/p:16x9/AP26296748175681.jpg"
+    },
+    {
+      "id": "pnews-adc3795ba039",
+      "title": "Serbie : la contestation étudiante en passe de triompher",
+      "summary": "Le professeur Radomir Saicic, soutenu par le mouvement de protestation mené par la jeunesse, a revendiqué la victoire à l'élection présidentielle.",
+      "paragraphs": [
+        "Un vent de changement souffle sur la scène politique serbe avec l'émergence de Radomir Saicic, universitaire de profession et figure de proue du mouvement de contestation populaire orchestré par les étudiants.",
+        "Sa victoire annoncée marque un tournant historique pour le pays, bousculant les équilibres politiques traditionnels en place et canalisant le mécontentement de la jeunesse envers le pouvoir en place.",
+        "Ce résultat ouvre une période d'incertitude mais aussi d'espoir démocratique, les observateurs attentifs guettant la transition et la future orientation géopolitique de Belgrade."
+      ],
+      "author": "Rédaction Al Jazeera",
+      "sourceName": "Al Jazeera",
+      "sourceShort": "AJ",
+      "sourceColor": "#A16207",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T00:37:14Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798418143.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
+      "id": "pnews-f3550ae5cd72",
+      "title": "Tensions Washington-La Havane : le spectre d'une crise à Cuba",
+      "summary": "Alors que des mouvements de troupes américains en Floride relancent les craintes, de nombreux élus s'insurgent contre un possible conflit armé.",
+      "paragraphs": [
+        "Le positionnement récent d'une vingtaine d'avions ravitailleurs américains en Floride alimente de vives spéculations quant à la possibilité d'une intervention militaire imminente à Cuba, attisée par les récentes déclarations musclées de Donald Trump.",
+        "Face à cette posture belliqueuse, la classe politique américaine monte au créneau. Des sénateurs de premier plan, à l'instar du démocrate Cory Booker, ont vertement mis en garde l'exécutif contre toute aventure militaire jugée anticonstitutionnelle.",
+        "Cette opposition frontale au Congrès augure de batailles politiques intérieures intenses alors que la nouvelle législature s'apprête à entrer en fonction, déterminée à bloquer tout basculement vers un conflit armé non autorisé."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-27T23:15:04Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/22/588/0/5616/2808/644/322/60/0/42e1f64_ftp-1-khm2mczoxilx-2310490161.jpg"
     },
     {
       "id": "pnews-9c96e181c491",
@@ -218,6 +302,48 @@
       "publishedAt": "2026-12-27T16:28:24Z",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
+    },
+    {
+      "id": "pnews-a8dceb2c8d95",
+      "title": "Tragédie au Cameroun : 21 morts dans une bousculade à Yaoundé",
+      "summary": "Un mouvement de foule survenu avant un concert du rappeur Tiakola a fait au moins 21 morts et des dizaines de blessés dans la capitale camerounaise.",
+      "paragraphs": [
+        "Le drame s'est produit à l'entrée de la salle de concert à Yaoundé, où une affluence record s'était pressée pour assister à la prestation de l'artiste français Tiakola. Une pression excessive de la foule a provoqué une bousculade mortelle.",
+        "Le bilan provisoire fait état d'au moins 21 personnes tuées et de 31 blessés, pris en charge en urgence par les services de secours locaux. Les autorités ont ouvert une enquête pour déterminer les exactes conditions de sécurité de l'événement.",
+        "Profondément bouleversé par la tragédie, le chanteur a immédiatement annoncé l'annulation de la suite de sa tournée africaine, exprimant sa douleur et son soutien aux familles des victimes."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.0,
+      "isBreaking": true,
+      "publishedAt": "2026-12-27T17:15:04Z",
+      "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/9ZYgPDgSKfPMhQtA6yZv9hFqVww/0x296:3000x1983/432x243/filters:format(jpg)/2026/12/27/6b30bc4e08145359168334.jpg"
+    },
+    {
+      "id": "pnews-27efa4f483e1",
+      "title": "Alerte cyber maximale en Asie-Pacifique après une attaque sur le secteur des paiements",
+      "summary": "La région termine l'année sous tension après une série de cyberattaques d'envergure, dont une frappe potentiellement assistée par l'intelligence artificielle.",
+      "paragraphs": [
+        "Le secteur financier de la zone Asie-Pacifique fait face à une menace grandissante en cette fin d'année 2026. Une attaque informatique d'un type nouveau, soupçonnée d'impliquer des outils d'intelligence artificielle, a ciblé directement le système des paiements en Chine.",
+        "Cette incursion s'ajoute à une série de violations de données massives qui ont compromis les informations personnelles de millions de citoyens à travers toute la région, provoquant une onde de choc au sein des régulateurs.",
+        "Les experts en cybersécurité appellent à une vigilance accrue, estimant que l'utilisation offensive de l'IA par des groupes malveillants inaugure une nouvelle ère de vulnérabilités pour les infrastructures économiques mondiales."
+      ],
+      "author": "Kate Park",
+      "sourceName": "TechCrunch AI",
+      "sourceShort": "TC",
+      "sourceColor": "#0A9E01",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-27T17:00:00Z",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
     },
     {
       "id": "pnews-5698647511fb",
