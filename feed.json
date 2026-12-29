@@ -1,8 +1,81 @@
 {
-  "generatedAt": "2026-12-28T15:29:03Z",
-  "latestDate": "2026-12-28",
-  "totalBriefings": 4,
+  "generatedAt": "2026-12-29T14:31:54Z",
+  "latestDate": "2026-12-29",
+  "totalBriefings": 5,
   "items": [
+    {
+      "id": "2026-12-29-openrouter-pour-les-modeles-non-censures-a5ab8ecf",
+      "date": "2026-12-29",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "OpenRouter pour les modèles non censurés",
+      "score": 7.0,
+      "summary": "Un nouveau service de routage orienté vers les modèles d'IA non censurés ou abliterés émerge, avec des retours d'utilisateurs positifs notamment sur l'usage de DeepSeek. Le projet se positionne sur le respect de la vie privée en acceptant Monero et en facilitant l'accès via Tor, bien que des interrogations persistent sur la localisation exacte des serveurs et le traitement des données.",
+      "url": "https://openuncensored.com/",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "ia",
+        "open-source",
+        "dev-tools",
+        "privacy",
+        "llm"
+      ]
+    },
+    {
+      "id": "2026-12-29-breche-majeure-sur-le-registre-officiel-an-8a494f44",
+      "date": "2026-12-29",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Brèche majeure sur le registre officiel Ansible Galaxy",
+      "score": 7.0,
+      "summary": "Une vulnérabilité zero-day RCE sur les serveurs d'Ansible Galaxy a permis à un attaquant de compromettre des jetons administratifs, des clés AWS et la base de production en 16 minutes. La base contient plus de 38 000 comptes utilisateurs et 6 700 jetons, et les collections téléchargées depuis le 7 décembre doivent impérativement être vérifiées.",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "dev-tools",
+        "security",
+        "open-source"
+      ]
+    },
+    {
+      "id": "2026-12-29-anthropic-supprime-une-fonctionnalite-de-s-6bcb5b8c",
+      "date": "2026-12-29",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Anthropic supprime une fonctionnalité de scan d'appareils",
+      "score": 6.0,
+      "summary": "Anthropic a discrètement retiré un module non documenté nommé 'Umber Finch' de l'application Claude Desktop, après qu'un développeur a révélé qu'il effectuait 153 requêtes système pour collecter 136 champs de données sur les appareils des utilisateurs. Ce test a touché moins de 10 % des comptes gratuits et payants entre le 15 et le 27 décembre, l'entreprise affirmant avoir supprimé les données collectées.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "ia",
+        "security",
+        "privacy",
+        "claude",
+        "dev-tools"
+      ]
+    },
+    {
+      "id": "2026-12-29-l-etat-d-esprit-d-un-ingenieur-chez-deepse-83d9ae1f",
+      "date": "2026-12-29",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "L'état d'esprit d'un ingénieur chez DeepSeek",
+      "score": 6.0,
+      "summary": "Un essai personnel propose un aperçu intime du quotidien et de la psychologie d'un ingénieur au sein de l'équipe DeepSeek. Les discussions soulignent une approche humaine et universelle du hacking, tout en relevant des nuances de traduction importantes concernant la perception d'un « âge d'or ».",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "deepseek",
+        "ia",
+        "culture-dev",
+        "open-source"
+      ]
+    },
     {
       "id": "2026-12-28-amendes-gouv-fr-suspendu-suite-a-une-suspi-c7718a43",
       "date": "2026-12-28",
