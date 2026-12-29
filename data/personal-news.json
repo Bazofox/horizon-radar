@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T02:03:11Z",
-  "updatedAtParis": "29/12/2026 03:03",
+  "generatedAt": "2026-12-29T13:23:45Z",
+  "updatedAtParis": "29/12/2026 14:23",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,132 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-83ed5b876430",
+      "title": "Frappes américaines sur Cuba : Washington justifie son action face aux tensions régionales",
+      "summary": "Des frappes américaines ont touché le port de La Havane, ordonnées par Donald Trump pour neutraliser des drones et armements menaçant les États-Unis. Un événement qui provoque de vives réactions diplomatiques et des manifestations mondiales.",
+      "paragraphs": [
+        "L'offensive menée par les États-Unis contre le port de La Havane marque un tournant brutal dans la politique extérieure américaine, recentrée sur la domination de son voisinage immédiat. Washington affirme avoir ciblé des équipements militaires représentant un danger direct pour sa sécurité nationale.",
+        "Cette action militaire a immédiatement suscité une onde de choc diplomatique. Alors que des rassemblements de protestation se multiplient de l'Europe à l'Amérique latine, le Conseil de sécurité de l'ONU se penche sur la crise, bien que l'ombre d'un veto américain plane sur ses décisions.",
+        "De son côté, le Kremlin a indiqué que le dialogue entre la Russie et les États-Unis se poursuivrait en dépit de cette escalade, illustrant la complexité des équilibres géopolitiques mondiaux nés de cette frappe inattendue."
+      ],
+      "author": "France 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-29T13:08:15Z",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-une-vraie-menace-pour-les-%C3%A9tats-unis",
+      "imageUrl": "https://s.france24.com/media/display/3f3c0064-0379-11f2-a0df-dda51d11c6f2/w:1024/p:16x9/FR-20261229-110243-111034-CS.jpg"
+    },
+    {
+      "id": "pnews-4176a90c0b04",
+      "title": "Lignes Paris-Clermont et Paris-Toulouse : les tarifs gelés en 2027 face à la qualité de service",
+      "summary": "Le gouvernement annonce le gel des tarifs des trains Intercités sur les axes Paris-Clermont-Ferrand et Paris-Toulouse pour l'année 2027, reconnaissant des retards persistants dans l'amélioration du service.",
+      "paragraphs": [
+        "Face aux difficultés récurrentes et aux critiques des usagers, le ministre des Transports Philippe Tabarot a acté le gel des prix des billets sur les lignes ferroviaires stratégiques reliant Paris à Clermont-Ferrand ainsi qu'à Orléans, Limoges et Toulouse.",
+        "Ces liaisons, qui transportent chaque année près de quatre millions de passagers, continuent de subir de nombreux incidents techniques et des retards pénalisants, en dépit des programmes de rénovation et des investissements annoncés par l'opérateur historique.",
+        "Cette décision intervient alors que le réseau fait face à une contestation croissante sur la ponctualité et le confort des voyageurs, exacerbée par des épisodes récents de blocages prolongés sur les grands axes du sud-est."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T13:14:03Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/transports/la-qualite-du-service-n-est-pas-au-niveau-les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-restent-geles-en-2027_AD-202612290295.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/XxCf7H4iVDtgnm0MSicsNdnJOc8=/0x104:2048x1256/800x0/images/Logo-de-la-SNCF-2352349.jpg"
+    },
+    {
+      "id": "pnews-bed8313f9c32",
+      "title": "Faille « BunkerBuster » dans le noyau Linux : le contournement critique des pare-feu IPv6",
+      "summary": "Des chercheurs en cybersécurité ont mis en évidence une vulnérabilité critique du noyau Linux permettant de contourner les règles de pare-feu IPv6 pour atteindre des services protégés.",
+      "paragraphs": [
+        "Répertoriée sous l'identifiant CVE-2026-157642 et baptisée « BunkerBuster », cette faille affecte le traitement du trafic réseau par le noyau Linux, offrant la possibilité à des flux malveillants de s'affranchir des restrictions d'accès imposées par les administrateurs.",
+        "Lors de leurs démonstrations, les équipes de la firme Ikotas Labs ont prouvé que du trafic provenant directement de l'internet public IPv6 pouvait atteindre des services sensibles comme SSH, pourtant bloqués en théorie par les règles locales du pare-feu.",
+        "Un correctif spécifique est d'ores et déjà réclamé d'urgence, cette vulnérabilité s'avérant distincte des précédents incidents de contournement de pare-feu IPv6 déjà colmatés plus tôt dans le mois."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T12:46:39Z",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg"
+    },
+    {
+      "id": "pnews-ce075e141d40",
+      "title": "Cartel des câbles électriques en Italie : lourde amende de 218 millions d'euros",
+      "summary": "L'Autorité italienne de la concurrence a lourdement sanctionné les principaux fabricants de câbles du pays pour une entente illicite ayant duré un quart de siècle.",
+      "paragraphs": [
+        "L'enquête menée par le régulateur transalpin a mis au jour un système coordonné d'entente anticoncurrentielle orchestré pendant vingt-cinq ans par les acteurs majeurs du secteur pour verrouiller le marché des câbles électriques.",
+        "Estimé à près de 2 milliards d'euros par an, ce marché a été artificiellement faussé au détriment des donneurs d'ordres publics et privés, justifiant le prononcé d'une amende globale de 218 millions d'euros à l'encontre des contrevenants.",
+        "Cette décision s'inscrit dans le cadre du renforcement des contrôles européens et nationaux contre les cartels industriels préjudiciables à la transition énergétique et aux grands chantiers d'infrastructure."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T13:07:49Z",
+      "url": "https://www.bfmtv.com/economie/international/leur-entente-illicite-aura-dure-25-ans-un-interminable-cartel-des-cables-electriques-sanctionne-en-italie_AD-202612290293.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4jg63u3sqP-xixQzRwkCix439e8=/0x11:2048x1163/800x0/images/Cables-electrique-2408333.jpg"
+    },
+    {
+      "id": "pnews-d7c09a614568",
+      "title": "Brèche de sécurité : Red Hat met temporairement hors ligne Ansible Galaxy",
+      "summary": "La plateforme communautaire Ansible Galaxy a été suspendue par Red Hat après la découverte d'une faille de sécurité signalée par des chercheurs en cybersécurité.",
+      "paragraphs": [
+        "Red Hat a pris la décision radicale de couper l'accès à son hub communautaire Ansible Galaxy afin de mener des investigations approfondies sur une faille de sécurité majeure identifiée au cours du week-end par des experts indépendants.",
+        "Cette interruption vise à protéger l'écosystème des développeurs et à empêcher d'éventuelles attaques par rebond exploitant des modules ou des scripts hébergés sur la plateforme de partage de code d'automatisation.",
+        "Les équipes de sécurité s'attachent à identifier l'origine de l'intrusion et à auditer l'ensemble des infrastructures touchées avant d'autoriser une reprise progressive des services pour la communauté open source."
+      ],
+      "author": "Sergiu Gatlan",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T12:28:42Z",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/29/0_Red_Hat_Ansible.jpg"
+    },
+    {
+      "id": "pnews-cd103dbeb6bf",
+      "title": "Politique de confidentialité PlayStation : la polémique enfle autour de l'entraînement des I…",
+      "summary": "La dernière mise à jour des conditions d'utilisation de Sony pour ses consoles PlayStation intègre de nouvelles règles sur l'exploitation des données des utilisateurs pour entraîner ses intelligences artificielles, sans possibilité de désactivation.",
+      "paragraphs": [
+        "Sony fait face à une levée de boucliers au sein de sa communauté après la modification de sa politique de confidentialité, qui permet désormais à l'entreprise d'utiliser les données personnelles et les habitudes de jeu à des fins d'entraînement pour ses modèles d'intelligence artificielle.",
+        "Contrairement aux pratiques habituelles du secteur, la firme japonaise n'intègre aucun mécanisme d'exclusion (« opt-out ») permettant aux joueurs de refuser que leurs informations soient exploitées de la sorte.",
+        "Cette décision relance le débat sur la souveraineté numérique des utilisateurs et la monétisation agressive des données comportementales par les géants du divertissement et de la tech."
+      ],
+      "author": "g0xA52A2A",
+      "sourceName": "Hacker News",
+      "sourceShort": "HN",
+      "sourceColor": "#E05A2B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 7.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T11:37:46Z",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "imageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png"
+    },
     {
       "id": "pnews-c0bf960f3367",
       "title": "Frappes américaines à Cuba : condamnation internationale et rupture des relations",
@@ -1142,132 +1268,6 @@
       "publishedAt": "2026-12-27T18:02:57Z",
       "url": "https://www.bfmtv.com/economie/entreprises/une-partie-de-la-france-s-en-va-apres-170-ans-d-existence-le-bhv-marais-a-officiellement-ferme-ses-portes-et-attend-sa-liquidation-judiciaire_AD-202612270212.html",
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/YEzZbj9lQcVgBnJy0Nmd62PZgM8=/0x39:768x471/800x0/images/Le-batiment-du-BHV-Marais-le-26-decembre-2026-a-Paris-la-veille-de-sa-fermeture-definitive-2407631.jpg"
-    },
-    {
-      "id": "pnews-4406c13cc805",
-      "title": "Paris : le BHV Marais ferme définitivement ses portes après 170 ans",
-      "summary": "Emblème du commerce parisien fondé en 1856, le Bazar de l'Hôtel de Ville a baissé son rideau définitif, s'acheminant vers une liquidation judiciaire.",
-      "paragraphs": [
-        "C'est une page majeure de l'histoire commerciale parisienne qui se tourne. Le BHV Marais, héritier du Bazar de l'Hôtel de Ville fondé en 1856 rue de Rivoli, a définitivement cessé ses activités ce dimanche à 19 heures, tout comme son antenne de Parly 2.",
-        "Faute de projet de reprise jugé suffisamment solide pour redresser les comptes de l'institution, le grand magasin se dirige inéluctablement vers une procédure de liquidation judiciaire, laissant des centaines de salariés dans l'expectative.",
-        "Cette fermeture marque un tournant symbolique douloureux pour le paysage urbain de la capitale, illustrant la crise profonde que traversent les grands magasins traditionnels face aux mutations du commerce et à l'inflation."
-      ],
-      "author": "Le Monde Économie",
-      "sourceName": "Le Monde Économie",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T18:09:48Z",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/26/102/0/8098/4049/644/322/60/0/455648e_ftp-1-9tsa5ler2uxd-afp-e3ez79f.jpg"
-    },
-    {
-      "id": "pnews-9e566e11e5e2",
-      "title": "Israël : démission surprise du gouverneur de la Banque centrale, Amir Yaron",
-      "summary": "Amir Yaron a quitté ses fonctions avec deux ans d'avance, estimant que l'économie du pays, bien que résiliente, fait face à des contraintes militaires massives.",
-      "paragraphs": [
-        "Dans un contexte de guerre prolongée, le gouverneur de la Banque d'Israël, Amir Yaron, a annoncé sa démission inattendue alors qu'il lui restait deux ans à effectuer sur son mandat, soulignant les défis structurels immenses qui pèsent sur le pays.",
-        "S'il a salué la surprenante résistance macroéconomique de l'économie israélienne face au conflit en cours, le haut fonctionnaire a également plaidé ouvertement pour un renforcement substantiel du recrutement militaire afin de soutenir l'effort de guerre.",
-        "Ce départ secoue les marchés financiers locaux et pose la question de la stabilité monétaire à long terme d'un État dont les équilibres budgétaires sont lourdement impactés par la dépense publique de défense."
-      ],
-      "author": "BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T17:56:31Z",
-      "url": "https://www.bfmtv.com/economie/international/il-quitte-une-economie-en-forte-croissance-le-gouverneur-de-la-banque-d-israel-demissionne-de-son-mandat-et-recommande-de-recruter-plus-de-soldats_AD-202612270211.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/BvURnZnTfAUdaVs2zgUhZeWT4iA=/0x106:2048x1258/800x0/images/Photo-d-illustration-du-drapeau-d-Israel-1923082.jpg"
-    },
-    {
-      "id": "pnews-9b39df0f8279",
-      "title": "Guerre en Ukraine : Kiev affirme avoir abattu 127 drones russes",
-      "summary": "L'armée de l'air ukrainienne fait face à une nouvelle salve massive de drones explosifs, affirmant en avoir intercepté une grande majorité.",
-      "paragraphs": [
-        "L'intensité des frappes aériennes ne faiblit pas en cette fin d'année. L'armée de l'air ukrainienne a déclaré avoir abattu 127 des 161 drones lancés par la Russie, soulignant que les opérations de défense se poursuivaient activement.",
-        "De son côté, Moscou a affirmé avoir intercepté seize appareils ukrainiens au cours de la même période, illustrant la permanence des échanges de tirs de drones à long rayon d'action.",
-        "Ces attaques continues pèsent lourdement sur les infrastructures critiques ukrainiennes, alors que les deux camps maintiennent une forte pression militaire malgré les conditions hivernales."
-      ],
-      "author": "Rédaction Le Monde",
-      "sourceName": "Le Monde",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T17:51:42Z",
-      "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-kiev-affirme-avoir-abattu-127-des-161-drones-russes-envoyes-dimanche_6825724_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/26/736/0/4418/2209/644/322/60/0/8ae857a_ftp-1-xhs0ls1ursvs-2026-12-26t092111z-1330373642-rc2kfpazbxrb-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
-    },
-    {
-      "id": "pnews-17dff907e4df",
-      "title": "Accès au Rasonque : une patiente lance une cagnotte face à l'urgence de son cancer",
-      "summary": "Atteinte d'un cancer du pancréas, une habitante de la Drôme se mobilise pour obtenir un traitement innovant en attendant l'avis de la Haute Autorité de santé.",
-      "paragraphs": [
-        "Face à la maladie, le temps est un facteur critique. Sarah, une Drômoise de 40 ans, a ouvert une cagnotte solidaire pour financer l'accès au Rasonque, un traitement anticancéreux encore non disponible en France.",
-        "Alors que la Haute Autorité de santé doit rendre son avis officiel sur le dossier ces prochains jours, la patiente et ses proches rappellent que chaque semaine d'attente pèse lourdement sur ses chances.",
-        "Cette démarche met en lumière les difficultés d'accès rapide aux thérapies innovantes pour les malades du cancer en l'absence de validation réglementaire immédiate sur le territoire national."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T17:22:49Z",
-      "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/chaque-jour-compte-contre-son-cancer-du-pancreas-sarah-lance-une-cagnotte-pour-obtenir-le-rasonque-3472148.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/Nk5l0rdJ6P9esOCbuKug500kQx4/432x243/filters:format(jpg)/2026/12/27/6b314968ec746293844713.png"
-    },
-    {
-      "id": "pnews-7159ae83f9f0",
-      "title": "Vodafone victime d'une fuite de données bancaires au Royaume-Uni",
-      "summary": "L'opérateur télécoms confirme qu'un incident de sécurité a exposé des informations personnelles et bancaires de milliers de clients.",
-      "paragraphs": [
-        "La sécurité des données personnelles est de nouveau mise à l'épreuve au Royaume-Uni. L'opérateur Vodafone a confirmé qu'un incident informatique a compromis les informations de moins de 25 000 abonnés.",
-        "Les données exposées incluent des coordonnées personnelles, des détails de comptes bancaires ainsi que des informations partielles sur les cartes de paiement utilisées par les clients concernés.",
-        "Les équipes de cybersécurité de l'entreprise mènent des investigations approfondies pour notifier les personnes touchées et renforcer la protection des infrastructures internes."
-      ],
-      "author": "Lawrence Abrams",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T16:40:59Z",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg"
-    },
-    {
-      "id": "pnews-beaa639084aa",
-      "title": "Mistral AI victime d'une cyberattaque avec intrusion dans ses espaces de travail",
-      "summary": "La pépite française de l'intelligence artificielle a révélé avoir subi une cyberattaque en novembre, touchant certains de ses environnements de travail.",
-      "paragraphs": [
-        "La pépite française de l'intelligence artificielle Mistral AI a reconnu publiquement avoir été la cible d'une cyberattaque au cours du mois de novembre. L'incident a permis à des acteurs malveillants de s'introduire dans certains espaces de travail internes de l'entreprise.",
-        "La direction a assuré que l'ensemble des clients potentiellement concernés par cette faille de sécurité ont été prévenus individuellement par courrier électronique afin de prendre les mesures de précaution qui s'imposent.",
-        "Cet événement rappelle la vulnérabilité croissante des acteurs stratégiques de l'écosystème technologique européen face à des cybermenaces de plus en plus sophistiquées, ciblant en priorité la propriété intellectuelle et les données sensibles."
-      ],
-      "author": "Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T17:10:16Z",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/dHYrggyFaX1bWOcxgzM3swNOhsk/0x470:4516x3011/432x243/filters:format(jpg)/2026/12/27/6b31449b64115744204363.jpg"
     }
   ],
   "briefings": [
