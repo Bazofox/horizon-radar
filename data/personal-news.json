@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T20:55:49Z",
-  "updatedAtParis": "29/12/2026 21:55",
+  "generatedAt": "2026-12-29T23:53:15Z",
+  "updatedAtParis": "30/12/2026 00:53",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-0c5b625e4e30",
+      "title": "Google victime d'un vol de secrets industriels sur ses modèles d'IA Gemini",
+      "summary": "Un pirate informatique a exploité une faille d'authentification pour dérober des copies de code des modèles Gemini 4 Hydrogen et Carbon.",
+      "paragraphs": [
+        "Google a officialisé un incident de cybersécurité d'envergure après une intrusion menée pendant les fêtes de fin d'année. Un attaquant inconnu a réussi à s'introduire dans un environnement cloud de test isolé en exploitant les identifiants d'un employé.",
+        "Le préjudice porte sur le vol de copies de code source des modèles de nouvelle génération Gemini 4 Hydrogen et Gemini 4 Charbon. Cet accès non autorisé à des secrets de fabrication industriels place l'incident dans la catégorie boursière des failles majeures.",
+        "Cet événement relance les inquiétudes concernant la sécurisation des infrastructures hébergeant les actifs stratégiques de l'intelligence artificielle, alors que les laboratoires font face à des menaces d'espionnage informatique de plus en plus sophistiquées."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-29T22:55:45Z",
+      "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/R7bvQ6VP-2TCzcSzdIvpWvXTSfg/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/29/6b3439e26367d926519884.jpg"
+    },
     {
       "id": "pnews-7928b3009395",
       "title": "Frappes américaines à Cuba : vifs échanges et condamnation à l'ONU",
@@ -31,46 +52,88 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "pnews-4f2788495c15",
-      "title": "Frappes américaines sur Cuba : les États-Unis invoquent la menace des drones",
-      "summary": "Devant l'ONU, Washington a justifié son attaque contre une base navale à La Havane, affirmant vouloir empêcher l'île de devenir le relais de groupes armés.",
+      "id": "pnews-4a0304f6d128",
+      "title": "21Shares acte la fermeture de neuf ETF crypto aux États-Unis",
+      "summary": "Le gestionnaire d'actifs supprime plusieurs produits indiciels, dont des fonds basés sur Solana, Ethereum et Dogecoin.",
       "paragraphs": [
-        "Les tensions diplomatiques et militaires atteignent un nouveau paroxysme dans la région des Caraïbes après les frappes menées par les forces américaines contre une installation navale à La Havane. Le représentant américain auprès des Nations unies, Mike Waltz, a justifié cette action en déclarant que les États-Unis ne laisseraient pas l'île devenir « les houthistes des Caraïbes ».",
-        "Selon Washington, le territoire cubain abriterait des réserves stratégiques de drones similaires à ceux employés par les groupes armés yéménites pour cibler le trafic maritime international en mer Rouge. Cette offensive surprise a immédiatement provoqué une saisine d'urgence du Conseil de sécurité de l'ONU.",
-        "Alors que Cuba en appelle à la communauté internationale pour bloquer toute nouvelle agression, les réactions au sein de la diaspora cubaine de Floride restent profondément divisées, oscillant entre l'espoir d'un changement politique et la crainte pour la sécurité de leurs proches restés sur place."
+        "Le gestionnaire d'actifs 21Shares a annoncé la fermeture programmée de neuf fonds négociés en bourse (ETF) crypto sur le marché américain pour le mois de janvier. Cette décision intervient au terme d'une revue de routine de sa gamme de produits.",
+        "Parmi les véhicules d'investissement touchés figurent notamment des produits exposés au staking d'Ethereum et de Solana, ainsi qu'un fonds indiciel ciblant le Dogecoin. Le durcissement global des conditions réglementaires pèse lourdement sur la rentabilité de ces structures.",
+        "Cette rationalisation de l'offre illustre les difficultés rencontrées par certains acteurs pour pérenniser des produits de niche face à la volatilité persistante des marchés d'actifs numériques."
       ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-29T19:24:50Z",
-      "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-devant-l-onu-les-etats-unis-justifient-leur-attaque-en-affirmant-qu-ils-ne-laisseront-pas-l-ile-devenir-les-houthistes-des-caraibes_6826037_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/29/500/0/6000/3000/644/322/60/0/198cd07_ftp-1-at5qa9suezqy-2026-12-29t182234z-381758050-rc2shpa8u2g8-rtrmadp-3-cuba-crisis.JPG"
-    },
-    {
-      "id": "pnews-e65de5536a74",
-      "title": "Prolongation de l'interdiction de survol de Cuba après les frappes américaines",
-      "summary": "Au lendemain des frappes menées contre La Havane, Washington maintient ses restrictions sur l'espace aérien cubain, invoquant des risques sécuritaires majeurs.",
-      "paragraphs": [
-        "Les autorités aéronautiques américaines ont prolongé l'interdiction de survol de Cuba pour leurs compagnies aériennes, au lendemain des frappes ciblées menées par Washington contre La Havane. Cette décision fait suite à l'évaluation des risques liés aux opérations militaires en cours dans la région caribéenne.",
-        "Plusieurs autorités internationales de l'aviation civile recommandent également la plus grande prudence et invitent les transporteurs à contourner l'espace aérien de l'île. Parallèlement, la situation diplomatique s'envenime, le Conseil de sécurité de l'ONU s'apprêtant à se saisir d'urgence de la question pour tenter d'apaiser les tensions.",
-        "Cette escalade militaire suscite de vives réactions à travers le monde, notamment en Europe où l'Allemagne et la France appellent à la retenue et au strict respect du droit international, tout en mesurant la fragilité de leurs relations diplomatiques avec l'allié américain."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
+      "author": "Cointelegraph by Felix Ng",
+      "sourceName": "Cointelegraph",
+      "sourceShort": "CT",
+      "sourceColor": "#B8860B",
       "pillar": "economie",
       "pillarLabel": "Économie & Marchés",
       "score": 8.5,
-      "isBreaking": true,
-      "publishedAt": "2026-12-29T15:15:53Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/transports/les-etats-unis-prolongent-l-interdiction-de-survol-de-cuba-pour-leurs-compagnies-aeriennes_AD-202612290339.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9lDUgANIshBn9nZZTgayU1EjspI=/0x211:2048x1363/800x0/images/American-Airlines-Cuba-2408027.jpg"
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T23:02:40Z",
+      "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg"
+    },
+    {
+      "id": "pnews-293ec3267de6",
+      "title": "Décès de l'économiste Paul Jorion, précurseur de la crise des subprimes",
+      "summary": "L'analyste et essayiste, qui avait anticipé le krach financier de 2008, s'est éteint à l'âge de 79 ans.",
+      "paragraphs": [
+        "L'économiste et anthropologue Paul Jorion est mort des suites d'un cancer à Vannes, a annoncé son entourage. Connu pour avoir prédit la crise financière de 2008 bien avant qu'elle n'éclate, il incarnait une voix critique du capitalisme financiarisé.",
+        "Ancien trader devenu universitaire et essayiste prolifique, il n'avait cessé d'alerter sur les dérives systémiques des marchés et les limites des modèles mathématiques déconnectés de l'économie réelle.",
+        "Ses analyses pointues sur la spéculation et l'automatisation des échanges boursiers laissent un héritage intellectuel marquant pour la compréhension des crises contemporaines."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T22:41:07Z",
+      "url": "https://www.franceinfo.fr/economie/l-economiste-paul-jorion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/yr2WMh7vzThTncwHFRHWr8oMKxo/0x207:3872x2385/432x243/filters:format(jpg)/2026/12/29/6b3436d427651022244672.jpg"
+    },
+    {
+      "id": "pnews-56d0b0616f7a",
+      "title": "Ukraine : Zelensky alerte sur des frappes massives imminentes de la Russie",
+      "summary": "Moscou aurait massé près de 70 missiles avant l'entrée en vigueur de la trêve temporaire prévue pour le Nouvel An.",
+      "paragraphs": [
+        "À la veille d'un cessez-le-feu humanitaire négocié pour les festivités du Nouvel An, le président ukrainien Volodymyr Zelensky a mis en garde contre de potentielles attaques d'envergure menées par l'armée russe.",
+        "Selon les services de renseignement ukrainiens, près de 70 missiles auraient été préparés sur les différents sites de lancement russes afin de frapper les infrastructures critiques du pays avant la suspension des hostilités.",
+        "Cette situation maintient la population ukrainienne dans un état de vigilance extrême, alors que la trêve doit officiellement s'étendre du 31 décembre au 2 janvier."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T22:19:04Z",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/IsKvDKShFJzL77Z2qVStxrmsnVA/0x267:4648x2881/432x243/filters:format(jpg)/2026/12/29/6b342fd1bbf70192449811.jpg"
+    },
+    {
+      "id": "pnews-953c8edeb72d",
+      "title": "La plateforme de prêt décentralisé Save ferme ses portes après un piratage",
+      "summary": "Frappé par une faille de sécurité d'un montant de 10 000 dollars, le protocole Solana met un terme à cinq années d'activité.",
+      "paragraphs": [
+        "Le protocole de prêt Save, basé sur la blockchain Solana, a acté la cessation définitive de ses activités suite à une brèche de sécurité ayant entraîné le vol de fonds sur trois de ses pools de liquidités.",
+        "Bien que le préjudice financier direct s'avère limité, les responsables ont invoqué des risques de sécurité accrus liés aux technologies émergentes et une pression réglementaire accrue pour justifier l'arrêt complet de la plateforme.",
+        "Cette fermeture illustre la fragilité structurelle de certains services de finance décentralisée face aux risques de piratage sophistiqués."
+      ],
+      "author": "Cointelegraph by Nate Kostar",
+      "sourceName": "Cointelegraph",
+      "sourceShort": "CT",
+      "sourceColor": "#B8860B",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T21:59:45Z",
+      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png"
     },
     {
       "id": "pnews-d93ab8ba10c8",
@@ -113,6 +176,27 @@
       "publishedAt": "2026-12-29T20:15:00Z",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
+    },
+    {
+      "id": "pnews-4f2788495c15",
+      "title": "Crise à Cuba : Washington affirme devant l'ONU refuser tout laxisme sécuritaire",
+      "summary": "Lors d'une réunion d'urgence du Conseil de sécurité, les États-Unis ont comparé la menace des drones cubains aux actions des Houthis.",
+      "paragraphs": [
+        "Le Conseil de sécurité des Nations unies s'est réuni en urgence pour débattre des récentes frappes menées par les forces américaines sur un chantier naval à La Havane. Le secrétaire général de l'ONU, António Guterres, a ouvert les débats en qualifiant l'intervention de violation du droit international.",
+        "En réponse, le représentant américain Mike Waltz a vigoureusement défendu l'action de son gouvernement, affirmant que les autorités cubaines constituaient des stocks de drones offensifs similaires à ceux utilisés par le groupe yéménite des Houthis en mer Rouge.",
+        "Cette escalade diplomatique suste de vives tensions géopolitiques, la Chine et la Russie condamnant fermement une frappe qu'elles jugent unilatérale et illégitime, tandis que la population locale et la diaspora cubano-américaine retiennent leur souffle face à l'incertitude."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T19:24:50Z",
+      "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-devant-l-onu-les-etats-unis-justifient-leur-attaque-en-affirmant-qu-ils-ne-laisseront-pas-l-ile-devenir-les-houthistes-des-caraibes_6826037_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/29/54/0/3273/1636/644/322/60/0/c2171ea_ftp-1-eic84mc5lej3-7382bc2bbac049a293fe406e4718d65d-1-50aa597d5eae4ab787db0b16d921253a.jpg"
     },
     {
       "id": "pnews-1c7a4afe8138",
@@ -283,6 +367,27 @@
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Lj4kHni_8GuY7Lw4FC1F40pK3eA=/0x66:1280x786/800x0/images/Il-faut-desormais-fournir-de-nouveaux-documents-pour-beneficier-des-APL-1980650.jpg"
     },
     {
+      "id": "pnews-e65de5536a74",
+      "title": "Prolongation de l'interdiction de survol de Cuba après les frappes américaines",
+      "summary": "Au lendemain des frappes menées contre La Havane, Washington maintient ses restrictions sur l'espace aérien cubain, invoquant des risques sécuritaires majeurs.",
+      "paragraphs": [
+        "Les autorités aéronautiques américaines ont prolongé l'interdiction de survol de Cuba pour leurs compagnies aériennes, au lendemain des frappes ciblées menées par Washington contre La Havane. Cette décision fait suite à l'évaluation des risques liés aux opérations militaires en cours dans la région caribéenne.",
+        "Plusieurs autorités internationales de l'aviation civile recommandent également la plus grande prudence et invitent les transporteurs à contourner l'espace aérien de l'île. Parallèlement, la situation diplomatique s'envenime, le Conseil de sécurité de l'ONU s'apprêtant à se saisir d'urgence de la question pour tenter d'apaiser les tensions.",
+        "Cette escalade militaire suscite de vives réactions à travers le monde, notamment en Europe où l'Allemagne et la France appellent à la retenue et au strict respect du droit international, tout en mesurant la fragilité de leurs relations diplomatiques avec l'allié américain."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.5,
+      "isBreaking": true,
+      "publishedAt": "2026-12-29T15:15:53Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/transports/les-etats-unis-prolongent-l-interdiction-de-survol-de-cuba-pour-leurs-compagnies-aeriennes_AD-202612290339.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9lDUgANIshBn9nZZTgayU1EjspI=/0x211:2048x1363/800x0/images/American-Airlines-Cuba-2408027.jpg"
+    },
+    {
       "id": "pnews-dcc3ddb04d1c",
       "title": "Lycées : un décret sur les conseils de discipline inquiète les syndicats",
       "summary": "Le transfert de compétences vers les directeurs académiques pour initier des procédures disciplinaires provoque une levée de boucliers enseignante.",
@@ -388,6 +493,27 @@
       "imageUrl": "https://s.france24.com/media/display/3f3c0064-0379-11f2-a0df-dda51d11c6f2/w:1024/p:16x9/FR-20261229-110243-111034-CS.jpg"
     },
     {
+      "id": "pnews-7f944f5ff2eb",
+      "title": "La NASA dévoile une image spectaculaire de la pouponnière d'étoiles Orion A",
+      "summary": "Capturée par les observatoires spatiaux Chandra et XMM-Newton, la nébuleuse révèle l'activité intense de ses jeunes étoiles.",
+      "paragraphs": [
+        "L'agence spatiale américaine a publié un cliché haute résolution du nuage interstellaire Orion A, combinant les observations en rayons X du télescope Chandra et de l'Agence spatiale européenne.",
+        "Cette région de gaz et de poussières constitue un laboratoire naturel idéal pour étudier la formation stellaire et l'impact des vents puissants émis par les étoiles naissantes.",
+        "Ces données précieuses permettent aux astrophysiciens d'affiner leurs modèles sur la genèse des systèmes stellaires au sein de notre galaxie."
+      ],
+      "author": "HQ Web Team",
+      "sourceName": "NASA Breaking News",
+      "sourceShort": "NAS",
+      "sourceColor": "#1D4ED8",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.1,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T15:23:02Z",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048"
+    },
+    {
       "id": "pnews-63689ec6c584",
       "title": "Alerte après la fuite d'un important narcotrafiquant libéré par erreur",
       "summary": "Mouez Kattoursi, considéré comme un caïd du trafic de stupéfiants, s'est volatilisé à la suite d'une bévue judiciaire.",
@@ -451,27 +577,6 @@
       "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYHEZWZC7PRSES9MKZJN404/cointelegraph-trade-secrets-dave-ripley-kraken.png"
     },
     {
-      "id": "pnews-91e4d69ff76f",
-      "title": "PlayStation accusé d'utiliser les données personnelles pour entraîner son IA",
-      "summary": "Sony a mis à jour discrètement sa politique de confidentialité pour autoriser l'exploitation des données de ses utilisateurs à des fins d'entraînement en IA.",
-      "paragraphs": [
-        "De nombreux joueurs expriment leur mécontentement après la découverte d'une modification de la politique de confidentialité de Sony. Le géant japonais aurait exploité automatiquement les données collectées sur les comptes PlayStation pour alimenter ses systèmes d'intelligence artificielle.",
-        "Bien qu'une notification ait été envoyée aux utilisateurs fin décembre, le délai entre la mise en œuvre effective de cette collecte et la communication officielle interroge sur la transparence des pratiques de recueil de données dans l'industrie vidéoludique.",
-        "Cette affaire s'inscrit dans un contexte réglementaire européen et international de plus en plus strict concernant le consentement des utilisateurs face à l'appétit insatiable des modèles d'apprentissage automatique en matière de données personnelles."
-      ],
-      "author": "Jess Weatherbed",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T13:57:14Z",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "id": "pnews-94fea16e6ff9",
       "title": "L'Algérie intensifie sa diplomatie pour stabiliser le Sahel",
       "summary": "Alger réunit les chefs de la diplomatie du Niger et du Tchad afin de renouer le dialogue et d'apaiser les tensions régionales.",
@@ -493,13 +598,34 @@
       "imageUrl": "https://s.france24.com/media/display/8534335e-0390-11f2-bf38-b345180e84f4/w:1024/p:16x9/COUV-ALGERIE-AU-TCHAD-ET-AU-NIGER.jpg"
     },
     {
-      "id": "pnews-bed8313f9c32",
-      "title": "Sécurité Linux : une faille critique baptisée « BunkerBuster » découverte",
-      "summary": "Un défaut dans le noyau Linux permet de contourner les règles des pare-feux IPv6 pour atteindre des services normalement bloqués de l'extérieur.",
+      "id": "pnews-91e4d69ff76f",
+      "title": "Sony intègre l'exploitation des données des joueurs PlayStation pour entraîner son IA",
+      "summary": "Une mise à jour des conditions générales de confidentialité autorise la collecte des données d'usage à des fins d'apprentissage.",
       "paragraphs": [
-        "Des chercheurs en cybersécurité ont mis au jour une vulnérabilité critique au sein du noyau Linux, référencée CVE-2026-157642 et surnommée BunkerBuster. Celle-ci permet à du trafic provenant d'Internet d'atteindre des services comme SSH que les administrateurs avaient explicitement masqués derrière un pare-feu IPv6.",
-        "Cette faille démontre la complexité croissante de la gestion des protocoles réseaux modernes et nécessite l'application rapide de correctifs spécifiques, indépendants des rustines de sécurité déjà déployées plus tôt dans le mois.",
-        "Les équipes de sécurité exhortent les administrateurs de serveurs à mettre à jour leurs systèmes sans délai afin de parer à toute tentative d'exploitation automatisée par des acteurs malveillants."
+        "La division PlayStation de Sony fait face à une controverse après la mise à jour discrète de sa politique de confidentialité, permettant l'utilisation des données collectées auprès des joueurs pour l'entraînement de modèles d'intelligence artificielle.",
+        "Bien que notifiée aux utilisateurs tardivement, cette pratique soulève de sérieuses questions éthiques quant au consentement implicite des millions de possesseurs de consoles à travers le monde.",
+        "Les associations de défense des consommateurs dénoncent un manque de transparence de la part des géants du divertissement numérique concernant l'exploitation commerciale des informations personnelles."
+      ],
+      "author": "Jess Weatherbed",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T13:57:14Z",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "pnews-bed8313f9c32",
+      "title": "Faille critique « BunkerBuster » dans le noyau Linux : les pare-feu IPv6 contournés",
+      "summary": "Une vulnérabilité inédite permet à du trafic public d'atteindre des services bloqués par les règles de sécurité.",
+      "paragraphs": [
+        "Des chercheurs en cybersécurité ont mis en lumière une faille critique affectant le noyau Linux, baptisée « BunkerBuster » et référencée CVE-2026-157642. Celle-ci permet au trafic provenant de l'Internet public IPv6 d'accéder à des services internes pourtant bloqués par les pare-feu.",
+        "Cette vulnérabilité nécessite l'application d'un correctif spécifique, indépendant des précédents correctifs de contournement de pare-feu déployés plus tôt dans le mois par les administrateurs système.",
+        "Les équipes de sécurité recommandent une mise en veille et une mise à jour immédiate des serveurs exposés pour contrer tout risque d'exploitation malveillante à grande échelle."
       ],
       "author": "Rédaction The Hacker News",
       "sourceName": "The Hacker News",
@@ -507,7 +633,7 @@
       "sourceColor": "#4338CA",
       "pillar": "sciences-cyber",
       "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.6,
+      "score": 8.7,
       "isBreaking": false,
       "publishedAt": "2026-12-29T12:46:39Z",
       "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
@@ -599,12 +725,12 @@
     },
     {
       "id": "pnews-711573dcb633",
-      "title": "Anthropic rétropédale et supprime le module espion de l'application Claude",
-      "summary": "Face à la levée de boucliers, l'entreprise a retiré un composant logiciel jugé intrusif qui effectuait des requêtes système non documentées sur les appareils.",
+      "title": "Anthropic désactive un module espion caché dans l'application Claude",
+      "summary": "Face à la bronca des utilisateurs, l'entreprise a retiré un composant logiciel effectuant des requêtes non autorisées sur les appareils.",
       "paragraphs": [
-        "Anthropic a annoncé le retrait immédiat d'un module logiciel inclus dans son application de bureau Claude, après des révélations d'experts en sécurité soulignant des pratiques d'inspection de données locales s'apparentant à des logiciels espions.",
-        "Baptisé \"Umber Finch\" par les chercheurs l'ayant mis en lumière, ce dispositif réalisait des centaines de requêtes natives sur les ordinateurs des utilisateurs sans consentement explicite préalable, provoquant une vague d'indignation sur les réseaux sociaux.",
-        "L'entreprise d'intelligence artificielle a présenté ses excuses, qualifiant l'outil de test de prévention des fraudes, et s'engage à purger des codes similaires de ses applications mobiles pour restaurer la confiance de sa base d'utilisateurs."
+        "L'entreprise d'intelligence artificielle Anthropic a annoncé le retrait immédiat d'un module discret intégré au sein de son application de bureau Claude Desktop, après de vives critiques qualifiant l'outil de « logiciel espion ».",
+        "Découvert par un développeur indépendant, ce composant baptisé « Umbr Finch » réalisait plus d'une centaine de requêtes natives sur les systèmes d'exploitation des utilisateurs sans consentement explicite préalable. Anthropic a plaidé pour un test de prévention de la fraude mené sur une minorité de comptes.",
+        "Face à l'ampleur de la polémique sur la protection de la vie privée, la firme a également confirmé son intention de purger des codes similaires de ses applications mobiles sous iOS et Android."
       ],
       "author": "Jess Weatherbed",
       "sourceName": "The Verge AI",
@@ -612,7 +738,7 @@
       "sourceColor": "#C2185B",
       "pillar": "ia-tech",
       "pillarLabel": "IA & Tech",
-      "score": 8.4,
+      "score": 8.8,
       "isBreaking": false,
       "publishedAt": "2026-12-29T11:11:29Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
@@ -1142,135 +1268,235 @@
       "publishedAt": "2026-12-28T16:27:40Z",
       "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg"
-    },
-    {
-      "id": "pnews-c8a76da0d2d0",
-      "title": "Frappes américaines à Cuba : Washington cible des entrepôts de drones à La Havane",
-      "summary": "Les forces américaines ont mené des frappes aériennes de précision dans le port de La Havane, ciblant des infrastructures militaires et des stocks de drones. Une escalade historique qui provoque de vives réactions internationales.",
-      "paragraphs": [
-        "L'administration américaine a frappé ce 28 décembre des entrepôts situés dans le port de La Havane, abritant selon Washington des drones considérés comme une menace directe pour la sécurité des États-Unis. L'attaque, menée au moyen d'avions de chasse F-35, constitue une action militaire directe d'une ampleur inédite sur le sol cubain depuis des décennies.",
-        "Le président cubain a dénoncé une agression intolérable contre la souveraineté de l'île, faisant état d'au moins un blessé. En réponse, les autorités locales ont appelé à de vastes rassemblements de protestation devant l'ambassade américaine, tandis que Washington a enjoint à ses ressortissants de se mettre immédiatement à l'abri.",
-        "Cette opération fait craindre une déstabilisation durable de la région des Caraïbes. De nombreux observateurs et diplomates redoutent que la Maison-Blanche cherche à isoler économiquement et militairement le régime cubain pour le placer sous tutelle, faisant voler en éclats le droit international."
-      ],
-      "author": "FRANCE24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-28T13:55:04Z",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-sur-l-%C3%AEle-communiste",
-      "imageUrl": "https://s.france24.com/media/display/73b74d66-02bc-11f2-ad5e-216aed18483f/w:1024/p:16x9/AP26362455428134.jpg"
-    },
-    {
-      "id": "pnews-9b7b9b9f1b1d",
-      "title": "Campagne de supply chain : neuf versions du package Python adalflow compromises",
-      "summary": "Des pirates informatiques ont injecté des versions malveillantes de la bibliothèque adalflow pour dérober des clés API d'IA et des identifiants cloud.",
-      "paragraphs": [
-        "Un rapport de sécurité a mis en lumière une attaque sophistiquée de type supply chain menée sur le registre PyPI, au cours de laquelle neuf versions de la bibliothèque open-source adalflow ont été piégées en l'espace de deux heures.",
-        "Les charges malveillantes intégrées dans ces versions ciblaient spécifiquement les développeurs en s'emparant discrètement de leurs clés d'authentification pour des services d'intelligence artificielle, des identifiants cloud et des clés SSH.",
-        "Cet incident souligne la vulnérabilité persistante des écosystèmes logiciels open-source, où des composants tiers de confiance peuvent être détournés pour compromettre des infrastructures d'entreprise entières."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T16:09:24Z",
-      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg"
-    },
-    {
-      "id": "pnews-ef7a1a5b4d10",
-      "title": "Google interdit l'utilisation de Gemini pour contourner les protocoles de chiffrement",
-      "summary": "Google rejoint Anthropic et OpenAI en intégrant des garde-fous stricts pour empêcher sa technologie Gemini de briser des schémas cryptographiques.",
-      "paragraphs": [
-        "Face aux risques croissants liés au détournement des grands modèles de langage, Google a annoncé le déploiement de mesures de sécurité spécifiques au sein de sa gamme Gemini afin d'interdire l'utilisation de l'IA dans des opérations de cassage de clés cryptographiques.",
-        "Cette mise à jour des politiques d'utilisation acceptable aligne Google sur les postures adoptées par ses principaux concurrents du secteur, OpenAI et Anthropic, soucieux de prévenir l'armement cybernétique de leurs outils.",
-        "Ces restrictions réglementaires internes s'inscrivent dans un contexte de vigilance accrue où les infrastructures d'intelligence artificielle sont de plus en plus ciblées par des groupes malveillants cherchant à automatiser des cyberattaques sophistiquées."
-      ],
-      "author": "Rédaction NASA Breaking News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T15:47:05Z",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
-    },
-    {
-      "id": "pnews-597f4a3f34b2",
-      "title": "Cyberattaque contre le Grand Orient de France : un suspect de 22 ans jugé le 8 janvier",
-      "summary": "Présenté comme le responsable d'un collectif d'hacktivistes, un jeune homme comparaîtra devant la justice parisienne pour une intrusion informatique visant la célèbre obédience maçonnique.",
-      "paragraphs": [
-        "L'affaire judiciaire fait suite à une cyberattaque revendiquée contre le Grand Orient de France. Un jeune homme âgé de 22 ans, identifié par les enquêteurs comme le chef autoproclamé d'un groupe d'hacktivistes aux motivations pro-palestiniennes et pro-iraniennes, sera jugé le 8 janvier prochain.",
-        "Selon les éléments communiqués par le parquet de Paris, le précurseur de cette action devra répondre de ses actes devant le tribunal correctionnel pour l'accès et le maintien frauduleux dans un système de traitement automatisé de données.",
-        "De son côté, l'obédience maçonnique a tenu à rassurer ses membres en affirmant que les fichiers dérobés lors de l'incident ne contenaient aucune information sensible ou critique pour l'institution."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T16:21:01Z",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/un-homme-de-22-ans-soupconne-d-avoir-mene-une-cyberattaque-contre-le-grand-orient-de-france-sera-juge-le-8-janvier_8347370.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/V5Vwpn1l0JU7juA4NXQKUmAQv0U/0x196:5893x3510/432x243/filters:format(jpg)/2026/12/28/6b328c399b0e2077828573.jpg"
-    },
-    {
-      "id": "pnews-15b7a4e9afca",
-      "title": "Trump laisse entrer en vigueur la loi sur le contrôle des exportations de puces IA",
-      "summary": "Donald Trump a annoncé qu'il ne signerait pas le texte restreignant l'accès de la Chine aux puces avancées, tout en le laissant devenir loi.",
-      "paragraphs": [
-        "Le président américain a qualifié la nouvelle législation sur le contrôle des exportations de puces d'intelligence artificielle de « malavisée », estimant qu'elle risquait d'endommager les relations diplomatiques et économiques avec la Chine.",
-        "Plutôt que d'opposer son veto, Donald Trump a choisi de laisser le texte suivre son cours constitutionnel pour devenir formellement une loi fédérale, évitant un bras de fer direct avec le Congrès tout en marquant sa désapprobation politique.",
-        "Cette législation renforce l'arsenal réglementaire américain pour limiter l'accès de Pékin aux semi-conducteurs les plus puissants, un enjeu technologique et stratégique majeur qui continue de structurer les tensions bilatérales."
-      ],
-      "author": "Emma Roth",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 9.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T15:13:10Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "pnews-b46851bcbce2",
-      "title": "Cuba : l'armée et son conglomérat GAESA dans le collimateur économique de Washington",
-      "summary": "Contrôlant une part majeure de l'économie cubaine, le conglomérat militaire GAESA est devenu la cible centrale des sanctions et de la stratégie de pression financière menée par les États-Unis.",
-      "paragraphs": [
-        "Depuis les années 1990, l'armée cubaine a méthodiquement étendu son emprise sur les secteurs les plus lucratifs de l'île à travers GAESA, un conglomérat tout-puissant estimé à près de 18 milliards de dollars. Ce mastodonte gère aujourd'hui une part substantielle du tourisme, de la banque, de l'immobilier et de la logistique nationale.",
-        "Cette omniprésence économique des forces armées se trouve désormais au cœur des justifications géopolitiques invoquées par Washington pour justifier le durcissement de ses sanctions et de ses interventions ciblées contre le régime de La Havane.",
-        "Pour l'économie locale déjà asphyxiée par les pénuries chroniques d'énergie et de carburant, la mise au ban de cet empire financier aggrave considérablement la situation sociale et paralyse les flux commerciaux essentiels de l'archipel."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T15:47:26Z",
-      "url": "https://www.bfmtv.com/economie/international/jusqu-a-70-de-l-economie-cubaine-sous-son-controle-comment-l-armee-a-fait-main-basse-sur-les-richesses-de-l-ile-et-bati-un-empire-financier-de-pres-de-18-milliards-de-dollars-dans-le-viseur-de-washington_AN-202612280370.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/guw4p7ESZ5LvvYrP--hbvNylc2Q=/0x0:2048x1152/800x0/images/Comment-l-armee-a-pris-le-controle-de-jusqu-a-70-de-l-economie-et-bati-un-empire-financier-dans-le-viseur-de-Washington-illustration-BFM-BUSINESS-2407957.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2026-12-30-evening",
+      "date": "2026-12-30",
+      "slot": "evening",
+      "slotLabel": "Bilan du Soir",
+      "generatedAt": "2026-12-29T23:53:15Z",
+      "generatedAtParis": "30/12/2026 00:53",
+      "headline": "Tensions géopolitiques autour de Cuba et cyberattaques majeures sur l'IA de Google",
+      "highlights": [
+        "Les États-Unis défendent leurs frappes à Cuba face aux vives critiques de la Russie et de la Chine à l'ONU.",
+        "Google subit un piratage majeur de son environnement de test compromettant les codes de ses modèles Gemini 4.",
+        "Anthropic supprime en urgence un module controversé de collecte de données après des accusations de surveillance."
+      ],
+      "articles": [
+        {
+          "id": "pnews-0c5b625e4e30",
+          "title": "Google victime d'un vol de secrets industriels sur ses modèles d'IA Gemini",
+          "summary": "Un pirate informatique a exploité une faille d'authentification pour dérober des copies de code des modèles Gemini 4 Hydrogen et Carbon.",
+          "paragraphs": [
+            "Google a officialisé un incident de cybersécurité d'envergure après une intrusion menée pendant les fêtes de fin d'année. Un attaquant inconnu a réussi à s'introduire dans un environnement cloud de test isolé en exploitant les identifiants d'un employé.",
+            "Le préjudice porte sur le vol de copies de code source des modèles de nouvelle génération Gemini 4 Hydrogen et Gemini 4 Charbon. Cet accès non autorisé à des secrets de fabrication industriels place l'incident dans la catégorie boursière des failles majeures.",
+            "Cet événement relance les inquiétudes concernant la sécurisation des infrastructures hébergeant les actifs stratégiques de l'intelligence artificielle, alors que les laboratoires font face à des menaces d'espionnage informatique de plus en plus sophistiquées."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 9.2,
+          "isBreaking": true,
+          "publishedAt": "2026-12-29T22:55:45Z",
+          "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/R7bvQ6VP-2TCzcSzdIvpWvXTSfg/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/29/6b3439e26367d926519884.jpg"
+        },
+        {
+          "id": "pnews-4f2788495c15",
+          "title": "Crise à Cuba : Washington affirme devant l'ONU refuser tout laxisme sécuritaire",
+          "summary": "Lors d'une réunion d'urgence du Conseil de sécurité, les États-Unis ont comparé la menace des drones cubains aux actions des Houthis.",
+          "paragraphs": [
+            "Le Conseil de sécurité des Nations unies s'est réuni en urgence pour débattre des récentes frappes menées par les forces américaines sur un chantier naval à La Havane. Le secrétaire général de l'ONU, António Guterres, a ouvert les débats en qualifiant l'intervention de violation du droit international.",
+            "En réponse, le représentant américain Mike Waltz a vigoureusement défendu l'action de son gouvernement, affirmant que les autorités cubaines constituaient des stocks de drones offensifs similaires à ceux utilisés par le groupe yéménite des Houthis en mer Rouge.",
+            "Cette escalade diplomatique suste de vives tensions géopolitiques, la Chine et la Russie condamnant fermement une frappe qu'elles jugent unilatérale et illégitime, tandis que la population locale et la diaspora cubano-américaine retiennent leur souffle face à l'incertitude."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 9.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T19:24:50Z",
+          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-devant-l-onu-les-etats-unis-justifient-leur-attaque-en-affirmant-qu-ils-ne-laisseront-pas-l-ile-devenir-les-houthistes-des-caraibes_6826037_3210.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/29/54/0/3273/1636/644/322/60/0/c2171ea_ftp-1-eic84mc5lej3-7382bc2bbac049a293fe406e4718d65d-1-50aa597d5eae4ab787db0b16d921253a.jpg"
+        },
+        {
+          "id": "pnews-711573dcb633",
+          "title": "Anthropic désactive un module espion caché dans l'application Claude",
+          "summary": "Face à la bronca des utilisateurs, l'entreprise a retiré un composant logiciel effectuant des requêtes non autorisées sur les appareils.",
+          "paragraphs": [
+            "L'entreprise d'intelligence artificielle Anthropic a annoncé le retrait immédiat d'un module discret intégré au sein de son application de bureau Claude Desktop, après de vives critiques qualifiant l'outil de « logiciel espion ».",
+            "Découvert par un développeur indépendant, ce composant baptisé « Umbr Finch » réalisait plus d'une centaine de requêtes natives sur les systèmes d'exploitation des utilisateurs sans consentement explicite préalable. Anthropic a plaidé pour un test de prévention de la fraude mené sur une minorité de comptes.",
+            "Face à l'ampleur de la polémique sur la protection de la vie privée, la firme a également confirmé son intention de purger des codes similaires de ses applications mobiles sous iOS et Android."
+          ],
+          "author": "Jess Weatherbed",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T11:11:29Z",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-4a0304f6d128",
+          "title": "21Shares acte la fermeture de neuf ETF crypto aux États-Unis",
+          "summary": "Le gestionnaire d'actifs supprime plusieurs produits indiciels, dont des fonds basés sur Solana, Ethereum et Dogecoin.",
+          "paragraphs": [
+            "Le gestionnaire d'actifs 21Shares a annoncé la fermeture programmée de neuf fonds négociés en bourse (ETF) crypto sur le marché américain pour le mois de janvier. Cette décision intervient au terme d'une revue de routine de sa gamme de produits.",
+            "Parmi les véhicules d'investissement touchés figurent notamment des produits exposés au staking d'Ethereum et de Solana, ainsi qu'un fonds indiciel ciblant le Dogecoin. Le durcissement global des conditions réglementaires pèse lourdement sur la rentabilité de ces structures.",
+            "Cette rationalisation de l'offre illustre les difficultés rencontrées par certains acteurs pour pérenniser des produits de niche face à la volatilité persistante des marchés d'actifs numériques."
+          ],
+          "author": "Cointelegraph by Felix Ng",
+          "sourceName": "Cointelegraph",
+          "sourceShort": "CT",
+          "sourceColor": "#B8860B",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T23:02:40Z",
+          "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg"
+        },
+        {
+          "id": "pnews-bed8313f9c32",
+          "title": "Faille critique « BunkerBuster » dans le noyau Linux : les pare-feu IPv6 contournés",
+          "summary": "Une vulnérabilité inédite permet à du trafic public d'atteindre des services bloqués par les règles de sécurité.",
+          "paragraphs": [
+            "Des chercheurs en cybersécurité ont mis en lumière une faille critique affectant le noyau Linux, baptisée « BunkerBuster » et référencée CVE-2026-157642. Celle-ci permet au trafic provenant de l'Internet public IPv6 d'accéder à des services internes pourtant bloqués par les pare-feu.",
+            "Cette vulnérabilité nécessite l'application d'un correctif spécifique, indépendant des précédents correctifs de contournement de pare-feu déployés plus tôt dans le mois par les administrateurs système.",
+            "Les équipes de sécurité recommandent une mise en veille et une mise à jour immédiate des serveurs exposés pour contrer tout risque d'exploitation malveillante à grande échelle."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.7,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T12:46:39Z",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg"
+        },
+        {
+          "id": "pnews-293ec3267de6",
+          "title": "Décès de l'économiste Paul Jorion, précurseur de la crise des subprimes",
+          "summary": "L'analyste et essayiste, qui avait anticipé le krach financier de 2008, s'est éteint à l'âge de 79 ans.",
+          "paragraphs": [
+            "L'économiste et anthropologue Paul Jorion est mort des suites d'un cancer à Vannes, a annoncé son entourage. Connu pour avoir prédit la crise financière de 2008 bien avant qu'elle n'éclate, il incarnait une voix critique du capitalisme financiarisé.",
+            "Ancien trader devenu universitaire et essayiste prolifique, il n'avait cessé d'alerter sur les dérives systémiques des marchés et les limites des modèles mathématiques déconnectés de l'économie réelle.",
+            "Ses analyses pointues sur la spéculation et l'automatisation des échanges boursiers laissent un héritage intellectuel marquant pour la compréhension des crises contemporaines."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T22:41:07Z",
+          "url": "https://www.franceinfo.fr/economie/l-economiste-paul-jorion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/yr2WMh7vzThTncwHFRHWr8oMKxo/0x207:3872x2385/432x243/filters:format(jpg)/2026/12/29/6b3436d427651022244672.jpg"
+        },
+        {
+          "id": "pnews-56d0b0616f7a",
+          "title": "Ukraine : Zelensky alerte sur des frappes massives imminentes de la Russie",
+          "summary": "Moscou aurait massé près de 70 missiles avant l'entrée en vigueur de la trêve temporaire prévue pour le Nouvel An.",
+          "paragraphs": [
+            "À la veille d'un cessez-le-feu humanitaire négocié pour les festivités du Nouvel An, le président ukrainien Volodymyr Zelensky a mis en garde contre de potentielles attaques d'envergure menées par l'armée russe.",
+            "Selon les services de renseignement ukrainiens, près de 70 missiles auraient été préparés sur les différents sites de lancement russes afin de frapper les infrastructures critiques du pays avant la suspension des hostilités.",
+            "Cette situation maintient la population ukrainienne dans un état de vigilance extrême, alors que la trêve doit officiellement s'étendre du 31 décembre au 2 janvier."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.6,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T22:19:04Z",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/IsKvDKShFJzL77Z2qVStxrmsnVA/0x267:4648x2881/432x243/filters:format(jpg)/2026/12/29/6b342fd1bbf70192449811.jpg"
+        },
+        {
+          "id": "pnews-91e4d69ff76f",
+          "title": "Sony intègre l'exploitation des données des joueurs PlayStation pour entraîner son IA",
+          "summary": "Une mise à jour des conditions générales de confidentialité autorise la collecte des données d'usage à des fins d'apprentissage.",
+          "paragraphs": [
+            "La division PlayStation de Sony fait face à une controverse après la mise à jour discrète de sa politique de confidentialité, permettant l'utilisation des données collectées auprès des joueurs pour l'entraînement de modèles d'intelligence artificielle.",
+            "Bien que notifiée aux utilisateurs tardivement, cette pratique soulève de sérieuses questions éthiques quant au consentement implicite des millions de possesseurs de consoles à travers le monde.",
+            "Les associations de défense des consommateurs dénoncent un manque de transparence de la part des géants du divertissement numérique concernant l'exploitation commerciale des informations personnelles."
+          ],
+          "author": "Jess Weatherbed",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T13:57:14Z",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-953c8edeb72d",
+          "title": "La plateforme de prêt décentralisé Save ferme ses portes après un piratage",
+          "summary": "Frappé par une faille de sécurité d'un montant de 10 000 dollars, le protocole Solana met un terme à cinq années d'activité.",
+          "paragraphs": [
+            "Le protocole de prêt Save, basé sur la blockchain Solana, a acté la cessation définitive de ses activités suite à une brèche de sécurité ayant entraîné le vol de fonds sur trois de ses pools de liquidités.",
+            "Bien que le préjudice financier direct s'avère limité, les responsables ont invoqué des risques de sécurité accrus liés aux technologies émergentes et une pression réglementaire accrue pour justifier l'arrêt complet de la plateforme.",
+            "Cette fermeture illustre la fragilité structurelle de certains services de finance décentralisée face aux risques de piratage sophistiqués."
+          ],
+          "author": "Cointelegraph by Nate Kostar",
+          "sourceName": "Cointelegraph",
+          "sourceShort": "CT",
+          "sourceColor": "#B8860B",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T21:59:45Z",
+          "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png"
+        },
+        {
+          "id": "pnews-7f944f5ff2eb",
+          "title": "La NASA dévoile une image spectaculaire de la pouponnière d'étoiles Orion A",
+          "summary": "Capturée par les observatoires spatiaux Chandra et XMM-Newton, la nébuleuse révèle l'activité intense de ses jeunes étoiles.",
+          "paragraphs": [
+            "L'agence spatiale américaine a publié un cliché haute résolution du nuage interstellaire Orion A, combinant les observations en rayons X du télescope Chandra et de l'Agence spatiale européenne.",
+            "Cette région de gaz et de poussières constitue un laboratoire naturel idéal pour étudier la formation stellaire et l'impact des vents puissants émis par les étoiles naissantes.",
+            "Ces données précieuses permettent aux astrophysiciens d'affiner leurs modèles sur la genèse des systèmes stellaires au sein de notre galaxie."
+          ],
+          "author": "HQ Web Team",
+          "sourceName": "NASA Breaking News",
+          "sourceShort": "NAS",
+          "sourceColor": "#1D4ED8",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.1,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T15:23:02Z",
+          "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048"
+        }
+      ]
+    },
     {
       "id": "2026-12-29-midday",
       "date": "2026-12-29",
