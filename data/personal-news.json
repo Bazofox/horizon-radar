@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T13:23:45Z",
-  "updatedAtParis": "29/12/2026 14:23",
+  "generatedAt": "2026-12-29T15:21:18Z",
+  "updatedAtParis": "29/12/2026 16:21",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-e65de5536a74",
+      "title": "Prolongation de l'interdiction de survol de Cuba après les frappes américaines",
+      "summary": "Au lendemain des frappes menées contre La Havane, Washington maintient ses restrictions sur l'espace aérien cubain, invoquant des risques sécuritaires majeurs.",
+      "paragraphs": [
+        "Les autorités aéronautiques américaines ont prolongé l'interdiction de survol de Cuba pour leurs compagnies aériennes, au lendemain des frappes ciblées menées par Washington contre La Havane. Cette décision fait suite à l'évaluation des risques liés aux opérations militaires en cours dans la région caribéenne.",
+        "Plusieurs autorités internationales de l'aviation civile recommandent également la plus grande prudence et invitent les transporteurs à contourner l'espace aérien de l'île. Parallèlement, la situation diplomatique s'envenime, le Conseil de sécurité de l'ONU s'apprêtant à se saisir d'urgence de la question pour tenter d'apaiser les tensions.",
+        "Cette escalade militaire suscite de vives réactions à travers le monde, notamment en Europe où l'Allemagne et la France appellent à la retenue et au strict respect du droit international, tout en mesurant la fragilité de leurs relations diplomatiques avec l'allié américain."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.5,
+      "isBreaking": true,
+      "publishedAt": "2026-12-29T15:15:53Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/transports/les-etats-unis-prolongent-l-interdiction-de-survol-de-cuba-pour-leurs-compagnies-aeriennes_AD-202612290339.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9lDUgANIshBn9nZZTgayU1EjspI=/0x211:2048x1363/800x0/images/American-Airlines-Cuba-2408027.jpg"
+    },
     {
       "id": "pnews-83ed5b876430",
       "title": "Frappes américaines sur Cuba : Washington justifie son action face aux tensions régionales",
@@ -29,6 +50,132 @@
       "publishedAt": "2026-12-29T13:08:15Z",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-une-vraie-menace-pour-les-%C3%A9tats-unis",
       "imageUrl": "https://s.france24.com/media/display/3f3c0064-0379-11f2-a0df-dda51d11c6f2/w:1024/p:16x9/FR-20261229-110243-111034-CS.jpg"
+    },
+    {
+      "id": "pnews-63689ec6c584",
+      "title": "Alerte après la fuite d'un important narcotrafiquant libéré par erreur",
+      "summary": "Mouez Kattoursi, considéré comme un caïd du trafic de stupéfiants, s'est volatilisé à la suite d'une bévue judiciaire.",
+      "paragraphs": [
+        "Neuf jours après sa remise en liberté sous bracelet électronique en raison d'une erreur de procédure des magistrats, le narcotrafiquant présumé Mouez Kattoursi fait l'objet d'un mandat d'arrêt international. L'homme, fiché parmi les figures majeures du crime organisé en France, s'est volatilisé le 26 décembre dernier.",
+        "Cette bévue judiciaire met en lumière de graves dysfonctionnements au sein de la chaîne pénitentiaire et de l'instruction, provoquant une vive polémique sur la sécurité des mesures de surveillance allégée pour des détenus hautement dangereux.",
+        "Les forces de l'ordre ont intensifié leurs recherches pour retrouver sa trace au plus vite, tandis que le ministère de la Justice subit de fortes pressions pour clarifier les responsabilités exactes dans cette libération erronée."
+      ],
+      "author": "Rédaction Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T14:59:18Z",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/16/897/0/5379/2689/644/322/60/0/114dfe9_upload-1-9ylrgpdhhdwn-afp-20251112-83qv2c6-v1-highres-franceprisonjustice.jpg"
+    },
+    {
+      "id": "pnews-1a4de9a6a571",
+      "title": "Frappes à Cuba : Emmanuel Macron appelle à la retenue, face aux critiques",
+      "summary": "En exhortant Washington et la communauté internationale au respect du droit international, le président français s'attire de vives réactions politiques.",
+      "paragraphs": [
+        "La réaction officielle d'Emmanuel Macron suite aux frappes américaines à Cuba n'a pas tardé à provoquer des remous sur la scène politique française. En appelant ouvertement à la retenue et au respect des conventions internationales, le chef de l'État s'est attiré les foudres de l'administration américaine de Donald Trump.",
+        "En France, les oppositions se divisent vertement sur cette posture diplomatique. Tandis que certains reprochent au président un manque de fermeté face à l'allié américain, d'autres saluent un rappel nécessaire des règles multilatérales dans un contexte géopolitique extrêmement volatil.",
+        "Cette séquence illustre la difficulté pour la diplomatie française de naviguer entre solidarité transatlantique et défense intransigeante du droit international, alors que les capitales européennes peinent à adopter une position commune face à cette intervention."
+      ],
+      "author": "Rédaction Franceinfo Politique",
+      "sourceName": "Franceinfo Politique",
+      "sourceShort": "FIP",
+      "sourceColor": "#B45309",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.1,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T15:00:14Z",
+      "url": "https://www.franceinfo.fr/politique/les-reactions-politiques-francaises-aux-frappes-americaines-a-cuba_8348708.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/cGBk5I3MZX3rlgkg3yhXUtUbZA8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b33caac1a12a102199730.png"
+    },
+    {
+      "id": "pnews-4416219b2906",
+      "title": "Les stablecoins révolutionnent la vision de Wall Street sur la blockchain",
+      "summary": "Selon le co-PDG de Kraken, les géants de la finance traditionnelle abandonnent leurs réseaux privés pour adopter les monnaies stables.",
+      "paragraphs": [
+        "Il y a dix ans, les grandes banques de Wall Street cherchaient désespérément à répliquer la technologie blockchain sur des réseaux privés et cloisonnés, en prenant soin d'en extirper les caractéristiques publiques et décentralisées originelles. Aujourd'hui, la donne a radicalement changé.",
+        "L'adoption croissante des stablecoins adossés à des monnaies fiat pousse les institutions financières traditionnelles à repenser entièrement leur infrastructure technologique. Ces actifs numériques offrent désormais une passerelle fiable et réglementée pour les règlements interbancaires et les produits dérivés.",
+        "Cette évolution marque un tournant historique dans la légitimation des technologies décentralisées par la haute finance, ouvrant la voie à une intégration profonde entre actifs numériques et marchés traditionnels d'ici la fin de la décennie."
+      ],
+      "author": "Cointelegraph by Yohan Yun",
+      "sourceName": "Cointelegraph",
+      "sourceShort": "CT",
+      "sourceColor": "#B8860B",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T15:00:00Z",
+      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYHEZWZC7PRSES9MKZJN404/cointelegraph-trade-secrets-dave-ripley-kraken.png"
+    },
+    {
+      "id": "pnews-94fea16e6ff9",
+      "title": "L'Algérie intensifie sa diplomatie pour stabiliser le Sahel",
+      "summary": "Alger réunit les chefs de la diplomatie du Niger et du Tchad afin de renouer le dialogue et d'apaiser les tensions régionales.",
+      "paragraphs": [
+        "Dans le cadre d'une offensive diplomatique d'envergure, l'Algérie a accueilli les ministres des Affaires étrangères du Niger et du Tchad pour tenter de surmonter leurs récents différends géopolitiques. L'objectif affiché d'Alger est de restaurer des canaux de communication durables au sein d'une région sahélienne en proie à l'instabilité.",
+        "Ce repositionnement stratégique permet à l'État algérien de conforter son rôle de médiateur incontournable aux portes de l'Afrique subsaharienne, tout en protégeant ses intérêts sécuritaires et économiques frontaliers.",
+        "Alors que la zone subit de multiples influences extérieures et des menaces sécuritaires persistantes, cette initiative diplomatique est perçue par les experts comme un signal positif pour la pacification des relations interétatiques dans la sous-région."
+      ],
+      "author": "FRANCE24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T14:15:45Z",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-l-alg%C3%A9rie-se-repositionne-dans-le-sahel",
+      "imageUrl": "https://s.france24.com/media/display/8534335e-0390-11f2-bf38-b345180e84f4/w:1024/p:16x9/COUV-ALGERIE-AU-TCHAD-ET-AU-NIGER.jpg"
+    },
+    {
+      "id": "pnews-91e4d69ff76f",
+      "title": "Sony accusé d'avoir entraîné son IA sur les données personnelles des joueurs",
+      "summary": "Une mise à jour discrète des conditions d'utilisation de PlayStation révèle l'exploitation des données des utilisateurs à des fins d'intelligence artificielle.",
+      "paragraphs": [
+        "Sony se retrouve sous le feu des critiques après des révélations concernant l'utilisation des données collectées automatiquement sur les comptes PlayStation. La firme japonaise aurait entraîné ses systèmes d'intelligence artificielle sur ces informations personnelles durant plusieurs mois.",
+        "Bien qu'une notification ait été envoyée aux utilisateurs pour actualiser la politique de confidentialité, la tardiveté et le manque de transparence de cette communication irritent profondément les associations de défense de la vie privée et les joueurs.",
+        "Cette affaire relance le débat crucial sur le consentement éclairé des utilisateurs face à la boulimie de données des géants technologiques pour alimenter leurs modèles d'apprentissage automatique."
+      ],
+      "author": "Jess Weatherbed",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T13:57:14Z",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "pnews-bed8313f9c32",
+      "title": "Faille 'BunkerBuster' dans le noyau Linux : les pare-feu IPv6 contournés",
+      "summary": "Une vulnérabilité critique découverte dans le kernel Linux permet à du trafic public d'atteindre des services bloqués.",
+      "paragraphs": [
+        "Des chercheurs en cybersécurité ont mis en évidence une faille critique baptisée 'BunkerBuster' (suivie sous la référence CVE-2026-157642) affectant le noyau Linux. Cette vulnérabilité permet au trafic provenant de l'internet public IPv6 de contourner les règles strictes des pare-feu locaux.",
+        "La faille expose directement des services sensibles comme les serveurs SSH, pourtant isolés par les administrateurs pour parer aux intrusions extérieures. Un correctif spécifique est en cours de déploiement, distinct des précédents correctifs appliqués ce mois-ci sur d'autres failles IPv6.",
+        "Cette découverte souligne la complexité persistante de la sécurisation des piles réseaux modernes face à des vecteurs d'attaque de plus en plus sophistiqués ciblant les infrastructures serveurs."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T12:46:39Z",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg"
     },
     {
       "id": "pnews-4176a90c0b04",
@@ -52,25 +199,25 @@
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/XxCf7H4iVDtgnm0MSicsNdnJOc8=/0x104:2048x1256/800x0/images/Logo-de-la-SNCF-2352349.jpg"
     },
     {
-      "id": "pnews-bed8313f9c32",
-      "title": "Faille « BunkerBuster » dans le noyau Linux : le contournement critique des pare-feu IPv6",
-      "summary": "Des chercheurs en cybersécurité ont mis en évidence une vulnérabilité critique du noyau Linux permettant de contourner les règles de pare-feu IPv6 pour atteindre des services protégés.",
+      "id": "pnews-6577ca1e06b8",
+      "title": "La suite bureautique de Claude : le nouveau terrain de la productivité IA",
+      "summary": "En lançant son propre écosystème de documents partagés, Anthropic franchit un pas de plus vers l'intégration professionnelle de son chatbot.",
       "paragraphs": [
-        "Répertoriée sous l'identifiant CVE-2026-157642 et baptisée « BunkerBuster », cette faille affecte le traitement du trafic réseau par le noyau Linux, offrant la possibilité à des flux malveillants de s'affranchir des restrictions d'accès imposées par les administrateurs.",
-        "Lors de leurs démonstrations, les équipes de la firme Ikotas Labs ont prouvé que du trafic provenant directement de l'internet public IPv6 pouvait atteindre des services sensibles comme SSH, pourtant bloqués en théorie par les règles locales du pare-feu.",
-        "Un correctif spécifique est d'ores et déjà réclamé d'urgence, cette vulnérabilité s'avérant distincte des précédents incidents de contournement de pare-feu IPv6 déjà colmatés plus tôt dans le mois."
+        "L'intégration d'outils bureautiques directement au sein des interfaces conversationnelles d'intelligence artificielle redéfinit les habitudes de travail. Avec l'arrivée de fonctionnalités similaires à des suites documentaires, interagir avec l'assistant Claude pour rédiger et partager des fichiers devient une démarche naturelle.",
+        "Cependant, cette convergence soulève des interrogations légitimes sur la standardisation excessive des contenus professionnels et le risque d'une prolifération de textes générés automatiquement sans réelle valeur ajoutée humaine, souvent qualifiée de 'slopification'.",
+        "Pour les entreprises, le défi consistera à exploiter ces gains de productivité sans sacrifier la créativité et la rigueur éditoriale indispensables à une communication professionnelle de qualité."
       ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.4,
+      "author": "Allison Johnson",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 7.8,
       "isBreaking": false,
-      "publishedAt": "2026-12-29T12:46:39Z",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg"
+      "publishedAt": "2026-12-29T13:00:00Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "pnews-ce075e141d40",
@@ -134,6 +281,27 @@
       "publishedAt": "2026-12-29T11:37:46Z",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "imageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png"
+    },
+    {
+      "id": "pnews-10b019e7896d",
+      "title": "Exploitation active d'une faille critique CVSS 10.0 dans l'agent IA ByteDance",
+      "summary": "Une vulnérabilité majeure non corrigée dans des paquets open-source expose les serveurs à des exécutions de commandes arbitraires.",
+      "paragraphs": [
+        "Une vulnérabilité critique affichant un score maximal de 10.0 sur l'échelle CVSS (CVE-2026-81735) frappe l'outil d'intelligence artificielle open-source ByteDance UI-TARS. Des campagnes d'exploitation active ont d'ores et đã été signalées dans la nature par les cabinets de sécurité.",
+        "Le problème réside dans une absence totale d'authentification pour des fonctions critiques, permettant à des attaquants distants d'exécuter des commandes arbitraires avec les privilèges de l'utilisateur exécutant le serveur.",
+        "Plusieurs paquets npm maintenus par des tiers tardant à intégrer les correctifs nécessaires, les administrateurs de systèmes utilisant ces agents IA sont appelés à auditer d'urgence leurs dépendances pour éviter toute compromission totale."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T07:50:25Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg"
     },
     {
       "id": "pnews-c0bf960f3367",
@@ -1100,177 +1268,214 @@
       "publishedAt": "2026-12-27T21:19:04Z",
       "url": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
       "imageUrl": "https://img.lemde.fr/2026/12/27/516/0/5441/2720/644/322/60/0/d562efc_ftp-1-dg6yb261nafl-afp-e3gn6t3.jpg"
-    },
-    {
-      "id": "pnews-e06785b0b408",
-      "title": "Guerre en Ukraine : frappe russe en plein jour sur Kiev, au moins un mort",
-      "summary": "Une frappe aérienne a coûté la vie à une personne dans la capitale ukrainienne, tandis que Kiev riposte contre une usine militaire russe.",
-      "paragraphs": [
-        "La capitale ukrainienne a été la cible d'une frappe aérienne russe en plein jour, causant la mort d'au moins une personne selon un bilan provisoire communiqué par les services de secours et les autorités municipales de Kiev.",
-        "En réponse, l'armée ukrainienne a mené des frappes ciblées à l'aide de missiles balistiques en direction du territoire russe, visant spécifiquement un complexe industriel fabriquant des composants électroniques pour l'effort de guerre de Moscou.",
-        "Ces attaques diurnes répétées témoignent de l'intensification des frappes à moyenne portée de part et d'autre de la ligne de front, faisant craindre une escalade dans les zones urbaines à l'approche de la nouvelle année."
-      ],
-      "author": "France 24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T21:16:33Z",
-      "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
-      "imageUrl": "https://s.france24.com/media/display/46d40296-0238-11f2-9d88-216aed18483f/w:1024/p:16x9/AFP-20261227-E3GJ6KJ-v1-HighRes-UkraineRussiaConflictWar.jpg"
-    },
-    {
-      "id": "pnews-6d182869b85a",
-      "title": "Finlande : l'engin aérien abattu est bien un missile russe Kh-101",
-      "summary": "L'enquête technique confirme qu'un missile de croisière russe est bien entré dans l'espace aérien finlandais le 23 décembre avant d'être intercepté.",
-      "paragraphs": [
-        "Les autorités finlandaises ont officialisé les conclusions de l'enquête technique concernant l'incident survenu le 23 décembre dernier. L'engin abattu est un missile de croisière russe de type Kh-101.",
-        "Le projectile, chargé d'explosifs, avait pénétré l'espace aérien national et été pisté durant trente-cinq minutes par des chasseurs F/A-18 avant d'être neutralisé au-dessus de Pyhäjärvi.",
-        "Les experts poursuivent leurs investigations afin de déterminer avec précision la trajectoire initiale, la destination visée et la charge exacte transportée par l'armement."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T19:48:54Z",
-      "url": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/25/125/0/1200/600/644/322/60/0/8d377d7_ftp-1-wbx2nhqxembx-afp-e3eb8jj.jpg"
-    },
-    {
-      "id": "pnews-7006396d00e8",
-      "title": "La Grande-Motte : une fillette de 7 ans décède après une chute de manège",
-      "summary": "Un dramatique accident s'est produit dans la station balnéaire lors des animations de Noël, entraînant le placement en garde à vue des responsables.",
-      "paragraphs": [
-        "Une vive émotion secoue la commune de La Grande-Motte après la mort tragique d'une fillette de 7 ans, survenue ce dimanche à la suite d'une chute accidentelle depuis un manège en fonctionnement.",
-        "L'enfant, originaire de la région, a chuté sur les rails alors qu'elle était accompagnée de ses grands-parents. Le maire de la ville a fait part d'une commune « sous le choc » face à ce drame.",
-        "La personne chargée de la sécurité ainsi que le propriétaire de l'attraction ont été placés en garde à vue afin de déterminer les circonstances exactes de l'accident et d'éventuelles failles."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T19:31:20Z",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/fAKUy62KTqMCg5Ntyvqcmv_z1KU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/27/6b3163a792647332370607.jpg"
-    },
-    {
-      "id": "pnews-8e170930ce66",
-      "title": "Google renforce les barrières de sécurité de son IA Gemini",
-      "summary": "L'entreprise ajuste ses modèles pour empêcher toute compromission potentielle en matière de cryptographie et de cybersécurité.",
-      "paragraphs": [
-        "Face aux risques de détournement des intelligences artificielles génératives, Google a annoncé l'intégration de nouvelles barrières de sécurité au sein de son modèle Gemini.",
-        "L'objectif est d'empêcher l'outil de fournir des recommandations ou des codes susceptibles d'affaiblir les protocoles de chiffrement et la sécurité informatique des infrastructures.",
-        "Cet arbitrage met en lumière le dilemme permanent auquel font face les géants de la tech : équilibrer l'ouverture et les capacités de leurs modèles tout en prévenant les usages malveillants."
-      ],
-      "author": "Anthony Ha",
-      "sourceName": "TechCrunch AI",
-      "sourceShort": "TC",
-      "sourceColor": "#0A9E01",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T19:32:22Z",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
-    },
-    {
-      "id": "pnews-9f92ca6717ab",
-      "title": "Funérailles d'un haut responsable du Hezbollah suite à une frappe israélienne",
-      "summary": "Les funérailles du commandant militaire du Hezbollah interviennent après une frappe aérienne majeure menée par Israël au sud de Beyrouth.",
-      "paragraphs": [
-        "Les obsèques du haut responsable militaire du Hezbollah, tué lors d'une frappe aérienne israélienne au sud de Beyrouth, se déroulent dans un climat de forte tension. Cet événement marque l'une des actions militaires les plus significatives menées par Israël dans la région depuis l'arrivée au pouvoir du Premier ministre Gadi Eisenkot au début du mois.",
-        "Le mouvement islamiste libanais a qualifié cette élimination de tournant majeur et a promis de lourdes représailles, faisant craindre une escalade régionale incontrôlable. Des milliers de sympathisants se sont rassemblés pour un cortège funèbre aux accents de défi, illustrant la radicalisation des postures de part et d'autre de la frontière.",
-        "Cette frappe intervient dans un contexte de bombardements répétés dans l'est du Liban et à Gaza, soulignant l'impasse persistante des efforts diplomatiques internationaux. Les observateurs craignent que ces développements ne réduisent à néant les fragiles perspectives de cessez-le-feu dans la zone."
-      ],
-      "author": "Rédaction BBC World",
-      "sourceName": "BBC World",
-      "sourceShort": "BBC",
-      "sourceColor": "#991B1B",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-27T16:28:24Z",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
-    },
-    {
-      "id": "pnews-a8dceb2c8d95",
-      "title": "Tragédie au Cameroun : 21 morts dans une bousculade à Yaoundé",
-      "summary": "Un mouvement de foule survenu avant un concert du rappeur Tiakola a fait au moins 21 morts et des dizaines de blessés dans la capitale camerounaise.",
-      "paragraphs": [
-        "Le drame s'est produit à l'entrée de la salle de concert à Yaoundé, où une affluence record s'était pressée pour assister à la prestation de l'artiste français Tiakola. Une pression excessive de la foule a provoqué une bousculade mortelle.",
-        "Le bilan provisoire fait état d'au moins 21 personnes tuées et de 31 blessés, pris en charge en urgence par les services de secours locaux. Les autorités ont ouvert une enquête pour déterminer les exactes conditions de sécurité de l'événement.",
-        "Profondément bouleversé par la tragédie, le chanteur a immédiatement annoncé l'annulation de la suite de sa tournée africaine, exprimant sa douleur et son soutien aux familles des victimes."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.0,
-      "isBreaking": true,
-      "publishedAt": "2026-12-27T17:15:04Z",
-      "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/9ZYgPDgSKfPMhQtA6yZv9hFqVww/0x296:3000x1983/432x243/filters:format(jpg)/2026/12/27/6b30bc4e08145359168334.jpg"
-    },
-    {
-      "id": "pnews-27efa4f483e1",
-      "title": "Alerte cyber maximale en Asie-Pacifique après une attaque sur le secteur des paiements",
-      "summary": "La région termine l'année sous tension après une série de cyberattaques d'envergure, dont une frappe potentiellement assistée par l'intelligence artificielle.",
-      "paragraphs": [
-        "Le secteur financier de la zone Asie-Pacifique fait face à une menace grandissante en cette fin d'année 2026. Une attaque informatique d'un type nouveau, soupçonnée d'impliquer des outils d'intelligence artificielle, a ciblé directement le système des paiements en Chine.",
-        "Cette incursion s'ajoute à une série de violations de données massives qui ont compromis les informations personnelles de millions de citoyens à travers toute la région, provoquant une onde de choc au sein des régulateurs.",
-        "Les experts en cybersécurité appellent à une vigilance accrue, estimant que l'utilisation offensive de l'IA par des groupes malveillants inaugure une nouvelle ère de vulnérabilités pour les infrastructures économiques mondiales."
-      ],
-      "author": "Kate Park",
-      "sourceName": "TechCrunch AI",
-      "sourceShort": "TC",
-      "sourceColor": "#0A9E01",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-27T17:00:00Z",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
-    },
-    {
-      "id": "pnews-5698647511fb",
-      "title": "Le BHV Marais ferme définitivement ses portes après 170 ans d'histoire",
-      "summary": "Le grand magasin parisien s'apprête à être liquidé après l'échec des projets de reprise, marquant la fin d'une époque pour le commerce de détail.",
-      "paragraphs": [
-        "C'est une page majeure du commerce parisien qui se tourne. Le Bazar de l'Hôtel de Ville (BHV), fondé en 1856 rue de Rivoli, a officiellement baissé ses rideaux ce dimanche à 19 heures, tout comme son antenne de Parly 2.",
-        "Faute de repreneur dont le projet aurait été jugé viable par les autorités et les repreneurs potentiels, le vénérable établissement se dirige tout droit vers une liquidation judiciaire.",
-        "Cette fermeture s'ajoute à la liste des difficultés traversées par le secteur de la grande distribution physique face aux mutations du commerce moderne et à la contraction du pouvoir d'achat."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 9.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T18:02:57Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/une-partie-de-la-france-s-en-va-apres-170-ans-d-existence-le-bhv-marais-a-officiellement-ferme-ses-portes-et-attend-sa-liquidation-judiciaire_AD-202612270212.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/YEzZbj9lQcVgBnJy0Nmd62PZgM8=/0x39:768x471/800x0/images/Le-batiment-du-BHV-Marais-le-26-decembre-2026-a-Paris-la-veille-de-sa-fermeture-definitive-2407631.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2026-12-29-morning",
+      "date": "2026-12-29",
+      "slot": "morning",
+      "slotLabel": "Édition du Matin",
+      "generatedAt": "2026-12-29T15:21:18Z",
+      "generatedAtParis": "29/12/2026 16:21",
+      "headline": "Tensions géopolitiques et défis technologiques majeurs en ce fin de mois de décembre 2026",
+      "highlights": [
+        "Frappes américaines à Cuba : réactions internationales en chaîne et restrictions aériennes maintenues",
+        "Sécurité numérique : alerte rouge sur de nouvelles failles critiques dans le noyau Linux et les agents IA",
+        "Économie mondiale : le rôle croissant des stablecoins à Wall Street et la situation de l'emploi au Brésil"
+      ],
+      "articles": [
+        {
+          "id": "pnews-e65de5536a74",
+          "title": "Prolongation de l'interdiction de survol de Cuba après les frappes américaines",
+          "summary": "Au lendemain des frappes menées contre La Havane, Washington maintient ses restrictions sur l'espace aérien cubain, invoquant des risques sécuritaires majeurs.",
+          "paragraphs": [
+            "Les autorités aéronautiques américaines ont prolongé l'interdiction de survol de Cuba pour leurs compagnies aériennes, au lendemain des frappes ciblées menées par Washington contre La Havane. Cette décision fait suite à l'évaluation des risques liés aux opérations militaires en cours dans la région caribéenne.",
+            "Plusieurs autorités internationales de l'aviation civile recommandent également la plus grande prudence et invitent les transporteurs à contourner l'espace aérien de l'île. Parallèlement, la situation diplomatique s'envenime, le Conseil de sécurité de l'ONU s'apprêtant à se saisir d'urgence de la question pour tenter d'apaiser les tensions.",
+            "Cette escalade militaire suscite de vives réactions à travers le monde, notamment en Europe où l'Allemagne et la France appellent à la retenue et au strict respect du droit international, tout en mesurant la fragilité de leurs relations diplomatiques avec l'allié américain."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.5,
+          "isBreaking": true,
+          "publishedAt": "2026-12-29T15:15:53Z",
+          "url": "https://www.bfmtv.com/economie/entreprises/transports/les-etats-unis-prolongent-l-interdiction-de-survol-de-cuba-pour-leurs-compagnies-aeriennes_AD-202612290339.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9lDUgANIshBn9nZZTgayU1EjspI=/0x211:2048x1363/800x0/images/American-Airlines-Cuba-2408027.jpg"
+        },
+        {
+          "id": "pnews-1a4de9a6a571",
+          "title": "Frappes à Cuba : Emmanuel Macron appelle à la retenue, face aux critiques",
+          "summary": "En exhortant Washington et la communauté internationale au respect du droit international, le président français s'attire de vives réactions politiques.",
+          "paragraphs": [
+            "La réaction officielle d'Emmanuel Macron suite aux frappes américaines à Cuba n'a pas tardé à provoquer des remous sur la scène politique française. En appelant ouvertement à la retenue et au respect des conventions internationales, le chef de l'État s'est attiré les foudres de l'administration américaine de Donald Trump.",
+            "En France, les oppositions se divisent vertement sur cette posture diplomatique. Tandis que certains reprochent au président un manque de fermeté face à l'allié américain, d'autres saluent un rappel nécessaire des règles multilatérales dans un contexte géopolitique extrêmement volatil.",
+            "Cette séquence illustre la difficulté pour la diplomatie française de naviguer entre solidarité transatlantique et défense intransigeante du droit international, alors que les capitales européennes peinent à adopter une position commune face à cette intervention."
+          ],
+          "author": "Rédaction Franceinfo Politique",
+          "sourceName": "Franceinfo Politique",
+          "sourceShort": "FIP",
+          "sourceColor": "#B45309",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.1,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T15:00:14Z",
+          "url": "https://www.franceinfo.fr/politique/les-reactions-politiques-francaises-aux-frappes-americaines-a-cuba_8348708.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/cGBk5I3MZX3rlgkg3yhXUtUbZA8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b33caac1a12a102199730.png"
+        },
+        {
+          "id": "pnews-63689ec6c584",
+          "title": "Alerte après la fuite d'un important narcotrafiquant libéré par erreur",
+          "summary": "Mouez Kattoursi, considéré comme un caïd du trafic de stupéfiants, s'est volatilisé à la suite d'une bévue judiciaire.",
+          "paragraphs": [
+            "Neuf jours après sa remise en liberté sous bracelet électronique en raison d'une erreur de procédure des magistrats, le narcotrafiquant présumé Mouez Kattoursi fait l'objet d'un mandat d'arrêt international. L'homme, fiché parmi les figures majeures du crime organisé en France, s'est volatilisé le 26 décembre dernier.",
+            "Cette bévue judiciaire met en lumière de graves dysfonctionnements au sein de la chaîne pénitentiaire et de l'instruction, provoquant une vive polémique sur la sécurité des mesures de surveillance allégée pour des détenus hautement dangereux.",
+            "Les forces de l'ordre ont intensifié leurs recherches pour retrouver sa trace au plus vite, tandis que le ministère de la Justice subit de fortes pressions pour clarifier les responsabilités exactes dans cette libération erronée."
+          ],
+          "author": "Rédaction Le Monde",
+          "sourceName": "Le Monde",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T14:59:18Z",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/16/897/0/5379/2689/644/322/60/0/114dfe9_upload-1-9ylrgpdhhdwn-afp-20251112-83qv2c6-v1-highres-franceprisonjustice.jpg"
+        },
+        {
+          "id": "pnews-4416219b2906",
+          "title": "Les stablecoins révolutionnent la vision de Wall Street sur la blockchain",
+          "summary": "Selon le co-PDG de Kraken, les géants de la finance traditionnelle abandonnent leurs réseaux privés pour adopter les monnaies stables.",
+          "paragraphs": [
+            "Il y a dix ans, les grandes banques de Wall Street cherchaient désespérément à répliquer la technologie blockchain sur des réseaux privés et cloisonnés, en prenant soin d'en extirper les caractéristiques publiques et décentralisées originelles. Aujourd'hui, la donne a radicalement changé.",
+            "L'adoption croissante des stablecoins adossés à des monnaies fiat pousse les institutions financières traditionnelles à repenser entièrement leur infrastructure technologique. Ces actifs numériques offrent désormais une passerelle fiable et réglementée pour les règlements interbancaires et les produits dérivés.",
+            "Cette évolution marque un tournant historique dans la légitimation des technologies décentralisées par la haute finance, ouvrant la voie à une intégration profonde entre actifs numériques et marchés traditionnels d'ici la fin de la décennie."
+          ],
+          "author": "Cointelegraph by Yohan Yun",
+          "sourceName": "Cointelegraph",
+          "sourceShort": "CT",
+          "sourceColor": "#B8860B",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T15:00:00Z",
+          "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYHEZWZC7PRSES9MKZJN404/cointelegraph-trade-secrets-dave-ripley-kraken.png"
+        },
+        {
+          "id": "pnews-94fea16e6ff9",
+          "title": "L'Algérie intensifie sa diplomatie pour stabiliser le Sahel",
+          "summary": "Alger réunit les chefs de la diplomatie du Niger et du Tchad afin de renouer le dialogue et d'apaiser les tensions régionales.",
+          "paragraphs": [
+            "Dans le cadre d'une offensive diplomatique d'envergure, l'Algérie a accueilli les ministres des Affaires étrangères du Niger et du Tchad pour tenter de surmonter leurs récents différends géopolitiques. L'objectif affiché d'Alger est de restaurer des canaux de communication durables au sein d'une région sahélienne en proie à l'instabilité.",
+            "Ce repositionnement stratégique permet à l'État algérien de conforter son rôle de médiateur incontournable aux portes de l'Afrique subsaharienne, tout en protégeant ses intérêts sécuritaires et économiques frontaliers.",
+            "Alors que la zone subit de multiples influences extérieures et des menaces sécuritaires persistantes, cette initiative diplomatique est perçue par les experts comme un signal positif pour la pacification des relations interétatiques dans la sous-région."
+          ],
+          "author": "FRANCE24",
+          "sourceName": "France 24",
+          "sourceShort": "F24",
+          "sourceColor": "#0086C9",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 7.9,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T14:15:45Z",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-l-alg%C3%A9rie-se-repositionne-dans-le-sahel",
+          "imageUrl": "https://s.france24.com/media/display/8534335e-0390-11f2-bf38-b345180e84f4/w:1024/p:16x9/COUV-ALGERIE-AU-TCHAD-ET-AU-NIGER.jpg"
+        },
+        {
+          "id": "pnews-91e4d69ff76f",
+          "title": "Sony accusé d'avoir entraîné son IA sur les données personnelles des joueurs",
+          "summary": "Une mise à jour discrète des conditions d'utilisation de PlayStation révèle l'exploitation des données des utilisateurs à des fins d'intelligence artificielle.",
+          "paragraphs": [
+            "Sony se retrouve sous le feu des critiques après des révélations concernant l'utilisation des données collectées automatiquement sur les comptes PlayStation. La firme japonaise aurait entraîné ses systèmes d'intelligence artificielle sur ces informations personnelles durant plusieurs mois.",
+            "Bien qu'une notification ait été envoyée aux utilisateurs pour actualiser la politique de confidentialité, la tardiveté et le manque de transparence de cette communication irritent profondément les associations de défense de la vie privée et les joueurs.",
+            "Cette affaire relance le débat crucial sur le consentement éclairé des utilisateurs face à la boulimie de données des géants technologiques pour alimenter leurs modèles d'apprentissage automatique."
+          ],
+          "author": "Jess Weatherbed",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T13:57:14Z",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-6577ca1e06b8",
+          "title": "La suite bureautique de Claude : le nouveau terrain de la productivité IA",
+          "summary": "En lançant son propre écosystème de documents partagés, Anthropic franchit un pas de plus vers l'intégration professionnelle de son chatbot.",
+          "paragraphs": [
+            "L'intégration d'outils bureautiques directement au sein des interfaces conversationnelles d'intelligence artificielle redéfinit les habitudes de travail. Avec l'arrivée de fonctionnalités similaires à des suites documentaires, interagir avec l'assistant Claude pour rédiger et partager des fichiers devient une démarche naturelle.",
+            "Cependant, cette convergence soulève des interrogations légitimes sur la standardisation excessive des contenus professionnels et le risque d'une prolifération de textes générés automatiquement sans réelle valeur ajoutée humaine, souvent qualifiée de 'slopification'.",
+            "Pour les entreprises, le défi consistera à exploiter ces gains de productivité sans sacrifier la créativité et la rigueur éditoriale indispensables à une communication professionnelle de qualité."
+          ],
+          "author": "Allison Johnson",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 7.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T13:00:00Z",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-bed8313f9c32",
+          "title": "Faille 'BunkerBuster' dans le noyau Linux : les pare-feu IPv6 contournés",
+          "summary": "Une vulnérabilité critique découverte dans le kernel Linux permet à du trafic public d'atteindre des services bloqués.",
+          "paragraphs": [
+            "Des chercheurs en cybersécurité ont mis en évidence une faille critique baptisée 'BunkerBuster' (suivie sous la référence CVE-2026-157642) affectant le noyau Linux. Cette vulnérabilité permet au trafic provenant de l'internet public IPv6 de contourner les règles strictes des pare-feu locaux.",
+            "La faille expose directement des services sensibles comme les serveurs SSH, pourtant isolés par les administrateurs pour parer aux intrusions extérieures. Un correctif spécifique est en cours de déploiement, distinct des précédents correctifs appliqués ce mois-ci sur d'autres failles IPv6.",
+            "Cette découverte souligne la complexité persistante de la sécurisation des piles réseaux modernes face à des vecteurs d'attaque de plus en plus sophistiqués ciblant les infrastructures serveurs."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.6,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T12:46:39Z",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg"
+        },
+        {
+          "id": "pnews-10b019e7896d",
+          "title": "Exploitation active d'une faille critique CVSS 10.0 dans l'agent IA ByteDance",
+          "summary": "Une vulnérabilité majeure non corrigée dans des paquets open-source expose les serveurs à des exécutions de commandes arbitraires.",
+          "paragraphs": [
+            "Une vulnérabilité critique affichant un score maximal de 10.0 sur l'échelle CVSS (CVE-2026-81735) frappe l'outil d'intelligence artificielle open-source ByteDance UI-TARS. Des campagnes d'exploitation active ont d'ores et đã été signalées dans la nature par les cabinets de sécurité.",
+            "Le problème réside dans une absence totale d'authentification pour des fonctions critiques, permettant à des attaquants distants d'exécuter des commandes arbitraires avec les privilèges de l'utilisateur exécutant le serveur.",
+            "Plusieurs paquets npm maintenus par des tiers tardant à intégrer les correctifs nécessaires, les administrateurs de systèmes utilisant ces agents IA sont appelés à auditer d'urgence leurs dépendances pour éviter toute compromission totale."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.7,
+          "isBreaking": false,
+          "publishedAt": "2026-12-29T07:50:25Z",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-29-evening",
       "date": "2026-12-29",
