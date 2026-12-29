@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T19:34:27Z",
-  "updatedAtParis": "29/12/2026 20:34",
+  "generatedAt": "2026-12-29T20:55:49Z",
+  "updatedAtParis": "29/12/2026 21:55",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-7928b3009395",
+      "title": "Frappes américaines à Cuba : vifs échanges et condamnation à l'ONU",
+      "summary": "Au lendemain des frappes menées par les États-Unis sur l'île, le Conseil de sécurité de l'ONU s'est réuni en urgence. Secrétaire général et puissances étrangères dénoncent une violation du droit international.",
+      "paragraphs": [
+        "Le Conseil de sécurité des Nations unies s'est réuni en urgence pour examiner la situation consécutive aux frappes aériennes ordonnées par Donald Trump contre Cuba. L'administration américaine défend fermement son action, affirmant que le programme de drones du régime représentait une menace imminente pour la sécurité nationale.",
+        "Ces justifications ont toutefois été vivement contestées sur la scène internationale. Le secrétaire général de l'ONU, António Guterres, a accusé les États-Unis d'avoir enfreint le droit international, tandis que la Chine et la Russie ont exprimé une ferme réclamation lors de cette session extraordinaire, accentuant les tensions géopolitiques.",
+        "La situation humanitaire critique à Cuba et l'angoisse de la diaspora, notamment en Floride, font craindre une escalade. Alors que La Havane en appelle aux instances internationales pour bloquer toute nouvelle agression, les répercussions diplomatiques de ce raid militaire s'annoncent durables."
+      ],
+      "author": "Rédaction BBC World",
+      "sourceName": "BBC World",
+      "sourceShort": "BBC",
+      "sourceColor": "#991B1B",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-29T20:40:58Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
+    },
     {
       "id": "pnews-4f2788495c15",
       "title": "Frappes américaines sur Cuba : les États-Unis invoquent la menace des drones",
@@ -50,6 +71,132 @@
       "publishedAt": "2026-12-29T15:15:53Z",
       "url": "https://www.bfmtv.com/economie/entreprises/transports/les-etats-unis-prolongent-l-interdiction-de-survol-de-cuba-pour-leurs-compagnies-aeriennes_AD-202612290339.html",
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9lDUgANIshBn9nZZTgayU1EjspI=/0x211:2048x1363/800x0/images/American-Airlines-Cuba-2408027.jpg"
+    },
+    {
+      "id": "pnews-d93ab8ba10c8",
+      "title": "Alerte critique : urgence sur les failles zéro-day de PaperCut",
+      "summary": "L'éditeur a publié des correctifs de sécurité d'urgence pour colmater sept vulnérabilités touchant ses serveurs. Plusieurs failles sont activement exploitées par des attaquants.",
+      "paragraphs": [
+        "PaperCut a émis des mises à jour de sécurité critiques pour ses solutions de gestion d'impression NG et MF. Le correctif adresse un total de sept vulnérabilités, dont certaines font déjà l'objet d'exploitations actives sous forme d'attaques zero-day ciblant directement les serveurs exposés sur Internet.",
+        "La criticité de ces failles réside dans la possibilité pour des acteurs malveillants de compromettre à distance des environnements d'entreprise sans nécessiter d'authentification préalable. Les équipes de sécurité recommandent une application immédiate des correctifs pour éviter tout risque d'intrusion ou de compromission de réseau.",
+        "Cet épisode souligne une nouvelle fois la vulnérabilité des logiciels utilitaires d'entreprise face aux vagues d'attaques automatisées, accentuant la pression sur les administrateurs système pour maintenir un niveau de veille et de mise à jour irréprochable."
+      ],
+      "author": "Bill Toulas",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T20:36:45Z",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/29/papercut.jpg"
+    },
+    {
+      "id": "pnews-9228559bb965",
+      "title": "Pour le PDG de XPeng, les robots humanoïdes surpasseront les voitures",
+      "summary": "Le constructeur automobile anticipe un basculement stratégique majeur : la division robotique pourrait générer plus de profits que la vente de véhicules d'ici trois à quatre ans.",
+      "paragraphs": [
+        "Dans une déclaration remarquée, le fondateur et PDG du constructeur automobile XPeng, Xiaopeng He, a affirmé que l'activité liée aux robots humanoïdes de l'entreprise pourrait dépasser les marges bénéficiaires de l'industrie automobile d'ici seulement trois ou quatre ans.",
+        "Cette projection illustre l'accélération des investissements technologiques asiatiques dans la robotique bipède intelligente, portée par les progrès fulgurants de l'intelligence artificielle générative et de la vision par ordinateur. Les constructeurs cherchent à diversifier leurs sources de revenus face à la saturation des marchés automobiles traditionnels.",
+        "Si la viabilité économique à grande échelle de ces robots reste à prouver, la convergence entre l'IA incarnée et la production industrielle de masse redéfinit les ambitions des géants technologiques mondiaux."
+      ],
+      "author": "Kate Park",
+      "sourceName": "TechCrunch AI",
+      "sourceShort": "TC",
+      "sourceColor": "#0A9E01",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T20:15:00Z",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
+    },
+    {
+      "id": "pnews-1c7a4afe8138",
+      "title": "Cyberattaque sur Virtual Regatta : des données de joueurs dérobées",
+      "summary": "Le célèbre jeu vidéo de simulation de navigation a subi une intrusion entre dimanche et lundi. Des adresses e-mail, des pseudonymes et des pays d'origine ont été compromis.",
+      "paragraphs": [
+        "L'éditeur du jeu de simulation nautique Virtual Regatta a officialisé avoir été la cible d'une cyberattaque menée en début de semaine, entraînant l'exfiltration non autorisée de données personnelles appartenant à sa communauté de joueurs.",
+        "Parmi les informations compromises figurent les adresses électroniques, les pseudonymes ainsi que les indications de pays d'origine des utilisateurs. L'entreprise assure que les mots de passe et les données bancaires n'ont pas été touchés, tout en invitant sa communauté à la plus grande vigilance face aux risques de phishing.",
+        "Cet incident rappelle que le secteur du jeu vidéo, prisé pour ses bases de données de millions d'utilisateurs actifs, reste une cible privilégiée pour les cybercriminels cherchant à alimenter des campagnes de vol d'identités."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T20:30:33Z",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/ctT3v_L2mH3zJhe__JS7JwDFjhI/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/29/6b34172a2e961544274803.jpg"
+    },
+    {
+      "id": "pnews-1a8d9379ae0c",
+      "title": "Logement : Sébastien Lecornu souhaite une loi votée « avant l'hiver »",
+      "summary": "Face à l'impasse politique sur le texte de lutte contre la crise immobilière, le Premier ministre appelle à un sursaut pour placer le sujet au cœur de la campagne présidentielle.",
+      "paragraphs": [
+        "Alors qu'aucun compromis n'a pu être trouvé sur le projet de loi destiné à enrayer la crise profonde du logement en France, le Premier ministre Sébastien Lecornu a affiché sa volonté de voir le texte adopté avant la fin de l'hiver.",
+        "Le chef du gouvernement cherche à imposer cette thématique sociale et économique majeure au centre de l'agenda politique, alors que les difficultés d'accès au parc immobilier pèsent lourdement sur le pouvoir d'achat des ménages et la mobilité professionnelle.",
+        "Cette séquence s'annonce décisive pour l'exécutif, qui doit composer avec un Parlement fracturé pour réussir à faire voter des mesures concrètes avant l'ouverture des hostilités de la prochaine campagne présidentielle."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T20:23:30Z",
+      "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/-XnZxxY2rF9JYfrBdqcNAvm7n3k/0x486:9341x5740/432x243/filters:format(jpg)/2026/12/29/6b3413c2098d3742483032.jpg"
+    },
+    {
+      "id": "pnews-657c6c48e3c7",
+      "title": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
+      "summary": "Connu de la justice et considéré comme un cadre influent du milieu, Joseph Menconi a été assassiné au volant de sa voiture. Une enquête pour assassinat en bande organisée a été ouverte.",
+      "paragraphs": [
+        "Une figure historique du grand banditisme corse, Joseph Menconi, a été mortellement blessée par balles mardi à Cannes. L'attaque s'est produite en pleine rue alors qu'il se trouvait au volant de son véhicule, un règlement de comptes violent qui a également fait un blessé selon le parquet de Grasse.",
+        "L'homme traînait un passif judiciaire lourd, jalonné de condamnations et d'évasions spectaculaires qui avaient fait de lui l'un des noms les plus redoutés du milieu criminel insulaire et continental. Son assassinat relance la question des recompositions au sein du crime organisé.",
+        "La direction interdépartementale de la police nationale a été saisie de l'enquête pour déterminer les commanditaires et les exactes circonstances de ce guet-apens, qui illustre la persistance de la violence liée aux règlements de comptes en France."
+      ],
+      "author": "AFP",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.1,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T19:38:15Z",
+      "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
+      "imageUrl": "https://s.france24.com/media/display/281b682c-03c7-11f2-8ccd-b345180e84f4/w:1024/p:16x9/AFP-20030308-APP2003030842481-v1-HighRes-CorsePrisonEvasionMenconi-test.jpg"
+    },
+    {
+      "id": "pnews-5ad69a35157a",
+      "title": "L'économiste et anthropologue Paul Jorion est mort à l'âge de 80 ans",
+      "summary": "Connu pour avoir anticipé dès 2007 la crise financière mondiale, le penseur belge s'est éteint à Vannes. Il laisse derrière lui une œuvre critique majeure sur le capitalisme contemporain.",
+      "paragraphs": [
+        "L'anthropologue et économiste Paul Jorion est décédé mardi à Vannes à l'âge de 80 ans, des suites d'un cancer. Ancien trader et fin connaisseur des mécanismes de marché, il avait acquis une immense notoriété internationale pour avoir été l'un des très rares experts à prédire, dès 2007, l'effondrement du marché immobilier américain et la crise financière globale qui s'en est suivie.",
+        "Tout au long de sa carrière, Paul Jorion n'a cessé de pourfendre les dérives de la financiarisation de l'économie et de mettre en garde contre les risques systémiques liés à la spéculation débridée. Ses analyses incisives, mêlant sciences sociales et économie comportementale, ont marqué plusieurs générations de chercheurs et de citoyens.",
+        "Sa disparition marque la perte d'une voix singulière et critique du capitalisme moderne, qui n'avait de cesse d'interroger la responsabilité des acteurs économiques face aux impasses structurelles du système financier international."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T18:50:31Z",
+      "url": "https://www.bfmtv.com/economie/il-avait-ete-l-un-des-tres-rares-a-anticiper-la-crise-financiere-de-2008-l-anthropologue-et-economiste-paul-jorion-est-mort-a-l-age-de-80-ans_AD-202612290458.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6LSPBvfkx1NhnTTMAfqLuJWt3sA=/0x105:2048x1257/800x0/images/L-anthropologue-belge-Paul-Jorion-pose-devant-la-page-de-son-blog-a-son-domicile-de-Vannes-le-08-decembre-2010-photo-d-illustration-2408461.jpg"
     },
     {
       "id": "pnews-5a1f05acc153",
@@ -157,6 +304,27 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/4Nr8eidd4soHK0etnF9-WZlMSz8/0x369:3543x2362/432x243/filters:format(jpg)/2026/12/29/6b33ede989b12402476854.jpg"
     },
     {
+      "id": "pnews-e96c5628762d",
+      "title": "Brésil : la plateforme Brasil Bitcoin suspend ses activités après un piratage",
+      "summary": "L'échangeur crypto brésilien a été contraint de geler ses opérations à la suite d'un vol estimé à près de 6,7 millions de dollars, peu après une certification de réserves.",
+      "paragraphs": [
+        "La plateforme d'échange de cryptomonnaies Brasil Bitcoin a annoncé la suspension unilatérale de ses opérations après avoir subi une cyberattaque suspecte ayant entraîné le dérobement de fonds évalués à environ 6,7 millions de dollars.",
+        "Ce coup dur intervient à peine trois semaines après que l'entreprise a publié, sous contrainte judiciaire, son tout premier rapport de preuve de réserves afin de rassurer ses utilisateurs sur sa solvabilité financière.",
+        "Ce nouveau scandale sécuritaire dans l'écosystème crypto sud-américain illustre la persistance des risques systémiques liés à la garde des actifs numériques et renforce les pressions réglementaires sur les acteurs du secteur."
+      ],
+      "author": "Cointelegraph by Nate Kostar",
+      "sourceName": "Cointelegraph",
+      "sourceShort": "CT",
+      "sourceColor": "#B8860B",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.1,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T17:41:49Z",
+      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1918QN9JCZBJSME8TZ13T1/hi-ransomware-money-being-cashed-out-through-centralized-exchanges-how-to-stop-this-2.png"
+    },
+    {
       "id": "pnews-248e80a20b90",
       "title": "Google confirme le vol du code source des modèles Gemini 4",
       "summary": "Un pirate informatique a exploité des identifiants dérobés à un employé lors des fêtes de Noël pour s'emparer du code des modèles Gemini 4 Hydrogen et Carbon.",
@@ -176,6 +344,27 @@
       "publishedAt": "2026-12-29T16:11:48Z",
       "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE9QFtTmjKb5SuLFh7Q7spn_TsGsve0uD5MrPQfQNqhYyzHMxoQfCVGKJw8wm8v99RImL66TwSF2wvLsq1Ag4sKdQwO4bcC4SFz8GJ4tMxlDodX-K695o6XKPvcFXES97q6KGcY57tQoJigaKAplM8w9so7l4dr_-TWFweWD_hwA80S4m3mEbbUyUHdMq5/s1600/gemini-code.jpg"
+    },
+    {
+      "id": "pnews-739dd3f2351d",
+      "title": "Cyberattaques en série : le Wyoming déclare l'état d'urgence",
+      "summary": "Face à une vague d'intrusions informatiques ayant frappé les infrastructures gouvernementales ce mois-ci, les autorités locales ont pris des mesures d'exception.",
+      "paragraphs": [
+        "L'État américain du Wyoming a officiellement déclaré l'état d'urgence à la suite d'une série de cyberattaques d'envergure ayant ciblé de manière répétée ses systèmes administratifs et ses services publics au cours des dernières semaines.",
+        "Cette décision drastique permet au gouvernement local de mobiliser des ressources d'urgence et de faire appel à des compétences fédérales spécialisées pour auditer, nettoyer et renforcer la résilience de son infrastructure numérique menacée.",
+        "Cet incident met en lumière la vulnérabilité croissante des collectivités territoriales et des gouvernements locaux face aux groupes de pirates informatiques sophistiqués, posant un défi majeur de sécurité nationale aux États-Unis."
+      ],
+      "author": "Bill Toulas",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T16:32:43Z",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/29/wyoming.jpg"
     },
     {
       "id": "pnews-83ed5b876430",
@@ -1079,195 +1268,6 @@
       "publishedAt": "2026-12-28T15:47:26Z",
       "url": "https://www.bfmtv.com/economie/international/jusqu-a-70-de-l-economie-cubaine-sous-son-controle-comment-l-armee-a-fait-main-basse-sur-les-richesses-de-l-ile-et-bati-un-empire-financier-de-pres-de-18-milliards-de-dollars-dans-le-viseur-de-washington_AN-202612280370.html",
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/guw4p7ESZ5LvvYrP--hbvNylc2Q=/0x0:2048x1152/800x0/images/Comment-l-armee-a-pris-le-controle-de-jusqu-a-70-de-l-economie-et-bati-un-empire-financier-dans-le-viseur-de-Washington-illustration-BFM-BUSINESS-2407957.jpg"
-    },
-    {
-      "id": "pnews-f3c6257c1cd3",
-      "title": "Budget de l'État et de la Sécurité sociale : le Conseil constitutionnel s'apprête à trancher",
-      "summary": "Saisi à onze reprises par des parlementaires, le Conseil constitutionnel doit rendre sa décision sur plusieurs mesures fiscales sensibles, dont la « taxe lapin ».",
-      "paragraphs": [
-        "C'est un examen crucial pour l'exécutif en cette fin d'année. Le Conseil constitutionnel doit se prononcer sur la conformité de la loi de finances et du budget de la Sécurité sociale, après avoir fait l'objet d'un nombre record de onze saisines de la part de parlementaires.",
-        "Parmi les dispositions les plus scrutées figurent la fiscalité applicable aux indemnités de licenciement ainsi que la très controversée « taxe lapin », censée pénaliser les rendez-vous médicaux non honorés.",
-        "Les Sages de la rue de Montpensier devront départager les griefs soulevés par l'opposition sur la constitutionnalité de ces articles, avec des répercussions immédiates sur le calendrier d'application des réformes budgétaires du gouvernement."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T15:39:15Z",
-      "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/fiscalite-sur-les-indemnites-de-licenciements-taxe-lapin-face-a-un-nombre-record-de-11-saisines-le-conseil-constitutionnel-rendra-son-verdict-mercredi_AD-202612280367.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/uxb-AZ5vM6K4gQ3kuTmXGk7X3Zw=/0x40:768x472/800x0/images/Les-deputes-socialistes-ont-porte-devant-le-Conseil-constitutionnel-la-loi-instaurant-une-presomption-d-usage-legitime-des-armes-a-feu-par-les-forces-de-l-ordre-2389145.jpg"
-    },
-    {
-      "id": "pnews-420e7550af4d",
-      "title": "Défense : Rennes s'impose comme le futur hub international de l'intelligence artificielle mi…",
-      "summary": "Discret mais stratégique, un nouveau centre international dédié à l'IA militaire s'implante dans la métropole bretonne, marquant une avancée majeure pour la souveraineté technologique française.",
-      "paragraphs": [
-        "Au cœur d'une actualité technologique particulièrement dense, la France marque un point décisif en matière de souveraineté. C’est en effet à Rennes que s’installe le futur centre international de l’intelligence artificielle militaire, un projet d'envergure structurant pour les années à venir.",
-        "Cette implantation vise à regrouper des expertises de pointe pour concevoir des systèmes de défense autonomes, sécurisés et adaptés aux nouveaux paradigmes des conflits modernes, où l'analyse des données en temps réel s'avère critique.",
-        "L'initiative française témoigne de la volonté européenne d'accélérer dans le domaine des technologies duales, garantissant ainsi une autonomie stratégique face aux géants technologiques étrangers et aux mutations rapides de la cyberdéfense."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T14:55:23Z",
-      "url": "https://www.bfmtv.com/economie/replay-emissions/air-et-defense/video-rennes-futur-centre-international-de-l-ia-militaire_VN-202612280343.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/h-k2KesAkZrTQQABlpujU2c6h7w=/0x0:1280x720/800x0/images/Rennes-futur-centre-international-de-l-IA-militaire-2407992.jpg"
-    },
-    {
-      "id": "pnews-535832d7115b",
-      "title": "2026, l'année où l'intelligence artificielle a redéfini la cybersécurité",
-      "summary": "L'intégration croissante des outils d'IA modifie en profondeur les stratégies de défense et d'attaque informatique.",
-      "paragraphs": [
-        "L'année 2026 marque un tournant décisif dans l'histoire de la cybersécurité, profondément transformée par l'adoption généralisée des technologies d'intelligence artificielle de part et d'autre de la barrière numérique.",
-        "Si les équipes de sécurité s'appuient massivement sur des modèles sophistiqués pour automatiser la détection des menaces et colmater les brèches en temps réel, les acteurs malveillants exploitent également ces mêmes outils pour concevoir des attaques de plus en plus ciblées et automatisées.",
-        "Ce double mouvement redéfinit les standards de l'industrie, obligeant les entreprises et les gouvernements à repenser entièrement leurs architectures de défense pour faire face à une complexité inédite."
-      ],
-      "author": "Dan Goodin",
-      "sourceName": "Ars Technica",
-      "sourceShort": "ARS",
-      "sourceColor": "#D94E1F",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T13:00:38Z",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
-    },
-    {
-      "id": "pnews-9eb2ebe5dde8",
-      "title": "Bade-Wurtemberg : les robots chinois s'imposent dans les usines allemandes",
-      "summary": "Le géant chinois de la robotique Estun s'est implanté dans une ancienne usine Bosch en Allemagne. Un symbole marquant du renversement commercial intervenu en 2026.",
-      "paragraphs": [
-        "C'est un véritable séisme industriel au cœur de la puissance manufacturière européenne. L'entreprise chinoise Estun a pris possession des locaux laissés vacants par Bosch à Schwäbisch Gmünd, dans le Bade-Wurtemberg, illustrant l'avancée fulgurante de la robotique chinoise sur le sol européen.",
-        "Cette implantation met en lumière une réalité statistique inédite : pour la première fois en 2026, l'Allemagne devrait importer davantage de machines industrielles et d'équipements automatisés en provenance de Chine qu'elle n'en exporte vers l'Empire du Milieu.",
-        "Ce renversement des flux commerciaux pose la question de la compétitivité à long terme de l'industrie mécanique européenne, prise en étau entre des coûts énergétiques élevés et une concurrence technologique agressive venue d'Asie."
-      ],
-      "author": "Rédaction Le Monde Économie",
-      "sourceName": "Le Monde Économie",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T12:38:29Z",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/25/667/0/4000/2000/644/322/60/0/ae914c7_upload-1-sjmlah8r4ct4-abaca-944243-002.jpg"
-    },
-    {
-      "id": "pnews-ceb80ababb20",
-      "title": "Quand l'IA générative fragilise la confiance dans la création littéraire et médiatique",
-      "summary": "L'omniprésence des textes générés par IA dans l'édition et la presse pousse les acteurs culturels à durcir leurs critères d'authentification.",
-      "paragraphs": [
-        "De la fiction en ligne aux colonnes de magazines prestigieux, la prolifération de contenus rédigés ou assistés par des modèles de langage s'accompagne d'une crise de confiance inédite au sein de l'écosystème littéraire.",
-        "Plusieurs éditeurs ont récemment dû retirer des ouvrages du marché après des signalements d'utilisation non déclarée d'intelligence artificielle, tandis que des jurys de prix littéraires ajustent leurs règlements pour préserver la valeur de la création humaine.",
-        "Ce phénomène de saturation contraint l'industrie de l'écrit à repenser ses modes de vérification et à valoriser la traçabilité de l'authenticité artistique face à l'automatisation de la production de textes."
-      ],
-      "author": "Gaby Del Valle",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T12:30:00Z",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "pnews-1b996c822763",
-      "title": "Souveraineté sanitaire : Seqens relance l'usine iséroise du paracétamol",
-      "summary": "Après vingt ans de fermeture, le site isérois de Seqens rouvre ses portes grâce à un investissement de 120 millions d'euros pour produire du paracétamol made in France.",
-      "paragraphs": [
-        "Sept ans après les premières velléités de relocalisation nées de la crise du Covid-19, le paracétamol s'apprête à faire son grand retour dans les officines françaises. Le groupe Seqens a injecté 120 millions d'euros pour ressusciter son usine historique en Isère, fermée il y a près de deux décennies.",
-        "Le défi s'annonce toutefois titanesque pour l'industriel. Il lui faudra rivaliser avec les volumes et les prix imbattables de la production chinoise, malgré l'appui financier substantiel de l'État et la négociation de tarifs revalorisés avec les laboratoires pharmaceutiques.",
-        "Cette initiative constitue un test grandeur nature pour la stratégie de souveraineté sanitaire européenne, visant à sécuriser l'approvisionnement en molécules essentielles face aux ruptures de stock mondiales."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T12:37:15Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/industries/un-pari-industriel-a-120-millions-d-euros-fermee-il-y-a-pres-de-20-ans-l-usine-iseroise-de-seqens-renait-pour-concurrencer-la-chine-sur-le-paracetamol_AV-202612280293.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qByP_YOk1jldBqoxymqLPihHWf0=/0x0:2032x1143/800x0/images/Seqens-2407945.jpg"
-    },
-    {
-      "id": "pnews-9ea0865abeae",
-      "title": "Tensions Washington-Téhéran : l'Iran dénonce une « guerre psychologique »",
-      "summary": "Téhéran a confirmé avoir reçu une proposition de négociations directes de la part du vice-président américain J.D. Vance, tout en rejetant vigoureusement la démarche.",
-      "paragraphs": [
-        "Le gouvernement iranien a officialisé la réception d'un message émanant de Washington, transmis par l'intermédiaire du vice-président américain J.D. Vance, proposant l'ouverture de pourparlers bilatéraux directs pour désamorcer les tensions régionales.",
-        "La réaction iranienne n'a pas tardé : Téhéran a qualifié cette initiative de simple manœuvre relevant de « la guerre cognitive et psychologique ». Les autorités locales reprochent aux États-Unis de chercher à inverser les rôles en se posant en hérauts de la diplomatie tout en maintenant la pression.",
-        "Cette fin de non-recevoir confirme le blocage persistant entre les deux nations, alors que le contexte géopolitique mondial reste sous haute tension avec l'implication croissante des superpuissances sur plusieurs théâtres de crise."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T12:46:15Z",
-      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/apres-10-mois-de-guerre-l-iran-confirme-avoir-recu-un-message-du-vice-president-americain-j-d-vance-pour-des-negociations-directes_8347100.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/BteRtGeZ2JZOJbJ2Yj66SncoOP4/0x304:9504x5650/432x243/filters:format(jpg)/2026/12/28/6b3256370efb5639061304.jpg"
-    },
-    {
-      "id": "pnews-c16969f7c5b6",
-      "title": "Cyberattaque : le géant de l'édition scientifique Springer Nature hors ligne",
-      "summary": "L'éditeur académique mondial Springer Nature a été contraint de couper une partie de ses plateformes numériques à la suite d'une cyberattaque détectée le soir de Noël.",
-      "paragraphs": [
-        "Le géant de l'édition scientifique Springer Nature fait face à une panne majeure de ses services numériques après avoir détecté une cyberattaque d'envergure le 24 décembre au soir. Par mesure de précaution, plusieurs systèmes informatiques et portails de diffusion ont été immédiatement déconnectés.",
-        "Les équipes de cybersécurité de l'entreprise sont à pied d'œuvre pour identifier l'origine de l'intrusion, évaluer l'éventuelle fuite de données sensibles et nettoyer les infrastructures compromises. Aucun détail n'a pour l'instant filtré sur la nature exacte de l'attaque ou une potentielle demande de rançon.",
-        "Cet incident met une nouvelle fois en lumière la vulnérabilité des grands acteurs de la recherche et de l'éducation face aux menaces cyber, susceptibles de paralyser la diffusion mondiale des publications scientifiques."
-      ],
-      "author": "Sergiu Gatlan",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 7.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T12:23:41Z",
-      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Springer-Nature-laptop.jpg"
-    },
-    {
-      "id": "pnews-62a2a8640f1d",
-      "title": "Beyrouth : de fortes explosions secouent la banlieue sud",
-      "summary": "Trois violentes détonations ont détruit plusieurs bâtiments dans un bastion du Hezbollah, sur fond de déclarations contradictoires entre autorités libanaises et israéliennes.",
-      "paragraphs": [
-        "La banlieue sud de la capitale libanaise a été le théâtre de trois explosions successives d'une rare violence, entraînant l'effondrement partiel de plusieurs infrastructures immobilières dans cette zone sous haute tension.",
-        "L'origine exacte de ces frappes ou destructions reste pour l'heure incertaine, les services de sécurité libanais et israéliens livrant des versions divergentes quant à la nature de l'incident.",
-        "Cette nouvelle escalade intervient dans un climat déjà lourd, marqué par les promesses du Hezbollah de poursuivre ses opérations et les pressions intérieures exercées sur le gouvernement libanais."
-      ],
-      "author": "Al Jazeera",
-      "sourceName": "Al Jazeera",
-      "sourceShort": "AJ",
-      "sourceColor": "#A16207",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-28T01:52:16Z",
-      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b31b4899cf4-1798419593.jpg?resize=1920%2C1440"
     }
   ],
   "briefings": [
