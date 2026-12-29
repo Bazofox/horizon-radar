@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T23:45:36Z",
-  "updatedAtParis": "29/12/2026 00:45",
+  "generatedAt": "2026-12-29T02:03:11Z",
+  "updatedAtParis": "29/12/2026 03:03",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-c0bf960f3367",
+      "title": "Frappes américaines à Cuba : condamnation internationale et rupture des relations",
+      "summary": "Les États-Unis ont frappé des cibles militaires à La Havane, provoquant une condamnation unanime à l'international et la rupture des relations diplomatiques par Cuba.",
+      "paragraphs": [
+        "Dans la nuit, des frappes américaines ont touché une installation militaire portuaire à La Havane, marquant une escalade brutale dans le contentieux historique de près de 70 ans entre les États-Unis et Cuba. Le président Donald Trump justifie cette action par des impératifs de sécurité nationale, évoquant une menace militaire cubaine imminente.",
+        "En réaction, le président cubain Miguel Diaz-Canel a immédiatement annoncé la rupture des relations diplomatiques avec Washington, affirmant que Cuba ne céderait pas sous la contrainte. L'ONU, la Chine, la Russie et l'Iran ont dénoncé une violation manifeste de la souveraineté, tandis que l'Union européenne et plusieurs pays latino-américains appellent d'urgence à la retenue.",
+        "Cette confrontation directe entraîne des répercussions concrètes immédiates, notamment la fermeture de l'espace aérien cubain par les autorités aéronautiques mondiales, perturbant durablement le trafic aérien dans la région des Caraïbes."
+      ],
+      "author": "FRANCE 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.5,
+      "isBreaking": true,
+      "publishedAt": "2026-12-29T00:46:20Z",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+      "imageUrl": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
+    },
     {
       "id": "pnews-229a4b9f02b9",
       "title": "Frappes américaines sur Cuba : Washington et La Havane s'affirment au bord du gouffre",
@@ -73,6 +94,27 @@
       "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/28/japan.jpg"
     },
     {
+      "id": "pnews-a555b7107f8a",
+      "title": "Rome durcit le ton : l'oubli de la bouteille d'eau pour nettoyer les déjections canines devi…",
+      "summary": "La municipalité de Rome impose de nouvelles règles d'hygiène urbaine obligeant les propriétaires de chiens à rincer les rues sous peine de lourdes sanctions.",
+      "paragraphs": [
+        "Face aux défis récurrents de la propreté urbaine, la ville de Rome a mis en place une obligation stricte pour tous les propriétaires de chiens, qui doivent désormais circuler munis d'une bouteille d'eau pour nettoyer systématiquement les zones souillées par leurs animaux.",
+        "Le non-respect de cette mesure municipale expose les contrevenants à des amendes pouvant s'élever jusqu'à 500 euros, traduisant la volonté des autorités locales de sévir contre les incivilités du quotidien.",
+        "Si la mesure vise à améliorer la salubrité des espaces publics de la capitale italienne, elle susvient de vives discussions et des retours partagés au sein de la communauté des résidents et des propriétaires d'animaux."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T22:41:04Z",
+      "url": "https://www.franceinfo.fr/monde/italie/a-rome-laisser-son-chien-uriner-dans-la-rue-peut-desormais-couter-cher_8347679.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/FDbPj5WM71ykvnzDPzPftvPskpY/43x0:1471x803/432x243/filters:format(jpg)/2026/12/28/6b32d99a7b5e8078391220.jpg"
+    },
+    {
       "id": "pnews-05570a74186c",
       "title": "Frappes contre Cuba : la présidente du Mexique brise la neutralité et exige le dialogue",
       "summary": "Claudia Sheinbaum a condamné l'intervention américaine et rappelé l'aide humanitaire fournie par son pays, actant un virage diplomatique régional majeur.",
@@ -94,13 +136,34 @@
       "imageUrl": "https://s.france24.com/media/display/038a4dfc-0309-11f2-9061-b345180e84f4/w:1024/p:16x9/NW329967-O-01-20261228-01.jpg"
     },
     {
-      "id": "pnews-7a31939b71a3",
-      "title": "La NASA consolide les Accords Artemis avec la participation de 40 % des nations",
-      "summary": "L'agence spatiale américaine aborde l'année 2027 avec un réseau mondial élargi pour l'exploration lunaire.",
+      "id": "pnews-d4db1516c4e8",
+      "title": "Aave approuve un financement massif pour résorber la dette liée à l'exploit de Kelp",
+      "summary": "Le protocole DeFi Aave a validé une allocation de 63 millions de dollars pour consolider son bilan après l'incident de sécurité impliquant des prêts en ETH.",
       "paragraphs": [
-        "À l'aube de l'année 2027, la NASA enregistre une progression notable de son initiative internationale avec près de 40 % des pays du monde désormais engagés dans le cadre des Accords Artemis.",
-        "Ces accords, conçus pour encadrer des activités d'exploration spatiale pacifiques, transparentes et responsables, rassemblent désormais environ les deux tiers des signataires du Traité sur l'espace extra-atmosphérique de 1967.",
-        "Cette dynamique confirme la volonté internationale de structurer juridiquement et scientifiquement le retour durable de l'humanité sur la Lune et la future exploitation des ressources planétaires."
+        "La gouvernance du protocole de finance décentralisée Aave a donné son feu vert à l'injection de fonds importants pour accélérer le débouclage de positions de prêts à effet de levier adossées à l'actif rsETH de Kelp DAO.",
+        "Cette décision intervient dans le sillage d'un exploit de grande envergure ayant touché l'écosystème plus tôt dans l'année, forçant les plateformes de prêt à nettoyer leurs bilans pour restaurer la confiance des investisseurs institutionnels et particuliers.",
+        "Si l'opération sécurise la solvabilité globale du protocole, elle soulève des interrogations parmi les contributeurs quant à l'impact à long terme sur les réserves de trésorerie et la stratégie de croissance future de la plateforme."
+      ],
+      "author": "Isabelle Castro",
+      "sourceName": "Cointelegraph",
+      "sourceShort": "CT",
+      "sourceColor": "#B8860B",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T20:56:12Z",
+      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png"
+    },
+    {
+      "id": "pnews-7a31939b71a3",
+      "title": "L'exploration lunaire s'élargit : près de 40% des nations signent les Accords Artemis",
+      "summary": "À l'aube de 2027, la NASA enregistre une adhésion record aux Accords Artemis, consolidant un cadre multilatéral pour l'exploration pacifique de la Lune.",
+      "paragraphs": [
+        "La NASA aborde la nouvelle année avec un soutien international sans précédent, deux tiers des pays signataires du Traité de l'espace de 1967 s'étant désormais engagés à respecter les principes des Accords Artemis.",
+        "Ce cadre de coopération vise à garantir une exploration lunaire transparente, pacifique et interopérable, posant les bases réglementaires pour l'établissement de bases permanentes sur le satellite naturel de la Terre.",
+        "Cette dynamique diplomatique et scientifique permet aux agences spatiales partenaires de coordonner leurs efforts technologiques tout en affirmant des standards communs face aux ambitions concurrentes dans l'espace extra-atmosphérique."
       ],
       "author": "Elizabeth Shaw",
       "sourceName": "NASA Breaking News",
@@ -108,7 +171,7 @@
       "sourceColor": "#1D4ED8",
       "pillar": "sciences-cyber",
       "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.1,
+      "score": 8.0,
       "isBreaking": false,
       "publishedAt": "2026-12-28T20:58:44Z",
       "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
@@ -179,12 +242,12 @@
     },
     {
       "id": "pnews-dab35e2fa912",
-      "title": "Bercy victime d'une nouvelle cyberattaque après une intrusion sur le cadastre",
-      "summary": "Le site officiel cadastre.gouv.fr a été suspendu pour analyser l'ampleur d'un vol de données.",
+      "title": "Bercy victime d'une nouvelle cyberattaque ciblant les données du plan cadastral",
+      "summary": "Le ministère de l'Économie a confirmé une intrusion sur le service de consultation du cadastre, entraînant une fuite de données en cours d'analyse.",
       "paragraphs": [
-        "Le ministère de l'Économie et des Finances a annoncé avoir subi un nouvel incident de cybersécurité, entraînant la neutralisation temporaire de l'accès au service de consultation du plan cadastral depuis le 24 décembre.",
-        "Les équipes techniques et les services spécialisés de l'État procèdent actuellement à des analyses approfondies pour déterminer la nature exacte des informations compromises et le nombre de personnes potentiellement touchées.",
-        "La Direction générale des Finances publiques a toutefois tenu à rassurer les usagers en affirmant que les espaces sécurisés dédiés à la gestion des impôts des particuliers et des professionnels demeurent totalement étanches et intègres."
+        "Le site officiel cadastre.gouv.fr fait l'objet d'une interruption prolongée ordonnée par les services de l'État après la découverte d'une faille de sécurité majeure ayant permis un vol de données substantiel.",
+        "La Direction générale des Finances publiques a tenu à rassurer les usagers en précisant que les espaces personnels et professionnels de déclaration et de paiement sur impots.gouv.fr demeurent totalement étanches et non concernés par cet incident.",
+        "Les équipes techniques et les agences de cybersécurité procèdent actuellement à des analyses approfondies pour déterminer la nature exacte des informations dérobées et identifier les auteurs de cette intrusion au cœur des services publics."
       ],
       "author": "Rédaction Le Monde Économie",
       "sourceName": "Le Monde Économie",
@@ -262,6 +325,27 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/LngFhpZZK7vQ2QDjlR_R9s_Ihdk/0x0:7852x4416/432x243/filters:format(jpg)/2026/12/28/6b3280d52b528648635960.jpg"
     },
     {
+      "id": "pnews-7ed0495dbc15",
+      "title": "Budget 2027 : un choix cornélien entre aides au logement et avantage fiscal pour 173 000 étu…",
+      "summary": "L'adoption du nouveau budget impose aux familles aisées de trancher entre les APL et la conservation de la demi-part fiscale pour leurs enfants étudiants.",
+      "paragraphs": [
+        "Mesure phare du nouveau cadre budgétaire, les foyers fiscaux dont les revenus par part atteignent ou dépassent 30 000 euros devront arbitrer dès la rentrée 2027 entre le maintien de l'avantage fiscal lié au rattachement de l'étudiant et l'accès de ce dernier aux aides au logement.",
+        "Cette disposition vise à rationaliser les dépenses publiques en ciblant plus strictement les prestations sociales, tablant sur une économie globale estimée à environ 60 millions d'euros pour les finances de l'État.",
+        "L'annonce suscite de vives inquiétudes parmi les associations étudiantes et les familles de la classe moyenne supérieure, qui redoutent un alourdissement de leur charge financière face à la hausse générale du coût de la vie universitaire."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T19:26:02Z",
+      "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/phNjg_SfsfdQ7aNiGucSjtxvIOs/0x219:4256x2613/432x243/filters:format(jpg)/2026/12/28/6b32b798ee5a0341951325.jpg"
+    },
+    {
       "id": "pnews-769f87ec4ab5",
       "title": "Alerte critique : HaloPSA exhorte ses utilisateurs à déconnecter leurs serveurs",
       "summary": "Une faille zero-day critique exploitée activement dans la nature pousse l'éditeur à recommander une déconnexion immédiate des plateformes auto-hébergées.",
@@ -281,27 +365,6 @@
       "publishedAt": "2026-12-28T19:59:35Z",
       "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
       "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/10/21/cloud-servers.jpg"
-    },
-    {
-      "id": "pnews-7ed0495dbc15",
-      "title": "Aide au logement ou avantage fiscal : le choix difficile de 173 000 étudiants",
-      "summary": "Une mesure budgétaire votée pour la rentrée 2027 oblige de nombreux foyers à arbitrer entre deux dispositifs.",
-      "paragraphs": [
-        "À la suite de l'adoption du dernier budget, près de 173 000 étudiants se retrouveront confrontés à un arbitrage délicat dès la rentrée 2027 : opter pour le bénéfice des aides personnelles au logement ou maintenir l'avantage fiscal rattaché au foyer fiscal de leurs parents.",
-        "Ce dispositif restrictif vise spécifiquement les familles dont les revenus dépassent un seuil fixé à 30 000 euros de revenu par part, une disposition conçue pour générer environ 60 millions d'euros d'économies pour les finances publiques.",
-        "Cette règle nouvelle suscite déjà des inquiétudes parmi les associations étudiantes et les familles, qui redoutent une précarisation accrue pour la classe moyenne inférieure."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T19:26:02Z",
-      "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/phNjg_SfsfdQ7aNiGucSjtxvIOs/0x219:4256x2613/432x243/filters:format(jpg)/2026/12/28/6b32b798ee5a0341951325.jpg"
     },
     {
       "id": "pnews-ec83ee15fccb",
@@ -451,6 +514,48 @@
       "imageUrl": "https://s.france24.com/media/display/73b74d66-02bc-11f2-ad5e-216aed18483f/w:1024/p:16x9/AP26362455428134.jpg"
     },
     {
+      "id": "pnews-9b7b9b9f1b1d",
+      "title": "Campagne de supply chain : neuf versions du package Python adalflow compromises",
+      "summary": "Des pirates informatiques ont injecté des versions malveillantes de la bibliothèque adalflow pour dérober des clés API d'IA et des identifiants cloud.",
+      "paragraphs": [
+        "Un rapport de sécurité a mis en lumière une attaque sophistiquée de type supply chain menée sur le registre PyPI, au cours de laquelle neuf versions de la bibliothèque open-source adalflow ont été piégées en l'espace de deux heures.",
+        "Les charges malveillantes intégrées dans ces versions ciblaient spécifiquement les développeurs en s'emparant discrètement de leurs clés d'authentification pour des services d'intelligence artificielle, des identifiants cloud et des clés SSH.",
+        "Cet incident souligne la vulnérabilité persistante des écosystèmes logiciels open-source, où des composants tiers de confiance peuvent être détournés pour compromettre des infrastructures d'entreprise entières."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T16:09:24Z",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg"
+    },
+    {
+      "id": "pnews-ef7a1a5b4d10",
+      "title": "Google interdit l'utilisation de Gemini pour contourner les protocoles de chiffrement",
+      "summary": "Google rejoint Anthropic et OpenAI en intégrant des garde-fous stricts pour empêcher sa technologie Gemini de briser des schémas cryptographiques.",
+      "paragraphs": [
+        "Face aux risques croissants liés au détournement des grands modèles de langage, Google a annoncé le déploiement de mesures de sécurité spécifiques au sein de sa gamme Gemini afin d'interdire l'utilisation de l'IA dans des opérations de cassage de clés cryptographiques.",
+        "Cette mise à jour des politiques d'utilisation acceptable aligne Google sur les postures adoptées par ses principaux concurrents du secteur, OpenAI et Anthropic, soucieux de prévenir l'armement cybernétique de leurs outils.",
+        "Ces restrictions réglementaires internes s'inscrivent dans un contexte de vigilance accrue où les infrastructures d'intelligence artificielle sont de plus en plus ciblées par des groupes malveillants cherchant à automatiser des cyberattaques sophistiquées."
+      ],
+      "author": "Rédaction NASA Breaking News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T15:47:05Z",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
+    },
+    {
       "id": "pnews-597f4a3f34b2",
       "title": "Cyberattaque contre le Grand Orient de France : un suspect de 22 ans jugé le 8 janvier",
       "summary": "Présenté comme le responsable d'un collectif d'hacktivistes, un jeune homme comparaîtra devant la justice parisienne pour une intrusion informatique visant la célèbre obédience maçonnique.",
@@ -472,25 +577,25 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/V5Vwpn1l0JU7juA4NXQKUmAQv0U/0x196:5893x3510/432x243/filters:format(jpg)/2026/12/28/6b328c399b0e2077828573.jpg"
     },
     {
-      "id": "pnews-ef7a1a5b4d10",
-      "title": "Google interdit l'utilisation de Gemini pour concevoir des outils de piratage",
-      "summary": "À l'instar d'OpenAI et Anthropic, le géant de la tech durcit sa politique d'utilisation pour ses modèles d'IA.",
+      "id": "pnews-15b7a4e9afca",
+      "title": "Trump laisse entrer en vigueur la loi sur le contrôle des exportations de puces IA",
+      "summary": "Donald Trump a annoncé qu'il ne signerait pas le texte restreignant l'accès de la Chine aux puces avancées, tout en le laissant devenir loi.",
       "paragraphs": [
-        "Google a annoncé le déploiement de nouveaux garde-fous au sein de sa gamme de modèles d'intelligence artificielle Gemini afin d'empêcher leur détournement à des fins de compromission cryptographique.",
-        "Cette mise à jour des conditions d'utilisation interdit explicitement l'exploitation de l'IA pour casser, contourner ou affaiblir des protocoles de chiffrement largement répandus et sécurisés.",
-        "Cette décision aligne Google sur les positions prises récemment par ses principaux concurrents du secteur, illustrant une prise de conscience collective face aux risques de prolifération d'outils cybercriminels automatisés."
+        "Le président américain a qualifié la nouvelle législation sur le contrôle des exportations de puces d'intelligence artificielle de « malavisée », estimant qu'elle risquait d'endommager les relations diplomatiques et économiques avec la Chine.",
+        "Plutôt que d'opposer son veto, Donald Trump a choisi de laisser le texte suivre son cours constitutionnel pour devenir formellement une loi fédérale, évitant un bras de fer direct avec le Congrès tout en marquant sa désapprobation politique.",
+        "Cette législation renforce l'arsenal réglementaire américain pour limiter l'accès de Pékin aux semi-conducteurs les plus puissants, un enjeu technologique et stratégique majeur qui continue de structurer les tensions bilatérales."
       ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.3,
+      "author": "Emma Roth",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 9.0,
       "isBreaking": false,
-      "publishedAt": "2026-12-28T15:47:05Z",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
+      "publishedAt": "2026-12-28T15:13:10Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "pnews-b46851bcbce2",
@@ -512,27 +617,6 @@
       "publishedAt": "2026-12-28T15:47:26Z",
       "url": "https://www.bfmtv.com/economie/international/jusqu-a-70-de-l-economie-cubaine-sous-son-controle-comment-l-armee-a-fait-main-basse-sur-les-richesses-de-l-ile-et-bati-un-empire-financier-de-pres-de-18-milliards-de-dollars-dans-le-viseur-de-washington_AN-202612280370.html",
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/guw4p7ESZ5LvvYrP--hbvNylc2Q=/0x0:2048x1152/800x0/images/Comment-l-armee-a-pris-le-controle-de-jusqu-a-70-de-l-economie-et-bati-un-empire-financier-dans-le-viseur-de-Washington-illustration-BFM-BUSINESS-2407957.jpg"
-    },
-    {
-      "id": "pnews-15b7a4e9afca",
-      "title": "Donald Trump laisse passer la loi sur les restrictions d'exportation de puces IA",
-      "summary": "Le président américain a indiqué qu'il ne signerait pas le texte le jugeant trop sévère, mais qu'il le laisserait entrer en vigueur.",
-      "paragraphs": [
-        "Le président américain Donald Trump a fait savoir qu'il refuserait de signer formellement le projet de loi visant à durcir les contrôles à l'exportation sur les puces d'intelligence artificielle avancées vers la Chine. Il a toutefois choisi de ne pas y apposer son veto, permettant de fait au texte de devenir loi.",
-        "Dans un message publié sur ses réseaux sociaux, il a qualifié cette législation de « malavisée », estimant qu'elle risquait de porter un coup sérieux aux relations diplomatiques et commerciales entre Washington et Pékin.",
-        "Cette décision intervient alors que la course mondiale aux semi-conducteurs s'accélère, plaçant les fabricants et les géants technologiques américains face à de nouvelles incertitudes réglementaires et géopolitiques."
-      ],
-      "author": "Emma Roth",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T15:13:10Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "pnews-f3c6257c1cd3",
@@ -617,6 +701,27 @@
       "publishedAt": "2026-12-28T12:38:29Z",
       "url": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
       "imageUrl": "https://img.lemde.fr/2026/12/25/667/0/4000/2000/644/322/60/0/ae914c7_upload-1-sjmlah8r4ct4-abaca-944243-002.jpg"
+    },
+    {
+      "id": "pnews-ceb80ababb20",
+      "title": "Quand l'IA générative fragilise la confiance dans la création littéraire et médiatique",
+      "summary": "L'omniprésence des textes générés par IA dans l'édition et la presse pousse les acteurs culturels à durcir leurs critères d'authentification.",
+      "paragraphs": [
+        "De la fiction en ligne aux colonnes de magazines prestigieux, la prolifération de contenus rédigés ou assistés par des modèles de langage s'accompagne d'une crise de confiance inédite au sein de l'écosystème littéraire.",
+        "Plusieurs éditeurs ont récemment dû retirer des ouvrages du marché après des signalements d'utilisation non déclarée d'intelligence artificielle, tandis que des jurys de prix littéraires ajustent leurs règlements pour préserver la valeur de la création humaine.",
+        "Ce phénomène de saturation contraint l'industrie de l'écrit à repenser ses modes de vérification et à valoriser la traçabilité de l'authenticité artistique face à l'automatisation de la production de textes."
+      ],
+      "author": "Gaby Del Valle",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-28T12:30:00Z",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "pnews-1b996c822763",
@@ -1163,114 +1268,235 @@
       "publishedAt": "2026-12-27T17:10:16Z",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/dHYrggyFaX1bWOcxgzM3swNOhsk/0x470:4516x3011/432x243/filters:format(jpg)/2026/12/27/6b31449b64115744204363.jpg"
-    },
-    {
-      "id": "pnews-01d665965c8d",
-      "title": "Raphaël Glucksmann met en garde contre la menace russe en Europe",
-      "summary": "Le chef de file de Place publique dénonce l'attitude des partisans d'une soumission à Moscou après des violations de l'espace aérien finlandais.",
-      "paragraphs": [
-        "Réagissant aux récentes violations de l'espace aérien finlandais attribuées à la Russie, l'eurodéputé Raphaël Glucksmann a haussé le ton. Il a fermement mis en garde contre les personnalités politiques françaises qui prônent selon lui une forme de compromission avec le Kremlin.",
-        "Pour le candidat, refuser de voir la réalité des agressions répétées de Moscou contre les démocraties européennes disqualifie de facto les prétendants à la magistrature suprême et à la direction des affaires étrangères de la France.",
-        "Cette prise de position s'inscrit dans un débat sécuritaire européen de plus en plus polarisé, à l'heure où les pays baltes et scandinaves réclament un renforcement immédiat du flanc oriental de l'OTAN."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T16:59:02Z",
-      "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/VDUpAXUYT35WTha96um-LOyGW7w/0x0:3707x2085/432x243/filters:format(jpg)/2026/12/27/6b3123267d433090688769.jpg"
-    },
-    {
-      "id": "pnews-bc773dc41f84",
-      "title": "Flambée record du coût de l'assurance dette liée à l'intelligence artificielle",
-      "summary": "Les marchés s'inquiètent de la surchauffe des investissements dans l'IA, faisant bondir les contrats d'échange sur le risque de crédit à des niveaux inédits.",
-      "paragraphs": [
-        "La frénésie financière autour de l'intelligence artificielle commence à montrer des signes de nervosité sur les marchés obligataires. Le coût des couvertures contre le risque de défaut (CDS) pour les acteurs du secteur n'a cessé de croître tout au long de l'année.",
-        "Selon les données du Financial Times, ces indicateurs ont atteint de nouveaux sommets historiques ces dernières semaines, traduisant l'anxiété croissante des investisseurs face à la rentabilité incertaine des infrastructures massives déployées.",
-        "Cette augmentation des primes de risque suggère que le secteur entre dans une phase de maturité financière plus prudente, où la soutenabilité de la dette contractée pour financer les supercalculateurs est désormais scrutée de près."
-      ],
-      "author": "Rédaction Financial Times",
-      "sourceName": "Financial Times",
-      "sourceShort": "FT",
-      "sourceColor": "#B36A42",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T17:00:00Z",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-      "imageUrl": ""
-    },
-    {
-      "id": "pnews-e329bc62da9e",
-      "title": "Frappes au Liban : le Hezbollah promet de \"dangereuses conséquences\"",
-      "summary": "Après la mort de son chef militaire dans un raid israélien, le mouvement islamiste libanais brandit la menace d'une escalade régionale majeure.",
-      "paragraphs": [
-        "La situation au Proche-Orient demeure extrêmement volatile après de nouvelles frappes aériennes menées par Israël dans l'est du Liban. Ces bombardements font suite à une attaque ciblée qui a coûté la vie au haut commandant militaire Mohammad Ali Sharaf.",
-        "Le Hezbollah a vigoureusement réagi à cette elimination en qualifiant l'acte de provocation majeure et en promettant des représailles aux conséquences graves pour l'ensemble de la stabilité régionale.",
-        "Les diplomaties internationales multiplient les appels au calme pour éviter l'embrasement total, alors que les populations civiles subissent les contrecoups de cette intensification militaire des deux côtés de la frontière."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T16:46:08Z",
-      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/fTtqtzN1kZg6OoZfp8N3Cko5_bQ/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/27/6b311b76a8b70320748855.jpg"
-    },
-    {
-      "id": "pnews-cdace73e1683",
-      "title": "Yémen : le système de santé de Taëz au bord de l'asphyxie totale",
-      "summary": "Isolée par une offensive houthiste, la ville assiégée de Taëz manque cruellement d'anesthésiants et menace de fermer ses blocs opératoires.",
-      "paragraphs": [
-        "La situation humanitaire dans la ville assiégée de Taëz, au Yémen, atteint un seuil critique. La fermeture de la dernière route d'accès empêche l'acheminement de la nourriture, du carburant et du matériel médical, isolant complètement la troisième agglomération du pays.",
-        "Selon les autorités sanitaires locales, les réserves d'anesthésiants sont presque épuisées, ce qui contraindra les hôpitaux à suspendre l'ensemble de leurs activités chirurgicales d'ici une dizaine de jours si aucune aide d'urgence n'est acheminée.",
-        "Cette asphyxie médicale fait suite à l'offensive menée par les rebelles houthis, qui consolident leur emprise sur le gouvernorat stratégique menant au détroit de Bab Al-Mandab, dans l'indifférence relative d'une communauté internationale accaparée par d'autres crises."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T16:00:07Z",
-      "url": "https://www.lemonde.fr/international/article/2026/12/27/au-yemen-dans-la-ville-assiegee-de-taez-le-systeme-de-sante-au-bord-de-la-paralysie-d-ici-a-dix-jours-les-blocs-operatoires-vont-devoir-etre-fermes-faute-d-anesthesiant_6825889_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/16/467/0/5184/2592/644/322/60/0/99c793e_ftp-1-cpirnb0bz9ms-2026-12-16t105854z-1324428641-rc2y8pa51w5r-rtrmadp-3-iran-crisis-yemen-taiz.JPG"
-    },
-    {
-      "id": "pnews-5b681e89c940",
-      "title": "Rogers Communications victime d'une cyberattaque au Canada",
-      "summary": "Le géant des télécommunications canadien prévient ses abonnés internet et TV d'un accès non autorisé à ses systèmes internes.",
-      "paragraphs": [
-        "Le géant canadien des télécommunications Rogers Communications a émis une alerte à l'attention de ses clients à la suite d'une intrusion informatique majeure. Des pirates informatiques sont parvenus à s'introduire dans un système interne stockant des informations sensibles.",
-        "L'entreprise n'a pas encore précisé la nature exacte des volumes de données exfiltrées, mais assure mener des investigations approfondies en collaboration avec les experts en cybersécurité et les autorités fédérales.",
-        "Cet incident met une nouvelle fois en lumière la fragilité des opérateurs de télécommunications nord-américains, devenus des cibles privilégiées pour les campagnes de rançongiciels et le vol de données à grande échelle."
-      ],
-      "author": "Lawrence Abrams",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-27T15:37:46Z",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/27/rogers-header.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2026-12-29-evening",
+      "date": "2026-12-29",
+      "slot": "evening",
+      "slotLabel": "Bilan du Soir",
+      "generatedAt": "2026-12-29T02:03:11Z",
+      "generatedAtParis": "29/12/2026 03:03",
+      "headline": "Tensions géopolitiques majeures à Cuba, tournant réglementaire pour l'IA et cyberattaques en série",
+      "highlights": [
+        "Frappes américaines sur La Havane et onde de choc diplomatique internationale",
+        "Donald Trump laisse passer la loi sur les restrictions d'exportation de puces IA",
+        "Google et les géants de la tech verrouillent l'usage de l'IA face aux risques de piratage"
+      ],
+      "articles": [
+        {
+          "id": "pnews-c0bf960f3367",
+          "title": "Frappes américaines à Cuba : condamnation internationale et rupture des relations",
+          "summary": "Les États-Unis ont frappé des cibles militaires à La Havane, provoquant une condamnation unanime à l'international et la rupture des relations diplomatiques par Cuba.",
+          "paragraphs": [
+            "Dans la nuit, des frappes américaines ont touché une installation militaire portuaire à La Havane, marquant une escalade brutale dans le contentieux historique de près de 70 ans entre les États-Unis et Cuba. Le président Donald Trump justifie cette action par des impératifs de sécurité nationale, évoquant une menace militaire cubaine imminente.",
+            "En réaction, le président cubain Miguel Diaz-Canel a immédiatement annoncé la rupture des relations diplomatiques avec Washington, affirmant que Cuba ne céderait pas sous la contrainte. L'ONU, la Chine, la Russie et l'Iran ont dénoncé une violation manifeste de la souveraineté, tandis que l'Union européenne et plusieurs pays latino-américains appellent d'urgence à la retenue.",
+            "Cette confrontation directe entraîne des répercussions concrètes immédiates, notamment la fermeture de l'espace aérien cubain par les autorités aéronautiques mondiales, perturbant durablement le trafic aérien dans la région des Caraïbes."
+          ],
+          "author": "FRANCE 24",
+          "sourceName": "France 24",
+          "sourceShort": "F24",
+          "sourceColor": "#0086C9",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 9.5,
+          "isBreaking": true,
+          "publishedAt": "2026-12-29T00:46:20Z",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+          "imageUrl": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
+        },
+        {
+          "id": "pnews-15b7a4e9afca",
+          "title": "Trump laisse entrer en vigueur la loi sur le contrôle des exportations de puces IA",
+          "summary": "Donald Trump a annoncé qu'il ne signerait pas le texte restreignant l'accès de la Chine aux puces avancées, tout en le laissant devenir loi.",
+          "paragraphs": [
+            "Le président américain a qualifié la nouvelle législation sur le contrôle des exportations de puces d'intelligence artificielle de « malavisée », estimant qu'elle risquait d'endommager les relations diplomatiques et économiques avec la Chine.",
+            "Plutôt que d'opposer son veto, Donald Trump a choisi de laisser le texte suivre son cours constitutionnel pour devenir formellement une loi fédérale, évitant un bras de fer direct avec le Congrès tout en marquant sa désapprobation politique.",
+            "Cette législation renforce l'arsenal réglementaire américain pour limiter l'accès de Pékin aux semi-conducteurs les plus puissants, un enjeu technologique et stratégique majeur qui continue de structurer les tensions bilatérales."
+          ],
+          "author": "Emma Roth",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 9.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T15:13:10Z",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-ef7a1a5b4d10",
+          "title": "Google interdit l'utilisation de Gemini pour contourner les protocoles de chiffrement",
+          "summary": "Google rejoint Anthropic et OpenAI en intégrant des garde-fous stricts pour empêcher sa technologie Gemini de briser des schémas cryptographiques.",
+          "paragraphs": [
+            "Face aux risques croissants liés au détournement des grands modèles de langage, Google a annoncé le déploiement de mesures de sécurité spécifiques au sein de sa gamme Gemini afin d'interdire l'utilisation de l'IA dans des opérations de cassage de clés cryptographiques.",
+            "Cette mise à jour des politiques d'utilisation acceptable aligne Google sur les postures adoptées par ses principaux concurrents du secteur, OpenAI et Anthropic, soucieux de prévenir l'armement cybernétique de leurs outils.",
+            "Ces restrictions réglementaires internes s'inscrivent dans un contexte de vigilance accrue où les infrastructures d'intelligence artificielle sont de plus en plus ciblées par des groupes malveillants cherchant à automatiser des cyberattaques sophistiquées."
+          ],
+          "author": "Rédaction NASA Breaking News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T15:47:05Z",
+          "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
+        },
+        {
+          "id": "pnews-dab35e2fa912",
+          "title": "Bercy victime d'une nouvelle cyberattaque ciblant les données du plan cadastral",
+          "summary": "Le ministère de l'Économie a confirmé une intrusion sur le service de consultation du cadastre, entraînant une fuite de données en cours d'analyse.",
+          "paragraphs": [
+            "Le site officiel cadastre.gouv.fr fait l'objet d'une interruption prolongée ordonnée par les services de l'État après la découverte d'une faille de sécurité majeure ayant permis un vol de données substantiel.",
+            "La Direction générale des Finances publiques a tenu à rassurer les usagers en précisant que les espaces personnels et professionnels de déclaration et de paiement sur impots.gouv.fr demeurent totalement étanches et non concernés par cet incident.",
+            "Les équipes techniques et les agences de cybersécurité procèdent actuellement à des analyses approfondies pour déterminer la nature exacte des informations dérobées et identifier les auteurs de cette intrusion au cœur des services publics."
+          ],
+          "author": "Rédaction Le Monde Économie",
+          "sourceName": "Le Monde Économie",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.6,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T20:04:39Z",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
+          "imageUrl": "https://img.lemde.fr/2026/09/11/500/0/6000/3000/644/322/60/0/32161c4_ftp-1-huljk38qn5aa-2026-09-11t093419z-396444773-rc2xgnab5qo1-rtrmadp-3-france-budget.JPG"
+        },
+        {
+          "id": "pnews-7ed0495dbc15",
+          "title": "Budget 2027 : un choix cornélien entre aides au logement et avantage fiscal pour 173 000 étu…",
+          "summary": "L'adoption du nouveau budget impose aux familles aisées de trancher entre les APL et la conservation de la demi-part fiscale pour leurs enfants étudiants.",
+          "paragraphs": [
+            "Mesure phare du nouveau cadre budgétaire, les foyers fiscaux dont les revenus par part atteignent ou dépassent 30 000 euros devront arbitrer dès la rentrée 2027 entre le maintien de l'avantage fiscal lié au rattachement de l'étudiant et l'accès de ce dernier aux aides au logement.",
+            "Cette disposition vise à rationaliser les dépenses publiques en ciblant plus strictement les prestations sociales, tablant sur une économie globale estimée à environ 60 millions d'euros pour les finances de l'État.",
+            "L'annonce suscite de vives inquiétudes parmi les associations étudiantes et les familles de la classe moyenne supérieure, qui redoutent un alourdissement de leur charge financière face à la hausse générale du coût de la vie universitaire."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T19:26:02Z",
+          "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/phNjg_SfsfdQ7aNiGucSjtxvIOs/0x219:4256x2613/432x243/filters:format(jpg)/2026/12/28/6b32b798ee5a0341951325.jpg"
+        },
+        {
+          "id": "pnews-9b7b9b9f1b1d",
+          "title": "Campagne de supply chain : neuf versions du package Python adalflow compromises",
+          "summary": "Des pirates informatiques ont injecté des versions malveillantes de la bibliothèque adalflow pour dérober des clés API d'IA et des identifiants cloud.",
+          "paragraphs": [
+            "Un rapport de sécurité a mis en lumière une attaque sophistiquée de type supply chain menée sur le registre PyPI, au cours de laquelle neuf versions de la bibliothèque open-source adalflow ont été piégées en l'espace de deux heures.",
+            "Les charges malveillantes intégrées dans ces versions ciblaient spécifiquement les développeurs en s'emparant discrètement de leurs clés d'authentification pour des services d'intelligence artificielle, des identifiants cloud et des clés SSH.",
+            "Cet incident souligne la vulnérabilité persistante des écosystèmes logiciels open-source, où des composants tiers de confiance peuvent être détournés pour compromettre des infrastructures d'entreprise entières."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.4,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T16:09:24Z",
+          "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg"
+        },
+        {
+          "id": "pnews-d4db1516c4e8",
+          "title": "Aave approuve un financement massif pour résorber la dette liée à l'exploit de Kelp",
+          "summary": "Le protocole DeFi Aave a validé une allocation de 63 millions de dollars pour consolider son bilan après l'incident de sécurité impliquant des prêts en ETH.",
+          "paragraphs": [
+            "La gouvernance du protocole de finance décentralisée Aave a donné son feu vert à l'injection de fonds importants pour accélérer le débouclage de positions de prêts à effet de levier adossées à l'actif rsETH de Kelp DAO.",
+            "Cette décision intervient dans le sillage d'un exploit de grande envergure ayant touché l'écosystème plus tôt dans l'année, forçant les plateformes de prêt à nettoyer leurs bilans pour restaurer la confiance des investisseurs institutionnels et particuliers.",
+            "Si l'opération sécurise la solvabilité globale du protocole, elle soulève des interrogations parmi les contributeurs quant à l'impact à long terme sur les réserves de trésorerie et la stratégie de croissance future de la plateforme."
+          ],
+          "author": "Isabelle Castro",
+          "sourceName": "Cointelegraph",
+          "sourceShort": "CT",
+          "sourceColor": "#B8860B",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T20:56:12Z",
+          "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png"
+        },
+        {
+          "id": "pnews-7a31939b71a3",
+          "title": "L'exploration lunaire s'élargit : près de 40% des nations signent les Accords Artemis",
+          "summary": "À l'aube de 2027, la NASA enregistre une adhésion record aux Accords Artemis, consolidant un cadre multilatéral pour l'exploration pacifique de la Lune.",
+          "paragraphs": [
+            "La NASA aborde la nouvelle année avec un soutien international sans précédent, deux tiers des pays signataires du Traité de l'espace de 1967 s'étant désormais engagés à respecter les principes des Accords Artemis.",
+            "Ce cadre de coopération vise à garantir une exploration lunaire transparente, pacifique et interopérable, posant les bases réglementaires pour l'établissement de bases permanentes sur le satellite naturel de la Terre.",
+            "Cette dynamique diplomatique et scientifique permet aux agences spatiales partenaires de coordonner leurs efforts technologiques tout en affirmant des standards communs face aux ambitions concurrentes dans l'espace extra-atmosphérique."
+          ],
+          "author": "Elizabeth Shaw",
+          "sourceName": "NASA Breaking News",
+          "sourceShort": "NAS",
+          "sourceColor": "#1D4ED8",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T20:58:44Z",
+          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048"
+        },
+        {
+          "id": "pnews-ceb80ababb20",
+          "title": "Quand l'IA générative fragilise la confiance dans la création littéraire et médiatique",
+          "summary": "L'omniprésence des textes générés par IA dans l'édition et la presse pousse les acteurs culturels à durcir leurs critères d'authentification.",
+          "paragraphs": [
+            "De la fiction en ligne aux colonnes de magazines prestigieux, la prolifération de contenus rédigés ou assistés par des modèles de langage s'accompagne d'une crise de confiance inédite au sein de l'écosystème littéraire.",
+            "Plusieurs éditeurs ont récemment dû retirer des ouvrages du marché après des signalements d'utilisation non déclarée d'intelligence artificielle, tandis que des jurys de prix littéraires ajustent leurs règlements pour préserver la valeur de la création humaine.",
+            "Ce phénomène de saturation contraint l'industrie de l'écrit à repenser ses modes de vérification et à valoriser la traçabilité de l'authenticité artistique face à l'automatisation de la production de textes."
+          ],
+          "author": "Gaby Del Valle",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 7.9,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T12:30:00Z",
+          "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-a555b7107f8a",
+          "title": "Rome durcit le ton : l'oubli de la bouteille d'eau pour nettoyer les déjections canines devi…",
+          "summary": "La municipalité de Rome impose de nouvelles règles d'hygiène urbaine obligeant les propriétaires de chiens à rincer les rues sous peine de lourdes sanctions.",
+          "paragraphs": [
+            "Face aux défis récurrents de la propreté urbaine, la ville de Rome a mis en place une obligation stricte pour tous les propriétaires de chiens, qui doivent désormais circuler munis d'une bouteille d'eau pour nettoyer systématiquement les zones souillées par leurs animaux.",
+            "Le non-respect de cette mesure municipale expose les contrevenants à des amendes pouvant s'élever jusqu'à 500 euros, traduisant la volonté des autorités locales de sévir contre les incivilités du quotidien.",
+            "Si la mesure vise à améliorer la salubrité des espaces publics de la capitale italienne, elle susvient de vives discussions et des retours partagés au sein de la communauté des résidents et des propriétaires d'animaux."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 7.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-28T22:41:04Z",
+          "url": "https://www.franceinfo.fr/monde/italie/a-rome-laisser-son-chien-uriner-dans-la-rue-peut-desormais-couter-cher_8347679.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/FDbPj5WM71ykvnzDPzPftvPskpY/43x0:1471x803/432x243/filters:format(jpg)/2026/12/28/6b32d99a7b5e8078391220.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-28-midday",
       "date": "2026-12-28",
