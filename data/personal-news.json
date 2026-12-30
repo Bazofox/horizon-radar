@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T14:38:31Z",
-  "updatedAtParis": "30/12/2026 15:38",
+  "generatedAt": "2026-12-30T18:58:55Z",
+  "updatedAtParis": "30/12/2026 19:58",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -10,13 +10,139 @@
   },
   "articles": [
     {
-      "id": "pnews-cbb9f8e25f6f",
-      "title": "Le FBI ouvre une enquête sur le vol du code source des modèles Gemini de Google",
-      "summary": "Une faille de sécurité a permis à des pirates de dérober le code de modèles d'intelligence artificielle récents de Google.",
+      "id": "pnews-a27f4b4d71f0",
+      "title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS",
+      "summary": "Saisi à un niveau record, le Conseil constitutionnel a validé l'essentiel des textes financiers pour 2027, tout en censurant onze mesures, dont la « taxe lapin ».",
       "paragraphs": [
-        "Le Federal Bureau of Investigation (FBI) s'est saisi de l'enquête concernant la cyberattaque de grande ampleur subie par Google, qui a conduit au vol de codes sources liés à deux versions récentes de ses modèles d'intelligence artificielle Gemini.",
-        "L'incident, survenu durant la période de Noël, a touché un environnement de test isolé où un pirate a exploité des informations d'identification dérobées à un employé pour s'introduire dans les systèmes de l'entreprise.",
-        "Alors que la firme de Mountain View collabore activement avec les agences fédérales pour évaluer l'étendue exacte des données compromises, cet événement met en lumière les risques croissants pesant sur la propriété intellectuelle des technologies d'IA générative."
+        "Le Conseil constitutionnel s'est prononcé sur les projets de loi de finances (PLF) et de financement de la Sécurité sociale (PLFSS) pour 2027, au terme d'un examen marqué par un nombre record de onze saisines après l'adoption des textes via le 49.3.",
+        "Si l'architecture générale et les mesures les plus controversées, telles que le durcissement de la fiscalité sur les indemnités de licenciement, ont été validées par les Sages, plusieurs dispositions ont en revanche été retoquées.",
+        "Parmi les censures notables figure la fameuse « taxe lapin », qui prévoyait de sanctionner financièrement les patients pour les rendez-vous médicaux non honorés. Les textes pourront ainsi être promulgués avant la fin de l'année."
+      ],
+      "author": "Rédaction Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-30T18:20:48Z",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/17/979/0/8000/4000/644/322/60/0/16edb47_upload-1-5x4pcwvtdmej-jmug261216008.jpg"
+    },
+    {
+      "id": "pnews-3d080a0d7aaf",
+      "title": "L'IA détecte des données falsifiées dans des centaines d'études scientifiques",
+      "summary": "Des outils d'intelligence artificielle mettent au jour des anomalies massives dans la recherche mondiale, éclaboussant d'éminents universitaires.",
+      "paragraphs": [
+        "L'utilisation d'outils d'intelligence artificielle par des start-up spécialisées dans l'analyse intègre de la recherche a permis de passer au crible des milliers de publications scientifiques, révélant un taux inquiétant de données falsifiées ou erronées.",
+        "Plusieurs travaux menés par des chercheurs de premier plan, incluant des figures scientifiques de renom comme le prix Nobel de chimie David Baker, se retrouvent directement pointés du doigt par ces révélations.",
+        "Cette découverte jette un trouble profond sur la fiabilité de la littérature académique contemporaine et relance le débat sur la nécessité d'auditer rigoureusement l'intégrité des publications avant leur validation."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T18:37:34Z",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-identifie-des-donnees-falsifiees-dans-des-centaines-de-publications-scientifiques-et-jette-le-doute-sur-le-monde-de-la-recherche_8349734.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/GYZPNaFAbzCHHjtw6NSAbkU-bsY/0x638:5839x3922/432x243/filters:format(jpg)/2026/12/30/6b3547955efbb371514663.jpg"
+    },
+    {
+      "id": "pnews-87f77453c4a7",
+      "title": "Méditerranée : un nombre record de 4 400 migrants morts ou disparus en 2026",
+      "summary": "Le HCR dresse un bilan alarmant de la mortalité sur les routes migratoires maritimes, qui atteint un pic historique sur la dernière décennie.",
+      "paragraphs": [
+        "Le Haut-Commissariat des Nations unies pour les réfugiés (HCR) a publié un bilan dramatique pour l'année 2026, décomptant au moins 4 400 morts ou disparus lors de traversées maritimes périlleuses.",
+        "La situation s'est particulièrement détériorée sur la voie de la Méditerranée orientale, où le nombre de victimes a presque doublé sur les onze premiers mois de l'année par rapport à l'exercice précédent.",
+        "Ces chiffres traduisent la pire crise migratoire en mer depuis plus de dix ans, appelant à une prise de conscience internationale urgente sur la sécurisation des parcours."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T18:18:42Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/30/au-moins-4-400-morts-ou-disparus-sur-les-voies-migratoires-maritimes-en-2026-selon-le-hcr_6826633_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/29/164/0/3095/1547/644/322/60/0/730ec34_ftp-1-vq4wuhkvd21q-afp-e3kz7nr.jpg"
+    },
+    {
+      "id": "pnews-d82574059879",
+      "title": "À Gaza, la poursuite des hostilités malgré l'arrivée au pouvoir de Gadi Eisenkot",
+      "summary": "Malgré l'investiture du nouveau gouvernement israélien, les opérations militaires et le lourd bilan humain se poursuivent dans l'enclave palestinienne.",
+      "paragraphs": [
+        "Près de trois semaines après l'investiture de Gadi Eisenkot à la tête du gouvernement israélien en succédant à Benyamin Nétanyahou, la situation humanitaire et sécuritaire dans la bande de Gaza demeure dramatique.",
+        "Les frappes et les combats se poursuivent quotidiennement, portant le nombre total de victimes palestiniennes à un niveau sans précédent depuis le déclenchement du conflit en octobre 2023.",
+        "Parallèlement, les autorités israéliennes ont confirmé le maintien strict de leur politique d'interdiction d'accès pour la presse étrangère, perpétuant un blocus médiatique total sur la zone."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T18:00:12Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/26/720/0/8640/4320/644/322/60/0/069a564_ftp-1-lrdhthi34tvq-adf70fd8491d431491fcc8333c1ffdb5-1-8379f78d98514ec49c9336affb2b99a1.jpg"
+    },
+    {
+      "id": "pnews-6180cd2230b6",
+      "title": "Viande et miel : le Brésil brandit des menaces de représailles contre l'Union européenne",
+      "summary": "Brasilia hausse le ton face à Bruxelles après le blocage persistant de ses exportations agroalimentaires sur le marché européen.",
+      "paragraphs": [
+        "Les tensions commerciales s'intensifient entre l'Union européenne et le Brésil suite aux restrictions imposées par Bruxelles sur les importations de viande et de miel brésiliens depuis le mois de septembre.",
+        "Le gouvernement brésilien dénonce des mesures disproportionnées et menace à son tour de mettre en œuvre des actions de rétorsion ciblées à l'encontre des produits européens.",
+        "Ce différend illustre la complexité croissante des négociations commerciales internationales, prises entre exigences sanitaires strictes et impératifs diplomatiques."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T17:38:04Z",
+      "url": "https://www.bfmtv.com/economie/replay-emissions/le-18h-eco/video-viande-le-bresil-menace-l-europe-de-represailles_VN-202612300445.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1VmxAhvE6iiX7vTBSg63bxrCKcY=/0x0:1280x720/800x0/images/Viande-le-Bresil-menace-l-Europe-de-represailles-2408838.jpg"
+    },
+    {
+      "id": "pnews-88041659ff8a",
+      "title": "Exploitation critique d'une faille Citrix NetScaler : des milliers de sessions compromises",
+      "summary": "Une campagne de cyberattaques massive a ciblé des milliers d'équipements Citrix NetScaler vulnérables pour contourner l'authentification.",
+      "paragraphs": [
+        "Une vaste campagne d'exploitation menée fin décembre a ciblé près de 9 400 points de terminaison Citrix NetScaler répartis à travers 69 pays, exploitant une vulnérabilité critique de contournement d'authentification répertoriée sous la référence CVE-2026-19490.",
+        "Dotée d'un score de sévérité CVSS de 9.3, cette faille permettait à des attaquants de générer des accès non autorisés de manière fulgurante, compromettant des dizaines de sessions en quelques secondes.",
+        "Les experts en cybersécurité appellent à une application immédiate des correctifs publiés par l'éditeur afin de neutraliser ce risque élevé d'intrusion dans les réseaux d'entreprise."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T15:18:58Z",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg"
+    },
+    {
+      "id": "pnews-cbb9f8e25f6f",
+      "title": "Le FBI enquête sur la cyberattaque visant le code source des modèles Gemini de Google",
+      "summary": "L'agence fédérale américaine s'associe à Google pour enquêter sur le vol de données et de code source concernant des modèles d'intelligence artificielle récents.",
+      "paragraphs": [
+        "Le Federal Bureau of Investigation (FBI) a ouvert une investigation formelle suite à la cyberattaque d'envergure subie par Google, qui a permis à des pirates informatiques de dérober du code source appartenant à deux de ses modèles d'intelligence artificielle Gemini.",
+        "Selon les informations divulguées, l'entreprise technologique collabore activement avec les autorités pour évaluer l'étendue exacte des compromissions et identifier les vecteurs d'intrusion utilisés par les acteurs malveillants.",
+        "Cet incident met une nouvelle fois en lumière la vulnérabilité des géants technologiques face aux menaces ciblées ciblant les actifs stratégiques liés à l'intelligence artificielle générative."
       ],
       "author": "Jess Weatherbed",
       "sourceName": "The Verge AI",
@@ -24,8 +150,8 @@
       "sourceColor": "#C2185B",
       "pillar": "ia-tech",
       "pillarLabel": "IA & Tech",
-      "score": 8.9,
-      "isBreaking": true,
+      "score": 9.0,
+      "isBreaking": false,
       "publishedAt": "2026-12-30T14:28:47Z",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100"
@@ -179,12 +305,12 @@
     },
     {
       "id": "pnews-14b2d5809146",
-      "title": "Nvidia et les fournisseurs de cloud : l'année 2027 sous le signe de l'incertitude",
-      "summary": "Les acteurs du « neocloud », soutenus massivement par Nvidia, s'apprêtent à traverser une période charnière.",
+      "title": "Nvidia et les « néoclouds » : l'écosystème de l'IA face à un tournant critique en 2027",
+      "summary": "Fortement soutenues par le géant des puces, les jeunes structures de cloud computing dédié à l'IA s'apprêtent à traverser une année incertaine.",
       "paragraphs": [
-        "L'écosystème florissant des « neoclouds », ces entreprises qui achètent des puces Nvidia en quantité industrielle pour louer de la puissance de calcul aux développeurs d'IA, fait face à des perspectives financières incertaines pour l'année à venir.",
-        "Construit à coups de financements massifs et de partenariats étroits avec le géant des semi-conducteurs, ce marché pourrait connaître un ralentissement ou des restructurations notables si le rythme des investissements venait à s'ajuster.",
-        "Pour des acteurs majeurs de la location de GPU comme CoreWeave, Lambda ou Nebius, la capacité à diversifier leurs sources de revenus et à pérenniser leurs infrastructures sera déterminante face à un marché en pleine décantation."
+        "L'industrie des « néoclouds » — ces entreprises spécialisées dans l'achat massif de processeurs graphiques Nvidia pour louer de la puissance de calcul aux développeurs d'IA — s'apprête à aborder une année 2027 sous haute tension.",
+        "Ayant bénéficié d'investissements colossaux et d'un soutien indéfectible du fabricant de puces, ces acteurs comme CoreWeave, Lambda ou Nebius doivent désormais prouver leur viabilité économique à long terme dans un marché ultra-concurrentiel.",
+        "Un éventuel désengagement ou un resserrement de la politique d'investissement de Nvidia pourrait fragiliser durablement cet écosystème dépendant d'infrastructures extrêmement capitalistiques."
       ],
       "author": "Elizabeth Lopatto",
       "sourceName": "The Verge AI",
@@ -192,7 +318,7 @@
       "sourceColor": "#C2185B",
       "pillar": "ia-tech",
       "pillarLabel": "IA & Tech",
-      "score": 7.8,
+      "score": 8.5,
       "isBreaking": false,
       "publishedAt": "2026-12-30T13:00:00Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
@@ -200,12 +326,12 @@
     },
     {
       "id": "pnews-1f9dbd873b93",
-      "title": "Un nouveau cheval de Troie macOS cible les outils de développement et d'IA",
-      "summary": "Déguisé en mise à jour Chrome, le malware « RPG Stealer » sévit sur les ordinateurs Apple.",
+      "title": "Un nouveau malware macOS se fait passer pour Chrome pour dérober données et sessions",
+      "summary": "Baptisé RPG Stealer, ce logiciel malveillant cible les utilisateurs de Mac en usurpant les mises à jour légitimes du navigateur de Google.",
       "paragraphs": [
-        "La sécurité des utilisateurs de macOS est mise à rude épreuve avec la découverte d'un nouveau logiciel malveillant baptisé RPG Stealer, qui se fait passer pour une mise à jour légitime du navigateur Google Chrome.",
-        "Une fois installé sur la machine de la victime, le programme malveillant procède au vol systématique de données sensibles, incluant les mots de passe des navigateurs et les identifiants de portefeuilles numériques.",
-        "Spécificité notable de cette menace : elle s'attaque également aux clés d'API et aux identifiants utilisés pour interagir avec des outils de codage basés sur l'intelligence artificielle comme Claude Code ou Codex."
+        "Des chercheurs en cybersécurité ont mis en garde contre la propagation active d'un nouveau cheval de Troie ciblant spécifiquement les systèmes macOS, baptisé RPG Stealer.",
+        "Le logiciel malveillant utilise la ruse d'une fausse mise à jour de Google Chrome pour s'installer discrètement et aspirer des informations sensibles, mots de passe de navigateurs et portefeuilles de cryptomonnaies.",
+        "Il se distingue également par sa capacité à cibler les jetons d'authentification des outils de développement d'intelligence artificielle les plus populaires, représentant une menace directe pour les ingénieurs."
       ],
       "author": "Rédaction The Hacker News",
       "sourceName": "The Hacker News",
@@ -213,7 +339,7 @@
       "sourceColor": "#4338CA",
       "pillar": "sciences-cyber",
       "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.3,
+      "score": 8.2,
       "isBreaking": false,
       "publishedAt": "2026-12-30T11:42:48Z",
       "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
@@ -1142,135 +1268,214 @@
       "publishedAt": "2026-12-29T12:46:39Z",
       "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg"
-    },
-    {
-      "id": "pnews-4176a90c0b04",
-      "title": "Lignes Paris-Clermont et Paris-Toulouse : les tarifs gelés en 2027 face à la qualité de service",
-      "summary": "Le gouvernement annonce le gel des tarifs des trains Intercités sur les axes Paris-Clermont-Ferrand et Paris-Toulouse pour l'année 2027, reconnaissant des retards persistants dans l'amélioration du service.",
-      "paragraphs": [
-        "Face aux difficultés récurrentes et aux critiques des usagers, le ministre des Transports Philippe Tabarot a acté le gel des prix des billets sur les lignes ferroviaires stratégiques reliant Paris à Clermont-Ferrand ainsi qu'à Orléans, Limoges et Toulouse.",
-        "Ces liaisons, qui transportent chaque année près de quatre millions de passagers, continuent de subir de nombreux incidents techniques et des retards pénalisants, en dépit des programmes de rénovation et des investissements annoncés par l'opérateur historique.",
-        "Cette décision intervient alors que le réseau fait face à une contestation croissante sur la ponctualité et le confort des voyageurs, exacerbée par des épisodes récents de blocages prolongés sur les grands axes du sud-est."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T13:14:03Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/transports/la-qualite-du-service-n-est-pas-au-niveau-les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-restent-geles-en-2027_AD-202612290295.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/XxCf7H4iVDtgnm0MSicsNdnJOc8=/0x104:2048x1256/800x0/images/Logo-de-la-SNCF-2352349.jpg"
-    },
-    {
-      "id": "pnews-6577ca1e06b8",
-      "title": "La suite bureautique de Claude : le nouveau terrain de la productivité IA",
-      "summary": "En lançant son propre écosystème de documents partagés, Anthropic franchit un pas de plus vers l'intégration professionnelle de son chatbot.",
-      "paragraphs": [
-        "L'intégration d'outils bureautiques directement au sein des interfaces conversationnelles d'intelligence artificielle redéfinit les habitudes de travail. Avec l'arrivée de fonctionnalités similaires à des suites documentaires, interagir avec l'assistant Claude pour rédiger et partager des fichiers devient une démarche naturelle.",
-        "Cependant, cette convergence soulève des interrogations légitimes sur la standardisation excessive des contenus professionnels et le risque d'une prolifération de textes générés automatiquement sans réelle valeur ajoutée humaine, souvent qualifiée de 'slopification'.",
-        "Pour les entreprises, le défi consistera à exploiter ces gains de productivité sans sacrifier la créativité et la rigueur éditoriale indispensables à une communication professionnelle de qualité."
-      ],
-      "author": "Allison Johnson",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 7.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T13:00:00Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "pnews-ce075e141d40",
-      "title": "Cartel des câbles électriques en Italie : lourde amende de 218 millions d'euros",
-      "summary": "L'Autorité italienne de la concurrence a lourdement sanctionné les principaux fabricants de câbles du pays pour une entente illicite ayant duré un quart de siècle.",
-      "paragraphs": [
-        "L'enquête menée par le régulateur transalpin a mis au jour un système coordonné d'entente anticoncurrentielle orchestré pendant vingt-cinq ans par les acteurs majeurs du secteur pour verrouiller le marché des câbles électriques.",
-        "Estimé à près de 2 milliards d'euros par an, ce marché a été artificiellement faussé au détriment des donneurs d'ordres publics et privés, justifiant le prononcé d'une amende globale de 218 millions d'euros à l'encontre des contrevenants.",
-        "Cette décision s'inscrit dans le cadre du renforcement des contrôles européens et nationaux contre les cartels industriels préjudiciables à la transition énergétique et aux grands chantiers d'infrastructure."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T13:07:49Z",
-      "url": "https://www.bfmtv.com/economie/international/leur-entente-illicite-aura-dure-25-ans-un-interminable-cartel-des-cables-electriques-sanctionne-en-italie_AD-202612290293.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4jg63u3sqP-xixQzRwkCix439e8=/0x11:2048x1163/800x0/images/Cables-electrique-2408333.jpg"
-    },
-    {
-      "id": "pnews-d7c09a614568",
-      "title": "Brèche de sécurité : Red Hat met temporairement hors ligne Ansible Galaxy",
-      "summary": "La plateforme communautaire Ansible Galaxy a été suspendue par Red Hat après la découverte d'une faille de sécurité signalée par des chercheurs en cybersécurité.",
-      "paragraphs": [
-        "Red Hat a pris la décision radicale de couper l'accès à son hub communautaire Ansible Galaxy afin de mener des investigations approfondies sur une faille de sécurité majeure identifiée au cours du week-end par des experts indépendants.",
-        "Cette interruption vise à protéger l'écosystème des développeurs et à empêcher d'éventuelles attaques par rebond exploitant des modules ou des scripts hébergés sur la plateforme de partage de code d'automatisation.",
-        "Les équipes de sécurité s'attachent à identifier l'origine de l'intrusion et à auditer l'ensemble des infrastructures touchées avant d'autoriser une reprise progressive des services pour la communauté open source."
-      ],
-      "author": "Sergiu Gatlan",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T12:28:42Z",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/29/0_Red_Hat_Ansible.jpg"
-    },
-    {
-      "id": "pnews-711573dcb633",
-      "title": "Anthropic désactive un module espion caché dans l'application Claude",
-      "summary": "Face à la bronca des utilisateurs, l'entreprise a retiré un composant logiciel effectuant des requêtes non autorisées sur les appareils.",
-      "paragraphs": [
-        "L'entreprise d'intelligence artificielle Anthropic a annoncé le retrait immédiat d'un module discret intégré au sein de son application de bureau Claude Desktop, après de vives critiques qualifiant l'outil de « logiciel espion ».",
-        "Découvert par un développeur indépendant, ce composant baptisé « Umbr Finch » réalisait plus d'une centaine de requêtes natives sur les systèmes d'exploitation des utilisateurs sans consentement explicite préalable. Anthropic a plaidé pour un test de prévention de la fraude mené sur une minorité de comptes.",
-        "Face à l'ampleur de la polémique sur la protection de la vie privée, la firme a également confirmé son intention de purger des codes similaires de ses applications mobiles sous iOS et Android."
-      ],
-      "author": "Jess Weatherbed",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T11:11:29Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "pnews-cd103dbeb6bf",
-      "title": "Politique de confidentialité PlayStation : la polémique enfle autour de l'entraînement des I…",
-      "summary": "La dernière mise à jour des conditions d'utilisation de Sony pour ses consoles PlayStation intègre de nouvelles règles sur l'exploitation des données des utilisateurs pour entraîner ses intelligences artificielles, sans possibilité de désactivation.",
-      "paragraphs": [
-        "Sony fait face à une levée de boucliers au sein de sa communauté après la modification de sa politique de confidentialité, qui permet désormais à l'entreprise d'utiliser les données personnelles et les habitudes de jeu à des fins d'entraînement pour ses modèles d'intelligence artificielle.",
-        "Contrairement aux pratiques habituelles du secteur, la firme japonaise n'intègre aucun mécanisme d'exclusion (« opt-out ») permettant aux joueurs de refuser que leurs informations soient exploitées de la sorte.",
-        "Cette décision relance le débat sur la souveraineté numérique des utilisateurs et la monétisation agressive des données comportementales par les géants du divertissement et de la tech."
-      ],
-      "author": "g0xA52A2A",
-      "sourceName": "Hacker News",
-      "sourceShort": "HN",
-      "sourceColor": "#E05A2B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 7.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T11:37:46Z",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "imageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png"
     }
   ],
   "briefings": [
+    {
+      "id": "2026-12-30-midday",
+      "date": "2026-12-30",
+      "slot": "midday",
+      "slotLabel": "Point de Midi",
+      "generatedAt": "2026-12-30T18:58:55Z",
+      "generatedAtParis": "30/12/2026 19:58",
+      "headline": "Point de Midi : Le Conseil constitutionnel valide les budgets 2027, le FBI enquête sur la fuite de Gemini",
+      "highlights": [
+        "Validation par le Conseil constitutionnel de l'essentiel des budgets 2027 de l'État et de la Sécurité sociale.",
+        "Le FBI ouvre une enquête sur la cyberattaque et le vol de code source des modèles Gemini de Google.",
+        "Campagne d'exploitation critique ciblant des milliers d'équipements Citrix NetScaler à l'échelle mondiale."
+      ],
+      "articles": [
+        {
+          "id": "pnews-a27f4b4d71f0",
+          "title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS",
+          "summary": "Saisi à un niveau record, le Conseil constitutionnel a validé l'essentiel des textes financiers pour 2027, tout en censurant onze mesures, dont la « taxe lapin ».",
+          "paragraphs": [
+            "Le Conseil constitutionnel s'est prononcé sur les projets de loi de finances (PLF) et de financement de la Sécurité sociale (PLFSS) pour 2027, au terme d'un examen marqué par un nombre record de onze saisines après l'adoption des textes via le 49.3.",
+            "Si l'architecture générale et les mesures les plus controversées, telles que le durcissement de la fiscalité sur les indemnités de licenciement, ont été validées par les Sages, plusieurs dispositions ont en revanche été retoquées.",
+            "Parmi les censures notables figure la fameuse « taxe lapin », qui prévoyait de sanctionner financièrement les patients pour les rendez-vous médicaux non honorés. Les textes pourront ainsi être promulgués avant la fin de l'année."
+          ],
+          "author": "Rédaction Le Monde",
+          "sourceName": "Le Monde",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 9.2,
+          "isBreaking": true,
+          "publishedAt": "2026-12-30T18:20:48Z",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/17/979/0/8000/4000/644/322/60/0/16edb47_upload-1-5x4pcwvtdmej-jmug261216008.jpg"
+        },
+        {
+          "id": "pnews-cbb9f8e25f6f",
+          "title": "Le FBI enquête sur la cyberattaque visant le code source des modèles Gemini de Google",
+          "summary": "L'agence fédérale américaine s'associe à Google pour enquêter sur le vol de données et de code source concernant des modèles d'intelligence artificielle récents.",
+          "paragraphs": [
+            "Le Federal Bureau of Investigation (FBI) a ouvert une investigation formelle suite à la cyberattaque d'envergure subie par Google, qui a permis à des pirates informatiques de dérober du code source appartenant à deux de ses modèles d'intelligence artificielle Gemini.",
+            "Selon les informations divulguées, l'entreprise technologique collabore activement avec les autorités pour évaluer l'étendue exacte des compromissions et identifier les vecteurs d'intrusion utilisés par les acteurs malveillants.",
+            "Cet incident met une nouvelle fois en lumière la vulnérabilité des géants technologiques face aux menaces ciblées ciblant les actifs stratégiques liés à l'intelligence artificielle générative."
+          ],
+          "author": "Jess Weatherbed",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 9.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T14:28:47Z",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-88041659ff8a",
+          "title": "Exploitation critique d'une faille Citrix NetScaler : des milliers de sessions compromises",
+          "summary": "Une campagne de cyberattaques massive a ciblé des milliers d'équipements Citrix NetScaler vulnérables pour contourner l'authentification.",
+          "paragraphs": [
+            "Une vaste campagne d'exploitation menée fin décembre a ciblé près de 9 400 points de terminaison Citrix NetScaler répartis à travers 69 pays, exploitant une vulnérabilité critique de contournement d'authentification répertoriée sous la référence CVE-2026-19490.",
+            "Dotée d'un score de sévérité CVSS de 9.3, cette faille permettait à des attaquants de générer des accès non autorisés de manière fulgurante, compromettant des dizaines de sessions en quelques secondes.",
+            "Les experts en cybersécurité appellent à une application immédiate des correctifs publiés par l'éditeur afin de neutraliser ce risque élevé d'intrusion dans les réseaux d'entreprise."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.9,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T15:18:58Z",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg"
+        },
+        {
+          "id": "pnews-3d080a0d7aaf",
+          "title": "L'IA détecte des données falsifiées dans des centaines d'études scientifiques",
+          "summary": "Des outils d'intelligence artificielle mettent au jour des anomalies massives dans la recherche mondiale, éclaboussant d'éminents universitaires.",
+          "paragraphs": [
+            "L'utilisation d'outils d'intelligence artificielle par des start-up spécialisées dans l'analyse intègre de la recherche a permis de passer au crible des milliers de publications scientifiques, révélant un taux inquiétant de données falsifiées ou erronées.",
+            "Plusieurs travaux menés par des chercheurs de premier plan, incluant des figures scientifiques de renom comme le prix Nobel de chimie David Baker, se retrouvent directement pointés du doigt par ces révélations.",
+            "Cette découverte jette un trouble profond sur la fiabilité de la littérature académique contemporaine et relance le débat sur la nécessité d'auditer rigoureusement l'intégrité des publications avant leur validation."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.7,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T18:37:34Z",
+          "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-identifie-des-donnees-falsifiees-dans-des-centaines-de-publications-scientifiques-et-jette-le-doute-sur-le-monde-de-la-recherche_8349734.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/GYZPNaFAbzCHHjtw6NSAbkU-bsY/0x638:5839x3922/432x243/filters:format(jpg)/2026/12/30/6b3547955efbb371514663.jpg"
+        },
+        {
+          "id": "pnews-14b2d5809146",
+          "title": "Nvidia et les « néoclouds » : l'écosystème de l'IA face à un tournant critique en 2027",
+          "summary": "Fortement soutenues par le géant des puces, les jeunes structures de cloud computing dédié à l'IA s'apprêtent à traverser une année incertaine.",
+          "paragraphs": [
+            "L'industrie des « néoclouds » — ces entreprises spécialisées dans l'achat massif de processeurs graphiques Nvidia pour louer de la puissance de calcul aux développeurs d'IA — s'apprête à aborder une année 2027 sous haute tension.",
+            "Ayant bénéficié d'investissements colossaux et d'un soutien indéfectible du fabricant de puces, ces acteurs comme CoreWeave, Lambda ou Nebius doivent désormais prouver leur viabilité économique à long terme dans un marché ultra-concurrentiel.",
+            "Un éventuel désengagement ou un resserrement de la politique d'investissement de Nvidia pourrait fragiliser durablement cet écosystème dépendant d'infrastructures extrêmement capitalistiques."
+          ],
+          "author": "Elizabeth Lopatto",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T13:00:00Z",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-d82574059879",
+          "title": "À Gaza, la poursuite des hostilités malgré l'arrivée au pouvoir de Gadi Eisenkot",
+          "summary": "Malgré l'investiture du nouveau gouvernement israélien, les opérations militaires et le lourd bilan humain se poursuivent dans l'enclave palestinienne.",
+          "paragraphs": [
+            "Près de trois semaines après l'investiture de Gadi Eisenkot à la tête du gouvernement israélien en succédant à Benyamin Nétanyahou, la situation humanitaire et sécuritaire dans la bande de Gaza demeure dramatique.",
+            "Les frappes et les combats se poursuivent quotidiennement, portant le nombre total de victimes palestiniennes à un niveau sans précédent depuis le déclenchement du conflit en octobre 2023.",
+            "Parallèlement, les autorités israéliennes ont confirmé le maintien strict de leur politique d'interdiction d'accès pour la presse étrangère, perpétuant un blocus médiatique total sur la zone."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.6,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T18:00:12Z",
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/26/720/0/8640/4320/644/322/60/0/069a564_ftp-1-lrdhthi34tvq-adf70fd8491d431491fcc8333c1ffdb5-1-8379f78d98514ec49c9336affb2b99a1.jpg"
+        },
+        {
+          "id": "pnews-6180cd2230b6",
+          "title": "Viande et miel : le Brésil brandit des menaces de représailles contre l'Union européenne",
+          "summary": "Brasilia hausse le ton face à Bruxelles après le blocage persistant de ses exportations agroalimentaires sur le marché européen.",
+          "paragraphs": [
+            "Les tensions commerciales s'intensifient entre l'Union européenne et le Brésil suite aux restrictions imposées par Bruxelles sur les importations de viande et de miel brésiliens depuis le mois de septembre.",
+            "Le gouvernement brésilien dénonce des mesures disproportionnées et menace à son tour de mettre en œuvre des actions de rétorsion ciblées à l'encontre des produits européens.",
+            "Ce différend illustre la complexité croissante des négociations commerciales internationales, prises entre exigences sanitaires strictes et impératifs diplomatiques."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T17:38:04Z",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/le-18h-eco/video-viande-le-bresil-menace-l-europe-de-represailles_VN-202612300445.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1VmxAhvE6iiX7vTBSg63bxrCKcY=/0x0:1280x720/800x0/images/Viande-le-Bresil-menace-l-Europe-de-represailles-2408838.jpg"
+        },
+        {
+          "id": "pnews-87f77453c4a7",
+          "title": "Méditerranée : un nombre record de 4 400 migrants morts ou disparus en 2026",
+          "summary": "Le HCR dresse un bilan alarmant de la mortalité sur les routes migratoires maritimes, qui atteint un pic historique sur la dernière décennie.",
+          "paragraphs": [
+            "Le Haut-Commissariat des Nations unies pour les réfugiés (HCR) a publié un bilan dramatique pour l'année 2026, décomptant au moins 4 400 morts ou disparus lors de traversées maritimes périlleuses.",
+            "La situation s'est particulièrement détériorée sur la voie de la Méditerranée orientale, où le nombre de victimes a presque doublé sur les onze premiers mois de l'année par rapport à l'exercice précédent.",
+            "Ces chiffres traduisent la pire crise migratoire en mer depuis plus de dix ans, appelant à une prise de conscience internationale urgente sur la sécurisation des parcours."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.4,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T18:18:42Z",
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/au-moins-4-400-morts-ou-disparus-sur-les-voies-migratoires-maritimes-en-2026-selon-le-hcr_6826633_3210.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/29/164/0/3095/1547/644/322/60/0/730ec34_ftp-1-vq4wuhkvd21q-afp-e3kz7nr.jpg"
+        },
+        {
+          "id": "pnews-1f9dbd873b93",
+          "title": "Un nouveau malware macOS se fait passer pour Chrome pour dérober données et sessions",
+          "summary": "Baptisé RPG Stealer, ce logiciel malveillant cible les utilisateurs de Mac en usurpant les mises à jour légitimes du navigateur de Google.",
+          "paragraphs": [
+            "Des chercheurs en cybersécurité ont mis en garde contre la propagation active d'un nouveau cheval de Troie ciblant spécifiquement les systèmes macOS, baptisé RPG Stealer.",
+            "Le logiciel malveillant utilise la ruse d'une fausse mise à jour de Google Chrome pour s'installer discrètement et aspirer des informations sensibles, mots de passe de navigateurs et portefeuilles de cryptomonnaies.",
+            "Il se distingue également par sa capacité à cibler les jetons d'authentification des outils de développement d'intelligence artificielle les plus populaires, représentant une menace directe pour les ingénieurs."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T11:42:48Z",
+          "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-morning",
       "date": "2026-12-30",
