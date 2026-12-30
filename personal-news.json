@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T23:53:15Z",
-  "updatedAtParis": "30/12/2026 00:53",
+  "generatedAt": "2026-12-30T01:48:51Z",
+  "updatedAtParis": "30/12/2026 02:48",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -31,6 +31,27 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/R7bvQ6VP-2TCzcSzdIvpWvXTSfg/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/29/6b3439e26367d926519884.jpg"
     },
     {
+      "id": "pnews-eceb2090498e",
+      "title": "Google victime d’un vol de secrets de fabrication de l'IA Gemini 4",
+      "summary": "Le géant de la tech fait face à une compromission majeure de ses modèles de pointe, orchestrée via une vulnérabilité d'identifiant d'employé.",
+      "paragraphs": [
+        "Google collabore activement avec le FBI pour identifier l'auteur d'un vol de secrets industriels concernant les modèles d'intelligence artificielle Gemini 4. L'intrusion a permis d'accéder à un espace en ligne hautement sécurisé et isolé, dédié exclusivement aux tests.",
+        "L'attaque a exploité une faille liée à un identifiant d'employé, mettant en lumière les risques croissants de cyberespionnage industriel pesant sur les infrastructures des laboratoires d'IA les plus avancés au monde.",
+        "Cet incident relance les débats sur la sécurité des données critiques de l'IA générative, alors que la course au leadership technologique aiguise les convoitises de acteurs étatiques et criminels."
+      ],
+      "author": "Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.5,
+      "isBreaking": true,
+      "publishedAt": "2026-12-29T22:59:23Z",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
+      "imageUrl": "https://img.lemde.fr/2026/10/13/305/0/5000/2500/644/322/60/0/140454f_ftp-1-ptvclipshr9i-2026-10-13t160324z-1336090057-rc29yjada4c6-rtrmadp-3-google-ai.JPG"
+    },
+    {
       "id": "pnews-7928b3009395",
       "title": "Frappes américaines à Cuba : vifs échanges et condamnation à l'ONU",
       "summary": "Au lendemain des frappes menées par les États-Unis sur l'île, le Conseil de sécurité de l'ONU s'est réuni en urgence. Secrétaire général et puissances étrangères dénoncent une violation du droit international.",
@@ -50,6 +71,90 @@
       "publishedAt": "2026-12-29T20:40:58Z",
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "pnews-2942c9d6d568",
+      "title": "Congo-Brazzaville : libération des figures de l'opposition Mokoko et Okombi",
+      "summary": "Condamnés en 2018 et 2019 à de lourdes peines, l'ex-chef d'état-major et l'ancien ministre ont bénéficié d'une grâce présidentielle.",
+      "paragraphs": [
+        "Jean-Marie Michel Mokoko et André Okombi Salissa, figures majeures de l'opposition congolaise et anciens candidats à l'élection présidentielle de 2016, ont été libérés après plusieurs années de détention. Ils purgeraient initialement des peines de vingt ans de prison.",
+        "Leur élargissement fait suite à une grâce accordée par le président Denis Sassou Nguesso, ouvrant potentiellement la voie à un apaisement du climat politique dans le pays après une longue période de tensions institutionnelles.",
+        "Cette décision surprise est saluite par les avocats et les défenseurs des droits humains, qui espéraient de longue date une réouverture du dialogue démocratique au Congo-Brazzaville."
+      ],
+      "author": "Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T01:14:45Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html",
+      "imageUrl": "https://img.lemde.fr/2020/07/03/133/0/4818/2409/644/322/60/0/17da4aa_275716713-RTS1R0C9.JPG"
+    },
+    {
+      "id": "pnews-db1c16009c30",
+      "title": "Tensions Washington-La Havane : Donald Trump salue les discussions avec Cuba",
+      "summary": "Malgré des frappes récentes et des passes d'armes à l'ONU, des canaux diplomatiques secrets ou directs se maintiennent.",
+      "paragraphs": [
+        "Le président américain Donald Trump a qualifié d'« extrêmement bonnes » les discussions en cours menées par son secrétaire d'État Marco Rubio avec les autorités cubaines, évoquant des échanges permanents.",
+        "Côté américain, l'administration affirme avoir agi pour parer une menace militaire, tandis que les alliés européens expriment leurs inquiétudes face à la ligne dure adoptée par Washington.",
+        "La Havane maintient une position de fermeté, affirmant refuser de négocier sous la contrainte, malgré la persistance de pourparlers de haut niveau pour tenter de désamorcer la crise."
+      ],
+      "author": "Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T00:44:11Z",
+      "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/30/1286/0/8179/4089/644/322/60/0/daad6df_ftp-1-nh794r4ptf2a-afp-e3m67h7.jpg"
+    },
+    {
+      "id": "pnews-d7fe347c719b",
+      "title": "Décès de Paul Jorion, l'économiste qui avait flairé les subprimes",
+      "summary": "Anthropologue et essayiste belge, il s'était imposé comme une figure critique impitoyable de la finance globalisée.",
+      "paragraphs": [
+        "Paul Jorion est décédé à l'âge de laisser derrière lui une œuvre dense consacrée aux mécanismes pervers de l'économie moderne et aux dérives du capitalisme financier.",
+        "Ancien enseignant à Bruxelles et Cambridge, il avait acquis une notoriété internationale en anticipant avec une précision redoutable la crise des subprimes de 2008.",
+        "Intellectuel iconoclaste, il n'avait cessé d'alerter sur les risques systémiques liés à la financiarisation à outrance et, plus récemment, sur les bouleversements éthiques induits par l'intelligence artificielle."
+      ],
+      "author": "Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T00:56:50Z",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/deces-de-paul-jorion-anthropologue-et-economiste-belge-qui-avait-anticipe-la-crise-des-subprimes_6826450_3382.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/30/113/0/4256/2128/644/322/60/0/484cc79_upload-1-xrjobb1ubyvn-afp-20101208-par3649548-v2001-highres-interneteconomiefinance.jpg"
+    },
+    {
+      "id": "pnews-5b926aec32f8",
+      "title": "Le Brésil menace l'UE de représailles après l'interdiction de sa viande",
+      "summary": "Brasilia dénonce des barrières commerciales discriminatoires et prépare des mesures de réciprocité.",
+      "paragraphs": [
+        "L'Union européenne ayant fermé son marché aux exportations de viande et de miel en provenance du Brésil, le gouvernement brésilien monte au créneau pour contester vigoureusement cette décision.",
+        "Brasilia qualifie ces interdictions de mesures discriminatoires et injustifiées, annonçant son intention de mobiliser tous les leviers juridiques à sa disposition au niveau international.",
+        "Ce nouveau différend commercial illustre les crispations croissantes autour des normes phytosanitaires et environnementales exigées par Bruxelles pour l'accès au marché européen."
+      ],
+      "author": "Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T00:36:25Z",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/30/308/0/3691/1845/644/322/60/0/b3d061d_upload-1-t5yvtf3o2frk-2026-01-07t120046z-1746562632-rc2ciia39i7c-rtrmadp-3-global-beef-brazil.JPG"
     },
     {
       "id": "pnews-4a0304f6d128",
@@ -115,6 +220,27 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/IsKvDKShFJzL77Z2qVStxrmsnVA/0x267:4648x2881/432x243/filters:format(jpg)/2026/12/29/6b342fd1bbf70192449811.jpg"
     },
     {
+      "id": "pnews-f8c877cc7fa4",
+      "title": "Meta : le directeur de l'IA critique vertement les capacités humaines",
+      "summary": "Des propos tenus en privé par Alexandr Wang relancent le débat sur la vision transhumaniste des dirigeants de la tech.",
+      "paragraphs": [
+        "Lors d'un événement privé devant des fondateurs de start-up, Alexandr Wang, le chef de l'intelligence artificielle de Meta, a tenu des propos provocateurs quant aux limites de l'intelligence humaine face à l'essor des systèmes autonomes.",
+        "Selon des enregistrements révélés par la presse, le dirigeant anticipe une société post-travail où les capacités cognitives des machines dépasseront irrémédiablement celles de leurs concepteurs.",
+        "Ces déclarations illustrent le fossé grandissant entre le discours public aseptisé des grands groupes technologiques et le pragmatisme parfois brutal affiché en interne concernant l'obsolescence programmée du travail humain."
+      ],
+      "author": "The Verge",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T22:44:41Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
       "id": "pnews-953c8edeb72d",
       "title": "La plateforme de prêt décentralisé Save ferme ses portes après un piratage",
       "summary": "Frappé par une faille de sécurité d'un montant de 10 000 dollars, le protocole Solana met un terme à cinq années d'activité.",
@@ -155,6 +281,27 @@
       "publishedAt": "2026-12-29T20:36:45Z",
       "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
       "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/29/papercut.jpg"
+    },
+    {
+      "id": "pnews-397c394d7d41",
+      "title": "Cyberattaque du cadastre français : 35 millions de propriétaires menacés",
+      "summary": "Un pirate revendique le vol de millions d'enregistrements fonciers, exposant une vaste base de données personnelles.",
+      "paragraphs": [
+        "La base de données du cadastre français fait l'objet d'une fuite massive après une cyberattaque d'envergure, selon les révélations d'un site spécialisé dans l'alerte aux compromissions.",
+        "Le pirate à l'origine de l'opération affirme avoir dérobé près de 81 millions d'enregistrements, dont environ 35 millions d'identifiants directement associés à des personnes physiques.",
+        "Cette violation soulève de graves interrogations quant à la robustesse de la protection des données administratives des citoyens français face aux vagues répétées de piratage des services publics."
+      ],
+      "author": "Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-29T21:13:55Z",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/apres-la-cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-selon-un-site-specialise_8349053.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/pPJxZjfWoXLH0DJr8pTbYeOQR94/0x204:3921x2409/432x243/filters:format(jpg)/2026/12/29/6b3420f3d7ba7762363066.jpg"
     },
     {
       "id": "pnews-9228559bb965",
@@ -1121,153 +1268,6 @@
       "publishedAt": "2026-12-28T19:26:02Z",
       "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/phNjg_SfsfdQ7aNiGucSjtxvIOs/0x219:4256x2613/432x243/filters:format(jpg)/2026/12/28/6b32b798ee5a0341951325.jpg"
-    },
-    {
-      "id": "pnews-769f87ec4ab5",
-      "title": "Alerte critique : HaloPSA exhorte ses utilisateurs à déconnecter leurs serveurs",
-      "summary": "Une faille zero-day critique exploitée activement dans la nature pousse l'éditeur à recommander une déconnexion immédiate des plateformes auto-hébergées.",
-      "paragraphs": [
-        "Les équipes de HaloPSA publient un avertissement pressant à l'attention des fournisseurs de services gérés (MSP) utilisant des instances auto-hébergées de leur logiciel, suite à la publication en ligne d'un exploit fonctionnel.",
-        "La vulnérabilité zero-day permet à des attaquants de compromettre l'intégrité des serveurs non patchés, constituant une porte d'entrée royale vers les réseaux des clients de ces prestataires informatiques.",
-        "Une migration d'urgence hors ligne des environnements vulnérables est exigée en attendant le déploiement de correctifs de sécurité robustes."
-      ],
-      "author": "BleepingComputer",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 7.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T19:59:35Z",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/10/21/cloud-servers.jpg"
-    },
-    {
-      "id": "pnews-ec83ee15fccb",
-      "title": "Le site des données cadastrales français frappé par une cyberattaque",
-      "summary": "La Direction générale des Finances publiques a confirmé l'incident tout en rassurant sur l'étanchéité des portails fiscaux des particuliers.",
-      "paragraphs": [
-        "Le site internet gérant les données cadastrales a fait l'objet d'une cyberattaque d'envergure, poussant les équipes techniques à isoler les systèmes pour contenir la brèche et évaluer l'étendue des dégâts.",
-        "L'administration fiscale a toutefois tenu à apaiser les craintes en garantissant que les espaces sécurisés des particuliers et des professionnels sur impots.gouv.fr demeurent totalement hermétiques à cette incursion.",
-        "L'incident met une nouvelle fois en lumière la vulnérabilité des portails publics périphériques face à la menace persistante d'exfiltration de données administratives sensibles."
-      ],
-      "author": "Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T19:37:27Z",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-des-donnees-cadastrales-victime-d-une-cyberattaque_8347592.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/LGN23s3xS-3IrRAchQwl3w2A8lU/0x302:5808x3569/432x243/filters:format(jpg)/2026/08/08/6a76e6be8f1f3251959310.jpg"
-    },
-    {
-      "id": "pnews-38f64de8fad9",
-      "title": "L'or enregistre sa pire année depuis 2013 tandis que le bitcoin vacille",
-      "summary": "Les marchés des métaux précieux et des cryptomonnaies subissent des pressions baissières notables en fin d'année.",
-      "paragraphs": [
-        "Le marché de l'or traverse une période difficile, s'acheminant vers sa pire performance annuelle depuis 2013. Malgré des achats réguliers de la part de certaines banques centrales, le métal jaune a souffert de conditions macroéconomiques défavorables.",
-        "Du côté des actifs numériques, le bitcoin et les produits dérivés associés, tels que les ETF spot aux États-Unis, font face à des flux de capitaux sortants inédits, marquant un coup d'arrêt après plusieurs exercices de forte euphorie.",
-        "Ces tendances reflètent la prudence accrue des investisseurs institutionnels et particuliers face à un environnement financier mondial marqué par l'instabilité et la réévaluation des risques."
-      ],
-      "author": "Cointelegraph by Jona Jaupi",
-      "sourceName": "Cointelegraph",
-      "sourceShort": "CT",
-      "sourceColor": "#B8860B",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T19:17:10Z",
-      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg"
-    },
-    {
-      "id": "pnews-c4902c59789a",
-      "title": "Tensions transatlantiques : Trump tacle Macron après les critiques françaises sur Cuba",
-      "summary": "En réaction aux condamnations de Paris, Donald Trump a vertement enjoint le président français de recentrer son attention sur les affaires intérieures.",
-      "paragraphs": [
-        "L'Elysée avait qualifié l'action militaire américaine à La Havane de violation flagrante du droit international, provoquant l'ire immédiate du locataire de la Maison-Blanche.",
-        "Interpellé sur cette position, Donald Trump a publiquement conseillé à Emmanuel Macron de se concentrer en priorité sur la gestion de la France plutôt que de s'immiscer dans les dossiers cubains.",
-        "Cet échange verbal illustre la fracture diplomatique grandissante entre Washington et ses alliés européens traditionnels face aux méthodes unilatérales de l'administration américaine."
-      ],
-      "author": "Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T19:19:55Z",
-      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-sur-cuba-donald-trump-appelle-emmanuel-macron-a-se-concentrer-sur-la-france-plutot-que-sur-cuba_8347568.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/qTYGNN1Rdd3opvxSISFqSoN5SEc/0x412:1200x1087/432x243/filters:format(jpg)/2026/12/28/6b32b27153f0d857908191.jpg"
-    },
-    {
-      "id": "pnews-5a9be909f527",
-      "title": "Viol de l'espace aérien finlandais : Poutine invoque une « défaillance technique » auprès d'…",
-      "summary": "Vladimir Poutine a contacté son homologue finlandais pour lui confirmer qu'un missile russe avait pénétré l'espace aérien de l'OTAN par accident, un incident inédit depuis la Seconde Guerre mondiale.",
-      "paragraphs": [
-        "L'incident diplomatique et militaire survenu le 23 décembre dernier connaît un premier rebondissement officiel. Lors d'un échange téléphonique à son initiative, le président russe Vladimir Poutine a admis auprès du président finlandais Alexander Stubb qu'un missile de croisière avait bien violé la frontière aérienne finlandaise.",
-        "Pour justifier cette incursion, le Kremlin a défendu la thèse d'une simple « défaillance technique », cherchant ainsi à désamorcer les tensions avec les pays de l'Union européenne et l'Alliance atlantique qui avaient immédiatement condamné l'acte avec la plus grande fermeté.",
-        "Le chef de l'État finlandais a toutefois tenu à rappeler la gravité de cet événement inédit depuis la fin de la Seconde Guerre mondiale. Il a prévenu Moscou qu'aucune intrusion de cette nature ne saurait être tolérée à l'avenir, maintenant le niveau de vigilance des forces de défense à son maximum."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T17:00:38Z",
-      "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/PYLPs9MEEwiDFzc07UTKREnOa80/0x0:4888x2749/432x243/filters:format(jpg)/2026/12/28/6b3288f103933068455593.jpg"
-    },
-    {
-      "id": "pnews-692b99ff4a16",
-      "title": "Bilan à Gaza : l'ONU juge fiables les chiffres faisant état de 75 000 Palestiniens tués",
-      "summary": "Les autorités de l'enclave ont actualisé le bilan des victimes des opérations militaires menées par Israël, un décompte validé par l'Organisation des Nations unies.",
-      "paragraphs": [
-        "Un nouveau bilan officiel publié par les autorités de l'enclave palestinienne fait état de 75 000 morts depuis le début de la guerre, auxquels s'ajoutent des milliers de personnes toujours portées disparues sous les décombres.",
-        "Ce décompte comptabilise exclusivement les décès directement imputables aux opérations militaires menées par l'armée israélienne, excluant de fait les victimes collatérales de la famine, du froid, des maladies ou de l'effondrement des structures sanitaires.",
-        "Malgré la complexité du terrain, ces statistiques transmises par l'enclave continuent d'être considérées comme rigoureuses et fiables par les observateurs de l'ONU, témoignant de l'ampleur humanitaire dramatique du conflit en cours."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T17:03:28Z",
-      "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-milliers-de-personnes-toujours-portees-disparues-le-nombre-de-palestiniens-tues-a-gaza-atteint-75-000-selon-le-decompte-du-ministere-de-la-sante-de-l-enclave_8347403.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/n2gRNa0beunzZmsyQXWRmEUIp_c/0x516:4961x3307/432x243/filters:format(jpg)/2026/12/28/6b3293cec2b3d881949431.jpg"
-    },
-    {
-      "id": "pnews-9a1e48027e23",
-      "title": "Cybersécurité : des attaquants dérobent une clé maîtresse d'infrastructure IA et créent un p…",
-      "summary": "Une campagne malveillante sophistiquée a ciblé des environnements d'intelligence artificielle, compromettant des clés d'API et créant des accès illimités dotés de budgets considérables.",
-      "paragraphs": [
-        "Des chercheurs en cybersécurité ont révélé l'existence d'une cyberattaque d'envergure menée contre des infrastructures d'intelligence artificielle de premier plan. Les acteurs malveillants ont notamment réussi à subtiliser une clé maîtresse LiteLLM pour générer des comptes virtuels dotés d'un budget fictif d'un million de dollars.",
-        "Cette incursion met en lumière la vulnérabilité croissante des écosystèmes d'IA, pris d'assaut par des pirates informatiques cherchant à s'emparer d'identifiants cloud et de secrets d'entreprise hébergés sur des plateformes de développement.",
-        "Face à ces menaces persistantes, les entreprises éditrices de solutions logicielles et de grands modèles de langage renforcent en urgence leurs protocoles de sécurité, tandis que les experts appellent à une traçabilité accrue des jetons d'authentification."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T16:27:40Z",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg"
     }
   ],
   "briefings": [
