@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T01:48:51Z",
-  "updatedAtParis": "30/12/2026 02:48",
+  "generatedAt": "2026-12-30T12:39:04Z",
+  "updatedAtParis": "30/12/2026 13:39",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,216 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-f7f0fd81e172",
+      "title": "Vague de cyberattaques : Lecornu promet d'accélérer la sécurisation de l'État",
+      "summary": "Face à l'industrialisation des cyberattaques dopée par l'intelligence artificielle, le Premier ministre Sébastien Lecornu annonce une accélération de la sécurisation des infrastructures informatiques publiques.",
+      "paragraphs": [
+        "Le Premier ministre a reconnu que les capacités de cyberdéfense françaises et internationales sont mises à rude épreuve par une industrialisation massive des attaques menées à l'aide de l'intelligence artificielle.",
+        "Cette prise de parole intervient alors que plusieurs institutions font face à des intrusions ciblées, soulignant la vulnérabilité persistante des réseaux de l'administration face à des menaces de plus en plus sophistiquées.",
+        "Le gouvernement entend donc rehausser en urgence le niveau d'exigence technique et opérationnel pour protéger les systèmes critiques de l'État contre ces offensives permanentes."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-30T12:35:08Z",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/yePBv-Oa8gFU-PqyLod6HwwdNbY/0x53:1024x629/432x243/filters:format(jpg)/2026/12/30/6b34f6ad652dc262873320.jpg"
+    },
+    {
+      "id": "pnews-3fa83563a4c8",
+      "title": "Piratage des sites de l'Assemblée nationale et des élections législatives",
+      "summary": "Les sites institutionnels de l'Assemblée nationale et des élections législatives ont été la cible d'une cyberattaque par défaçage dans la nuit.",
+      "paragraphs": [
+        "Une enquête a été ouverte après l'intrusion survenue dans la nuit de mardi à mercredi, qui a temporairement rendu inaccessibles les plateformes officielles et modifié leur page d'accueil avec un message de revendication.",
+        "Cet incident s'inscrit dans un contexte national particulièrement tendu sur le plan numérique, marqué par une recrudescence d'actions malveillantes visant des symboles de la République.",
+        "Les équipes techniques et les services spécialisés s'attellent à auditer l'étendue des dégâts potentiels et à restaurer l'intégrité des services en ligne concernés."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T11:52:33Z",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/-VaGKT8yVNxtv6iP0ZA09KnA5DM/0x285:4931x3059/432x243/filters:format(jpg)/2026/12/30/6b34f01d58b97357848677.jpg"
+    },
+    {
+      "id": "pnews-73fbe9bcc180",
+      "title": "Donald Trump réaffirme sa volonté de \"libérer\" Cuba lors d'un sommet",
+      "summary": "Aux côtés d'alliés latino-américains, Donald Trump a défendu son action contre Cuba et promis d'éradiquer l'influence communiste dans la région.",
+      "paragraphs": [
+        "Lors d'un sommet en Floride, l'ancien président américain a justifié sa ligne dure face à La Havane, s'engageant à œuvrer pour un changement de régime sur l'île caraïbéenne.",
+        "Cette posture agressive s'accompagne d'une attention accrue des services de renseignement américains, qui pointent du doigt la position stratégique de Cuba pour des activités d'écoute et d'espionnage.",
+        "Ces déclarations renforcent les incertitudes diplomatiques et économiques dans la zone caraïbe et sud-américaine, ravivant les tensions de la guerre froide."
+      ],
+      "author": "FRANCE24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T12:01:41Z",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
+      "imageUrl": "https://s.france24.com/media/display/8e6a6016-0448-11f2-b9cb-b345180e84f4/w:1024/p:16x9/Screenshot-2026-12-30-125240.png"
+    },
+    {
+      "id": "pnews-1f9dbd873b93",
+      "title": "MacOS : un redoutable malware se fait passer pour une mise à jour de Chrome",
+      "summary": "Baptisé RPG Stealer, un nouveau logiciel malveillant cible les utilisateurs de Mac en volant mots de passe, portefeuilles crypto et identifiants d'outils d'IA.",
+      "paragraphs": [
+        "Découvert par les chercheurs en cybersécurité de Jamf Threat Labs, ce trojan se dissimule sous les traits d'une mise à jour légitime de Google Chrome pour tromper la vigilance des utilisateurs.",
+        "Une fois installé, le malware est capable de siphonner des données sensibles variées, incluant des clés de chiffrement, des accès à des cryptomonnaies et des identifiants liés à des assistants de codage par IA.",
+        "Cette menace met en lumière la diversification des vecteurs d'attaque visant spécifiquement l'écosystème macOS et les environnements de développement."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T11:42:48Z",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg"
+    },
+    {
+      "id": "pnews-44abcd2fbfd4",
+      "title": "Tensions entre le Tchad et le Niger sur fond de menace terroriste",
+      "summary": "Après une attaque meurtrière de Boko Haram ayant coûté la vie à 56 soldats tchadiens, N'Djamena accuse Niamey d'abriter les assaillants, poussant l'Algérie à entamer une médiation.",
+      "paragraphs": [
+        "Les relations diplomatiques entre le Tchad et le Niger traversent une zone de turbulences aiguë suite à un raid jihadiste sanglant qui a endeuillé l'armée tchadienne la semaine dernière.",
+        "Le président Mahamat Idriss Déby affirme que les terroristes provenaient du territoire nigérien, alimentant la suspicion mutuelle au Sahel.",
+        "Face à cette escalade verbale et sécuritaire, l'Algérie tente de mener une médiation diplomatique pour éviter un embrasement régional aux conséquences dramatiques."
+      ],
+      "author": "David RICH",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T11:55:04Z",
+      "url": "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire",
+      "imageUrl": "https://s.france24.com/media/display/ce144e76-03d4-11f2-a6f4-59ec80bf33d0/w:1024/p:16x9/mix.png"
+    },
+    {
+      "id": "pnews-7f4711659b60",
+      "title": "Leboncoin, Vinted : l'Urssaf obtient un droit de regard accru sur les vendeurs",
+      "summary": "Un nouveau décret permet à l'Urssaf de collecter davantage de données sur les plateformes de revente pour traquer les activités professionnelles dissimulées.",
+      "paragraphs": [
+        "Le dispositif vise à identifier plus efficacement les utilisateurs générant des revenus réguliers sur des sites comme Leboncoin ou Vinted sans s'acquitter des déclarations sociales obligatoires.",
+        "Les autorités disposent désormais d'outils juridiques renforcés pour contacter ces vendeurs et vérifier la nature commerciale de leurs transactions en ligne.",
+        "Cette mesure s'inscrit dans la volonté de réguler la fiscalité de l'économie collaborative et de lutter contre la concurrence déloyale face au commerce traditionnel."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.1,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T12:06:32Z",
+      "url": "https://www.franceinfo.fr/economie/impots/leboncoin-vinted-pourquoi-l-urssaf-peut-desormais-obtenir-plus-de-donnees-sur-les-vendeurs_8349923.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/_rDpO-cBujnv6RMhjmRJ5kTscmc/0x205:3936x2419/432x243/filters:format(jpg)/2026/12/24/6b2d0f3f2973d678904273.jpg"
+    },
+    {
+      "id": "pnews-de5dbf4723f8",
+      "title": "Près d'un milliard de dollars en Bitcoin rattachés à Satoshi Nakamoto",
+      "summary": "Une analyse approfondie de l'activité minière historique du réseau Bitcoin suggère l'existence d'un nouveau magot de 20 800 BTC potentiellement détenu par le créateur anonyme.",
+      "paragraphs": [
+        "L'examen mené par des experts de Coinbase met en lumière des portefeuilles inactifs datant des tout premiers jours de la cryptomonnaie, présentant des signatures minières caractéristiques.",
+        "Si l'attribution à Satoshi Nakamoto reste hypothétique, la découverte de ces réserves endormies ravive le fantasme de mouvements de fonds majeurs sur le marché des actifs numériques.",
+        "Cette étude intervient alors que le secteur crypto cherche à consolider ses liens avec la finance traditionnelle et à anticiper les dynamiques de marché pour l'année à venir."
+      ],
+      "author": "Cointelegraph by Helen Partz",
+      "sourceName": "Cointelegraph",
+      "sourceShort": "CT",
+      "sourceColor": "#B8860B",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T11:44:23Z",
+      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg"
+    },
+    {
+      "id": "pnews-31bbcc2676e9",
+      "title": "L'Union européenne instaure enfin sa loi contre la déforestation importée",
+      "summary": "Longtemps reporté, le règlement européen visant à interdire la commercialisation de produits issus de la déforestation entre en application, salué par les ONG.",
+      "paragraphs": [
+        "Ce texte majeur impose aux entreprises prouvant l'origine non-déforestée de matières premières clés comme le cacao, le café ou le bois d'accéder au marché communautaire.",
+        "Bien que les organisations environnementales applaudissent cette avancée réglementaire historique, elles regrettent l'existence de failles et de compromis dans son application finale.",
+        "Les multinationales vont devoir adapter en profondeur leurs chaînes d'approvisionnement mondiales pour se conformer à ces exigences de traçabilité intransigeantes."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T11:51:35Z",
+      "url": "https://www.franceinfo.fr/environnement/c-est-une-vraie-avancee-la-loi-contre-la-deforestation-importee-dans-l-ue-est-saluee-par-les-ong-meme-si-elle-reste-incomplete_8349635.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/7b-bU2wlxIKYWj8tUwRS5ahl6rQ/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/30/6b34d6d4d6faa707385184.jpg"
+    },
+    {
+      "id": "pnews-5faf72604248",
+      "title": "Missiles russes en Ukraine : la France n'exclut pas une interception",
+      "summary": "Le chef d'état-major de l'armée de l'air a évoqué l'hypothèse d'une interception par la France de missiles russes dans le ciel ukrainien, suscitant une vive réaction de Moscou.",
+      "paragraphs": [
+        "Interrogé sur le rôle potentiel de l'armée française face aux frappes aériennes, le général Jérôme Bellanger a indiqué qu'une réflexion était menée concernant l'interception de projectiles russes au-dessus de l'Ukraine.",
+        "Cette option stratégique marque une potentielle évolution de l'implication des partenaires occidentaux dans la protection du territoire ukrainien face aux bombardements massifs.",
+        "La Russie a immédiatement qualifié cette éventualité de démarche hautement conflictuelle, risquant d'accroître encore les tensions géopolitiques en Europe."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T10:35:54Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/defense/il-faut-reflechir-la-france-n-exclut-pas-l-interception-de-missiles-russes-dans-le-ciel-ukrainien-la-russie-evoque-une-demarche-hautement-conflictuelle_AV-202612300264.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SjnPjjsmWD4TawhzLaWZ2ElSkU8=/0x106:2048x1258/800x0/images/Le-chef-d-etat-major-de-l-armee-de-l-air-et-de-l-espace-general-Jerome-Bellanger-le-12-janvier-2026-2408669.jpg"
+    },
+    {
+      "id": "pnews-488180969009",
+      "title": "Des milliers d'iPhones infectés par un logiciel espion dissimulé dans des logos",
+      "summary": "Une vaste campagne de cyberespionnage utilise des images de marques connues pour masquer l'adresse de ses serveurs de commande et dérober les données de milliers d'appareils.",
+      "paragraphs": [
+        "La campagne, active fin décembre, a touché des iPhone dans plus de 90 pays à travers le monde grâce au malware baptisé P7.",
+        "Le stratagème technique repose sur la dissimulation d'adresses de serveurs C2 au cœur de pixels d'images de logos populaires pour contourner les analyses comportementales classiques.",
+        "Le logiciel espion récupère activement des informations critiques telles que des mots de passe, des identifiants de messagerie et des données financières mobiles."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T07:57:59Z",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png"
+    },
     {
       "id": "pnews-0c5b625e4e30",
       "title": "Google victime d'un vol de secrets industriels sur ses modèles d'IA Gemini",
@@ -50,27 +260,6 @@
       "publishedAt": "2026-12-29T22:59:23Z",
       "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
       "imageUrl": "https://img.lemde.fr/2026/10/13/305/0/5000/2500/644/322/60/0/140454f_ftp-1-ptvclipshr9i-2026-10-13t160324z-1336090057-rc29yjada4c6-rtrmadp-3-google-ai.JPG"
-    },
-    {
-      "id": "pnews-7928b3009395",
-      "title": "Frappes américaines à Cuba : vifs échanges et condamnation à l'ONU",
-      "summary": "Au lendemain des frappes menées par les États-Unis sur l'île, le Conseil de sécurité de l'ONU s'est réuni en urgence. Secrétaire général et puissances étrangères dénoncent une violation du droit international.",
-      "paragraphs": [
-        "Le Conseil de sécurité des Nations unies s'est réuni en urgence pour examiner la situation consécutive aux frappes aériennes ordonnées par Donald Trump contre Cuba. L'administration américaine défend fermement son action, affirmant que le programme de drones du régime représentait une menace imminente pour la sécurité nationale.",
-        "Ces justifications ont toutefois été vivement contestées sur la scène internationale. Le secrétaire général de l'ONU, António Guterres, a accusé les États-Unis d'avoir enfreint le droit international, tandis que la Chine et la Russie ont exprimé une ferme réclamation lors de cette session extraordinaire, accentuant les tensions géopolitiques.",
-        "La situation humanitaire critique à Cuba et l'angoisse de la diaspora, notamment en Floride, font craindre une escalade. Alors que La Havane en appelle aux instances internationales pour bloquer toute nouvelle agression, les répercussions diplomatiques de ce raid militaire s'annoncent durables."
-      ],
-      "author": "Rédaction BBC World",
-      "sourceName": "BBC World",
-      "sourceShort": "BBC",
-      "sourceColor": "#991B1B",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-29T20:40:58Z",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "id": "pnews-2942c9d6d568",
@@ -155,6 +344,27 @@
       "publishedAt": "2026-12-30T00:36:25Z",
       "url": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html",
       "imageUrl": "https://img.lemde.fr/2026/12/30/308/0/3691/1845/644/322/60/0/b3d061d_upload-1-t5yvtf3o2frk-2026-01-07t120046z-1746562632-rc2ciia39i7c-rtrmadp-3-global-beef-brazil.JPG"
+    },
+    {
+      "id": "pnews-7928b3009395",
+      "title": "Frappes américaines à Cuba : vifs échanges et condamnation à l'ONU",
+      "summary": "Au lendemain des frappes menées par les États-Unis sur l'île, le Conseil de sécurité de l'ONU s'est réuni en urgence. Secrétaire général et puissances étrangères dénoncent une violation du droit international.",
+      "paragraphs": [
+        "Le Conseil de sécurité des Nations unies s'est réuni en urgence pour examiner la situation consécutive aux frappes aériennes ordonnées par Donald Trump contre Cuba. L'administration américaine défend fermement son action, affirmant que le programme de drones du régime représentait une menace imminente pour la sécurité nationale.",
+        "Ces justifications ont toutefois été vivement contestées sur la scène internationale. Le secrétaire général de l'ONU, António Guterres, a accusé les États-Unis d'avoir enfreint le droit international, tandis que la Chine et la Russie ont exprimé une ferme réclamation lors de cette session extraordinaire, accentuant les tensions géopolitiques.",
+        "La situation humanitaire critique à Cuba et l'angoisse de la diaspora, notamment en Floride, font craindre une escalade. Alors que La Havane en appelle aux instances internationales pour bloquer toute nouvelle agression, les répercussions diplomatiques de ce raid militaire s'annoncent durables."
+      ],
+      "author": "Rédaction BBC World",
+      "sourceName": "BBC World",
+      "sourceShort": "BBC",
+      "sourceColor": "#991B1B",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-29T20:40:58Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "id": "pnews-4a0304f6d128",
@@ -1058,216 +1268,6 @@
       "publishedAt": "2026-12-28T22:21:37Z",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-la-pr%C3%A9sidente-du-mexique-sort-de-sa-position-de-non-ing%C3%A9rence-et-appelle-au-dialogue",
       "imageUrl": "https://s.france24.com/media/display/038a4dfc-0309-11f2-9061-b345180e84f4/w:1024/p:16x9/NW329967-O-01-20261228-01.jpg"
-    },
-    {
-      "id": "pnews-d4db1516c4e8",
-      "title": "Aave approuve un financement massif pour résorber la dette liée à l'exploit de Kelp",
-      "summary": "Le protocole DeFi Aave a validé une allocation de 63 millions de dollars pour consolider son bilan après l'incident de sécurité impliquant des prêts en ETH.",
-      "paragraphs": [
-        "La gouvernance du protocole de finance décentralisée Aave a donné son feu vert à l'injection de fonds importants pour accélérer le débouclage de positions de prêts à effet de levier adossées à l'actif rsETH de Kelp DAO.",
-        "Cette décision intervient dans le sillage d'un exploit de grande envergure ayant touché l'écosystème plus tôt dans l'année, forçant les plateformes de prêt à nettoyer leurs bilans pour restaurer la confiance des investisseurs institutionnels et particuliers.",
-        "Si l'opération sécurise la solvabilité globale du protocole, elle soulève des interrogations parmi les contributeurs quant à l'impact à long terme sur les réserves de trésorerie et la stratégie de croissance future de la plateforme."
-      ],
-      "author": "Isabelle Castro",
-      "sourceName": "Cointelegraph",
-      "sourceShort": "CT",
-      "sourceColor": "#B8860B",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T20:56:12Z",
-      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png"
-    },
-    {
-      "id": "pnews-7a31939b71a3",
-      "title": "L'exploration lunaire s'élargit : près de 40% des nations signent les Accords Artemis",
-      "summary": "À l'aube de 2027, la NASA enregistre une adhésion record aux Accords Artemis, consolidant un cadre multilatéral pour l'exploration pacifique de la Lune.",
-      "paragraphs": [
-        "La NASA aborde la nouvelle année avec un soutien international sans précédent, deux tiers des pays signataires du Traité de l'espace de 1967 s'étant désormais engagés à respecter les principes des Accords Artemis.",
-        "Ce cadre de coopération vise à garantir une exploration lunaire transparente, pacifique et interopérable, posant les bases réglementaires pour l'établissement de bases permanentes sur le satellite naturel de la Terre.",
-        "Cette dynamique diplomatique et scientifique permet aux agences spatiales partenaires de coordonner leurs efforts technologiques tout en affirmant des standards communs face aux ambitions concurrentes dans l'espace extra-atmosphérique."
-      ],
-      "author": "Elizabeth Shaw",
-      "sourceName": "NASA Breaking News",
-      "sourceShort": "NAS",
-      "sourceColor": "#1D4ED8",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T20:58:44Z",
-      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048"
-    },
-    {
-      "id": "pnews-4d67993bdc1e",
-      "title": "Panne mondiale des plateformes LMS : Blackboard confirme une cyberattaque",
-      "summary": "Le géant de l'éducation en ligne a coupé ses services pour contenir une intrusion informatique ayant affecté plusieurs environnements clients.",
-      "paragraphs": [
-        "Les utilisateurs de Blackboard à travers le monde ont fait face à une interruption prolongée de leurs services de gestion d'apprentissage (LMS), impactant de nombreuses universités et institutions.",
-        "La firme a fini par admettre qu'une brèche de sécurité était à l'origine de cette coupure d'urgence, nécessitant la mise hors ligne de pans entiers de son infrastructure pour sécuriser les données.",
-        "Cette attaque envers un acteur central de l'EdTech illustre la vulnérabilité chronique des plateformes éducatives face aux intrusions ciblées."
-      ],
-      "author": "BleepingComputer",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 6.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T21:37:41Z",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/28/blackboard.jpg"
-    },
-    {
-      "id": "pnews-b1fa2c890553",
-      "title": "La Clusaz porte plainte après une fausse vidéo virale d'accident mortel",
-      "summary": "La station de ski dénonce la diffusion malveillante d'une infox publiée le jour de Noël.",
-      "paragraphs": [
-        "La station alpine de La Clusaz a annoncé avoir déposé plainte suite à la publication sur les réseaux sociaux d'une fausse vidéo alarmiste annonçant un prétendu accident mortel survenu sur l'un de ses équipements majeurs.",
-        "Diffusée le 25 décembre par un compte se faisant passer pour un média d'information, cette fausse nouvelle a rapidement généré un fort émoi auprès du public et des vacanciers présents sur place en pleine période de fêtes.",
-        "La municipalité et les gestionnaires du domaine entendent ainsi réagir fermement face à la prolifération de contenus trompeurs susceptibles de nuire gravement à l'économie locale et à la sécurité publique."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T20:59:18Z",
-      "url": "https://www.franceinfo.fr/faits-divers/la-station-de-la-clusaz-porte-plainte-apres-la-diffusion-d-une-fausse-video-annoncant-un-accident-mortel-sur-une-attraction-du-domaine-skiable_8347637.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/iIEgvkL9qEWtBWrMYuodTCTj_Zc/0x0:800x450/432x243/filters:format(jpg)/2026/12/28/6b32cd858f9b2406697961.jpeg"
-    },
-    {
-      "id": "pnews-0766c2e98e6b",
-      "title": "Sécurité crypto : Bitget Wallet dément toute compromission après une vague de faux agents IA",
-      "summary": "Des clones malveillants d'outils d'intelligence artificielle ont été diffusés pour siphonner les clés privées des utilisateurs de portefeuilles numériques.",
-      "paragraphs": [
-        "La plateforme Bitget Wallet a dû monter au créneau pour clarifier sa situation après la découverte de faux outils d'agents IA mis en ligne le jour de Noël dans le but manifeste de dérober des fonds.",
-        "Ces répliques trompeuses visaient à intercepter les clés privées des investisseurs et à détourner automatiquement les transferts de cryptomonnaies vers des adresses aux mains de pirates informatiques.",
-        "L'incident souligne la recrudescence des arnaques sophistiquées combinant l'ingénierie sociale et l'écosystème en plein essor des assistants dopés à l'intelligence artificielle."
-      ],
-      "author": "Cointelegraph",
-      "sourceName": "Cointelegraph",
-      "sourceShort": "CT",
-      "sourceColor": "#B8860B",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T21:14:45Z",
-      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZ5JS0HKNFAFYF7ZADZPX2N/hi-can-ai-bots-verify-you.png"
-    },
-    {
-      "id": "pnews-dab35e2fa912",
-      "title": "Bercy victime d'une nouvelle cyberattaque ciblant les données du plan cadastral",
-      "summary": "Le ministère de l'Économie a confirmé une intrusion sur le service de consultation du cadastre, entraînant une fuite de données en cours d'analyse.",
-      "paragraphs": [
-        "Le site officiel cadastre.gouv.fr fait l'objet d'une interruption prolongée ordonnée par les services de l'État après la découverte d'une faille de sécurité majeure ayant permis un vol de données substantiel.",
-        "La Direction générale des Finances publiques a tenu à rassurer les usagers en précisant que les espaces personnels et professionnels de déclaration et de paiement sur impots.gouv.fr demeurent totalement étanches et non concernés par cet incident.",
-        "Les équipes techniques et les agences de cybersécurité procèdent actuellement à des analyses approfondies pour déterminer la nature exacte des informations dérobées et identifier les auteurs de cette intrusion au cœur des services publics."
-      ],
-      "author": "Rédaction Le Monde Économie",
-      "sourceName": "Le Monde Économie",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T20:04:39Z",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
-      "imageUrl": "https://img.lemde.fr/2026/09/11/500/0/6000/3000/644/322/60/0/32161c4_ftp-1-huljk38qn5aa-2026-09-11t093419z-396444773-rc2xgnab5qo1-rtrmadp-3-france-budget.JPG"
-    },
-    {
-      "id": "pnews-b29520623bd0",
-      "title": "Cuba : Donald Trump maintient le flou sur sa stratégie et évoque de nouvelles frappes",
-      "summary": "Le président américain défend une action préventive tout en s'attirant de vives critiques de l'opposition.",
-      "paragraphs": [
-        "Interrogé sur les motivations des frappes menées contre La Havane, Donald Trump a affirmé que les autorités cubaines préparaient de nouveaux armements hostiles, sans pour autant fournir d'éléments tangibles pour étayer ses accusations.",
-        "Cette intervention a immédiatement provoqué une levée de boucliers au Congrès américain. Le chef de file des démocrates au Sénat, Chuck Schumer, a vertement critiqué ce qu'il qualifie d'« aventurisme militaire imprudent » risquant de déstabiliser durablement la région des Caraïbes.",
-        "Le locataire de la Maison-Blanche a quant à lui refusé d'exclure de futures opérations si la situation ne connaissait pas d'évolution favorable selon les critères de Washington."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T19:40:08Z",
-      "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/28/23/0/5683/2841/644/322/60/0/07232fe_ftp-1-637wun3jiiqn-2312016380.jpg"
-    },
-    {
-      "id": "pnews-c30bed34fb48",
-      "title": "Aviation civile : l'espace aérien cubain fermé après les frappes, chaos en vue dans les Cara…",
-      "summary": "Les autorités aéronautiques mondiales ont interdit le survol de Cuba, perturbant durablement les couloirs aériens de la région.",
-      "paragraphs": [
-        "Conséquence directe des frappes américaines et des risques avérés de tirs de missiles et de défense antiaérienne, les principales agences de régulation aérienne ont ordoncé le contournement total de l'espace aérien cubain.",
-        "Cette décision paralyse les routes commerciales reliant l'Amérique du Nord et du Sud à l'arc caribéen, forçant les compagnies aériennes à de grands détours et alourdissant leurs coûts opérationnels.",
-        "La mesure aggrave un peu plus la situation économique et logistique d'une île déjà asphyxiée par les sanctions et désormais coupée des grands axes de transit mondiaux."
-      ],
-      "author": "Le Monde Économie",
-      "sourceName": "Le Monde Économie",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T20:28:17Z",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/24/308/0/6851/3425/644/322/60/0/08545ba_ftp-1-rhosqs0um3ra-afp-e3db3qd.jpg"
-    },
-    {
-      "id": "pnews-1676a1786fa1",
-      "title": "Frappes américaines sur Cuba : Donald Trump évoque de futures négociations tout en menaçant…",
-      "summary": "Au lendemain des frappes menées par Washington contre des installations à La Havane, le président américain défend son intervention militaire tout en agitant la menace d'une nouvelle offensive.",
-      "paragraphs": [
-        "Quelques heures après l'attaque menée par des chasseurs F-35 contre des infrastructures militaires et navales cubaines, Donald Trump s'est exprimé depuis sa résidence de Mar-a-Lago. Tout en affirmant que de futures négociations restent envisageables, il a averti le régime castriste que d'autres actions d'envergure pourraient suivre si nécessaire.",
-        "De son côté, le gouvernement cubain a vigoureusement dénoncé une agression qu'il qualifie de lâche et infondée, niant catégoriquement développer des armes offensives menaçant le territoire américain. Les autorités locales soulignent que les forces armées de l'île se tiennent prêtes à riposter face à toute escalade supplémentaire.",
-        "Cette intervention surprise suscite de vives réactions à l'international. Alors que plusieurs gouvernements latino-américains expriment leur profonde préoccupation, l'Union européenne et les États-Unis ont pris des mesures restrictives interdisant le survol de l'espace aérien cubain par leurs compagnies aériennes commerciales."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.4,
-      "isBreaking": true,
-      "publishedAt": "2026-12-28T16:59:50Z",
-      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-donald-trump-defend-les-attaques-sur-cuba_8347289.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/LngFhpZZK7vQ2QDjlR_R9s_Ihdk/0x0:7852x4416/432x243/filters:format(jpg)/2026/12/28/6b3280d52b528648635960.jpg"
-    },
-    {
-      "id": "pnews-7ed0495dbc15",
-      "title": "Budget 2027 : un choix cornélien entre aides au logement et avantage fiscal pour 173 000 étu…",
-      "summary": "L'adoption du nouveau budget impose aux familles aisées de trancher entre les APL et la conservation de la demi-part fiscale pour leurs enfants étudiants.",
-      "paragraphs": [
-        "Mesure phare du nouveau cadre budgétaire, les foyers fiscaux dont les revenus par part atteignent ou dépassent 30 000 euros devront arbitrer dès la rentrée 2027 entre le maintien de l'avantage fiscal lié au rattachement de l'étudiant et l'accès de ce dernier aux aides au logement.",
-        "Cette disposition vise à rationaliser les dépenses publiques en ciblant plus strictement les prestations sociales, tablant sur une économie globale estimée à environ 60 millions d'euros pour les finances de l'État.",
-        "L'annonce suscite de vives inquiétudes parmi les associations étudiantes et les familles de la classe moyenne supérieure, qui redoutent un alourdissement de leur charge financière face à la hausse générale du coût de la vie universitaire."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T19:26:02Z",
-      "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/phNjg_SfsfdQ7aNiGucSjtxvIOs/0x219:4256x2613/432x243/filters:format(jpg)/2026/12/28/6b32b798ee5a0341951325.jpg"
     }
   ],
   "briefings": [
