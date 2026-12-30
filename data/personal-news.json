@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T18:58:55Z",
-  "updatedAtParis": "30/12/2026 19:58",
+  "generatedAt": "2026-12-30T23:55:00Z",
+  "updatedAtParis": "31/12/2026 00:55",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -29,6 +29,126 @@
       "publishedAt": "2026-12-30T18:20:48Z",
       "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
       "imageUrl": "https://img.lemde.fr/2026/12/17/979/0/8000/4000/644/322/60/0/16edb47_upload-1-5x4pcwvtdmej-jmug261216008.jpg"
+    },
+    {
+      "id": "pnews-4718f886baba",
+      "title": "Frappes américaines à Cuba : le président Miguel Diaz-Canel refuse de s'agenouiller",
+      "summary": "Le dirigeant cubain rejette les accusations de menace militaire formulées par Washington après les récentes frappes sur le port de La Havane.",
+      "paragraphs": [
+        "Au lendemain des raids aériens américains menés contre des sites industriels et militaires dans la zone portuaire de la capitale cubaine, la tension reste maximale entre les deux pays. Le président Miguel Diaz-Canel a publiquement affirmé que son pays ne céderait en rien face à ce qu'il qualifie d'impérialisme agressif.",
+        "Il a également assuré que les drones et installations cubaines n'avaient à aucun moment représenté le moindre danger pour les intérêts ou la sécurité des États-Unis, dénonçant une agression injustifiée."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T22:55:22Z",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/pxXkZd3bL_e0Kx1bS2rSj_UpA8Q/0x179:4647x2793/432x243/filters:format(jpg)/2026/12/28/6b32d13ff1395737615783.jpg"
+    },
+    {
+      "id": "pnews-514b6569dbd4",
+      "title": "Guerre en Ukraine : le Kremlin envisage un nouveau cycle de négociations à Abou Dhabi",
+      "summary": "À la suite d'un entretien téléphonique entre Donald Trump et Vladimir Poutine, Moscou entrouvre la porte à de nouvelles discussions de paix.",
+      "paragraphs": [
+        "Le Kremlin a confirmé étudier la possibilité de participer à un cycle de négociations inédit sous médiation américaine, prévu dès le mois de janvier aux Émirats arabes unis, plus précisément à Abou Dhabi.",
+        "Cette annonce intervient alors qu'une trêve fragile du Nouvel An est entrée en vigueur sur le terrain, illustrant les pressions diplomatiques croissantes exercées par Washington pour parvenir à une désescalade du conflit ukrainien."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T22:54:56Z",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg"
+    },
+    {
+      "id": "pnews-c93cb1d9a537",
+      "title": "Trump signe une loi interdisant les paris sur la guerre et la mort aux États-Unis",
+      "summary": "La législation américaine serre la vis sur les marchés de prédiction en ligne après des polémiques liées à des parieurs avertis.",
+      "paragraphs": [
+        "Face aux vives critiques soulevées par des paris lucratifs enregistrés sur des plateformes comme Polymarket juste avant des frappes militaires américaines, une nouvelle loi a été promulguée pour interdire formellement les paris spéculatifs sur les conflits armés et les décès.",
+        "Cette mesure vise à contrer les risques croissants de délits d'initiés et à moraliser des marchés alternatifs dont la croissance rapide échappait jusqu'ici aux garde-fous réglementaires traditionnels de Wall Street."
+      ],
+      "author": "Cointelegraph by Isabelle Castro",
+      "sourceName": "Cointelegraph",
+      "sourceShort": "CT",
+      "sourceColor": "#B8860B",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.1,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T22:11:27Z",
+      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg"
+    },
+    {
+      "id": "pnews-5f26196d9248",
+      "title": "Entrée en vigueur de la trêve du Nouvel An en Ukraine malgré des frappes de dernière minute",
+      "summary": "Un cessez-le-feu de 48 heures parrainé par les États-Unis a débuté sur la ligne de front, précédé par des tirs meurtriers dans l'oblast de Louhansk.",
+      "paragraphs": [
+        "La période de cessez-le-feu, censée apporter un répit temporaire aux populations civiles des zones de combat, a été précédée par des affrontements particulièrement violents. Les autorités prorusses locales ont notamment déploré des victimes civiles suite à des tirs d'artillerie ukrainiens.",
+        "Malgré ces violences de dernière minute, les deux belligérants ont officiellement validé cette deuxième trêve négociée pour les fêtes de fin d'année, tout en menaçant de riposter immédiatement en cas de violation avérée du pacte."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T21:26:54Z",
+      "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-des-morts-signales-juste-avant-dans-l-oblast-occupe-de-louhansk_6825724_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/30/616/0/8251/4125/644/322/60/0/a53e2a5_ftp-1-3rhcsgizjrel-3d2d9f927ad44944996bca0702edee39-1-c665afa80dd24a2a813239e781cd98a9.jpg"
+    },
+    {
+      "id": "pnews-3d97dbce5bdb",
+      "title": "Vague de cyberattaques sans précédent contre les institutions françaises",
+      "summary": "Après le ministère de l'Intérieur, les sites de l'Assemblée nationale et des élections législatives sont la cible de hackers.",
+      "paragraphs": [
+        "La France fait face à une recrudescence spectaculaire d'actes de malveillance informatique visant directement ses infrastructures étatiques et démocratiques. Le Premier ministre Sébastien Lecornu a qualifié cette campagne de vagues de cyberattaques d'une intensité inédite.",
+        "Face à la vulnérabilité apparente des portails institutionnels, les agences gouvernementales de cybersécurité renforcent en urgence les protocoles de défense pour contrer ces intrusions répétées et protéger la souveraineté numérique du pays."
+      ],
+      "author": "Cécile GALLUCCIO",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T20:54:23Z",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
+      "imageUrl": "https://s.france24.com/media/display/54544074-0491-11f2-920c-dda51d11c6f2/w:1024/p:16x9/FR-20261230-210323-210823-CS.jpg"
+    },
+    {
+      "id": "pnews-2d29e2d323d7",
+      "title": "Fin de litige entre LVMH et l'héritier d'Hermès Nicolas Puech après une médiation",
+      "summary": "Un accord amiable met un terme au bras de fer judiciaire opposant Nicolas Puech au groupe de luxe LVMH et à Bernard Arnault.",
+      "paragraphs": [
+        "Après des mois de procédures et des accusations portant sur une spoliation estimée à 14 milliards d'euros d'actions, les parties ont trouvé un terrain d'entente à l'issue d'une médiation rigoureuse. Nicolas Puech reprochait initialement à son ancien gestionnaire de fortune d'avoir orchestré la perte de ses titres au profit du géant du luxe.",
+        "Cet accord met un terme définitif à l'un des feuilletons financiers les plus retentissants de ces dernières années dans le secteur du patrimoine et du luxe français, apaisant les tensions entre les différents acteurs impliqués."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T19:50:51Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/l-heritier-d-hermes-s-estimait-depossede-de-14-milliards-d-euros-d-actions-lvmh-et-nicolas-puech-ont-conclu-un-accord-mettant-fin-a-leur-litige_AD-202612300504.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4x3kZMlLR-IyvrHQtE4EZ177kQw=/0x40:768x472/800x0/images/Le-numero-un-mondial-du-luxe-LVMH-tient-jeudi-son-assemblee-generale-dans-un-contexte-delicat-apres-avoir-ete-detrone-par-son-rival-Hermes-en-tant-que-premiere-capitalisation-boursiere-du-CAC-40-2067545.jpg"
     },
     {
       "id": "pnews-3d080a0d7aaf",
@@ -94,6 +214,26 @@
       "imageUrl": "https://img.lemde.fr/2026/12/26/720/0/8640/4320/644/322/60/0/069a564_ftp-1-lrdhthi34tvq-adf70fd8491d431491fcc8333c1ffdb5-1-8379f78d98514ec49c9336affb2b99a1.jpg"
     },
     {
+      "id": "pnews-88041659ff8a",
+      "title": "Exploitation critique d'une faille Citrix NetScaler : des dizaines de sessions compromises",
+      "summary": "Une campagne de cyberattaques massive a frappé des milliers de serveurs Citrix NetScaler à travers le monde en exploitant une vulnérabilité critique.",
+      "paragraphs": [
+        "Des chercheurs en sécurité ont mis au jour une vague d'attaques automatisées ayant ciblé près de 10 000 points de terminaison non patchés répartis dans des dizaines de pays. La vulnérabilité, référencée CVE-2026-19490 avec un score CVSS de 9.3, permet un contournement d'authentification redoutable.",
+        "Les attaquants ont pu s'emparer de nombreuses sessions autorisées en un temps record, illustrant la vitesse foudroyante à laquelle les menaces automatisées profitent des failles de sécurité non corrigées par les administrateurs système."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.8,
+      "isBreaking": true,
+      "publishedAt": "2026-12-30T15:18:58Z",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg"
+    },
+    {
       "id": "pnews-6180cd2230b6",
       "title": "Viande et miel : le Brésil brandit des menaces de représailles contre l'Union européenne",
       "summary": "Brasilia hausse le ton face à Bruxelles après le blocage persistant de ses exportations agroalimentaires sur le marché européen.",
@@ -115,34 +255,12 @@
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1VmxAhvE6iiX7vTBSg63bxrCKcY=/0x0:1280x720/800x0/images/Viande-le-Bresil-menace-l-Europe-de-represailles-2408838.jpg"
     },
     {
-      "id": "pnews-88041659ff8a",
-      "title": "Exploitation critique d'une faille Citrix NetScaler : des milliers de sessions compromises",
-      "summary": "Une campagne de cyberattaques massive a ciblé des milliers d'équipements Citrix NetScaler vulnérables pour contourner l'authentification.",
-      "paragraphs": [
-        "Une vaste campagne d'exploitation menée fin décembre a ciblé près de 9 400 points de terminaison Citrix NetScaler répartis à travers 69 pays, exploitant une vulnérabilité critique de contournement d'authentification répertoriée sous la référence CVE-2026-19490.",
-        "Dotée d'un score de sévérité CVSS de 9.3, cette faille permettait à des attaquants de générer des accès non autorisés de manière fulgurante, compromettant des dizaines de sessions en quelques secondes.",
-        "Les experts en cybersécurité appellent à une application immédiate des correctifs publiés par l'éditeur afin de neutraliser ce risque élevé d'intrusion dans les réseaux d'entreprise."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T15:18:58Z",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg"
-    },
-    {
       "id": "pnews-cbb9f8e25f6f",
-      "title": "Le FBI enquête sur la cyberattaque visant le code source des modèles Gemini de Google",
-      "summary": "L'agence fédérale américaine s'associe à Google pour enquêter sur le vol de données et de code source concernant des modèles d'intelligence artificielle récents.",
+      "title": "Enquête du FBI sur une cyberattaque ciblant les codes des modèles Gemini de Google",
+      "summary": "Le Federal Bureau of Investigation (FBI) mène actuellement une enquête approfondie suite au vol de codes sources appartenant à de récents modèles d'intelligence artificielle Gemini.",
       "paragraphs": [
-        "Le Federal Bureau of Investigation (FBI) a ouvert une investigation formelle suite à la cyberattaque d'envergure subie par Google, qui a permis à des pirates informatiques de dérober du code source appartenant à deux de ses modèles d'intelligence artificielle Gemini.",
-        "Selon les informations divulguées, l'entreprise technologique collabore activement avec les autorités pour évaluer l'étendue exacte des compromissions et identifier les vecteurs d'intrusion utilisés par les acteurs malveillants.",
-        "Cet incident met une nouvelle fois en lumière la vulnérabilité des géants technologiques face aux menaces ciblées ciblant les actifs stratégiques liés à l'intelligence artificielle générative."
+        "La compromission de données sensibles chez Google met en lumière les risques croissants pesant sur la propriété intellectuelle des géants technologiques. Selon les premiers éléments rapportés, l'attaque a permis de dérober des fragments de code cruciaux pour le développement des dernières versions des modèles Gemini.",
+        "Face à la gravité de la situation, l'entreprise collabore activement avec les autorités fédérales américaines pour identifier les auteurs et évaluer l'étendue exacte des préjudices subis. Cet incident relance le débat sur la robustesse des mesures de cybersécurité mises en place pour protéger les actifs stratégiques de l'IA générative."
       ],
       "author": "Jess Weatherbed",
       "sourceName": "The Verge AI",
@@ -150,7 +268,7 @@
       "sourceColor": "#C2185B",
       "pillar": "ia-tech",
       "pillarLabel": "IA & Tech",
-      "score": 9.0,
+      "score": 8.5,
       "isBreaking": false,
       "publishedAt": "2026-12-30T14:28:47Z",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
@@ -305,12 +423,11 @@
     },
     {
       "id": "pnews-14b2d5809146",
-      "title": "Nvidia et les « néoclouds » : l'écosystème de l'IA face à un tournant critique en 2027",
-      "summary": "Fortement soutenues par le géant des puces, les jeunes structures de cloud computing dédié à l'IA s'apprêtent à traverser une année incertaine.",
+      "title": "Nvidia et les \"neoclouds\" : incertitudes sur le financement de l'écosystème IA en 2027",
+      "summary": "Le géant des puces graphiques pourrait réduire son soutien financier aux fournisseurs de puissance de calcul pour l'intelligence artificielle.",
       "paragraphs": [
-        "L'industrie des « néoclouds » — ces entreprises spécialisées dans l'achat massif de processeurs graphiques Nvidia pour louer de la puissance de calcul aux développeurs d'IA — s'apprête à aborder une année 2027 sous haute tension.",
-        "Ayant bénéficié d'investissements colossaux et d'un soutien indéfectible du fabricant de puces, ces acteurs comme CoreWeave, Lambda ou Nebius doivent désormais prouver leur viabilité économique à long terme dans un marché ultra-concurrentiel.",
-        "Un éventuel désengagement ou un resserrement de la politique d'investissement de Nvidia pourrait fragiliser durablement cet écosystème dépendant d'infrastructures extrêmement capitalistiques."
+        "L'industrie des structures de calcul cloud spécialisées dans l'IA, largement propulsée par les investissements massifs de Nvidia, s'apprête à traverser une période de turbulences. Des acteurs majeurs du secteur dépendent fortement des fonds et des processeurs alloués par le fabricant de puces.",
+        "Un éventuel désengagement ou un resserrement des conditions de financement de la part de Nvidia risquerait de bouleverser un marché en pleine surchauffe, forçant de nombreuses jeunes pousses à revoir leur modèle économique pour survivre."
       ],
       "author": "Elizabeth Lopatto",
       "sourceName": "The Verge AI",
@@ -318,7 +435,7 @@
       "sourceColor": "#C2185B",
       "pillar": "ia-tech",
       "pillarLabel": "IA & Tech",
-      "score": 8.5,
+      "score": 7.8,
       "isBreaking": false,
       "publishedAt": "2026-12-30T13:00:00Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
@@ -473,12 +590,11 @@
     },
     {
       "id": "pnews-488180969009",
-      "title": "Des milliers d'iPhone infectés par un logiciel espion sophistiqué",
-      "summary": "Une campagne mondiale utilise des images de logos de marques pour masquer les serveurs de commande de malwares.",
+      "title": "Des milliers d'iphones infectés par un logiciel espion via des logos de marques",
+      "summary": "Une campagne malveillante sophistiquée utilise des images de logos célèbres pour dissimuler ses serveurs de commande à travers le monde.",
       "paragraphs": [
-        "Une vaste campagne de cyberattaques a compromis des milliers d'appareils Apple iPhone répartis dans plus de 90 pays à travers le monde, selon les révélations récentes de chercheurs en cybersécurité.",
-        "Baptisé P7, le logiciel espion découvert exploite une méthode ingénieuse consistant à cacher les adresses des serveurs de commande et de contrôle au sein même de pixels d'images de marques grand public.",
-        "Le malware dispose de redoutables capacités d'exfiltration de données, ciblant notamment les mots de passe enregistrés, les portefeuilles de cryptomonnaies et les historiques de messagerie instantanée des utilisateurs."
+        "Les chercheurs en cybersécurité ont mis en évidence un nouveau stealer baptisé P7, capable de contaminer des milliers d'appareils Apple sous iOS dans plus de 90 pays. Le logiciel malveillant se distingue par l'utilisation ingénieuse d'images de marques grand public pour masquer l'adresse de ses serveurs clandestins.",
+        "Une fois installée, la menace peut collecter des mots de passe, des identifiants de messageries sécurisées comme WeChat ainsi que des données de portefeuilles de cryptomonnaies, constituant l'une des menaces mobiles majeures de cette fin d'année."
       ],
       "author": "Rédaction The Hacker News",
       "sourceName": "The Hacker News",
@@ -486,7 +602,7 @@
       "sourceColor": "#4338CA",
       "pillar": "sciences-cyber",
       "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.7,
+      "score": 8.4,
       "isBreaking": false,
       "publishedAt": "2026-12-30T07:57:59Z",
       "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
@@ -1142,135 +1258,225 @@
       "publishedAt": "2026-12-29T15:23:02Z",
       "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
       "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048"
-    },
-    {
-      "id": "pnews-63689ec6c584",
-      "title": "Alerte après la fuite d'un important narcotrafiquant libéré par erreur",
-      "summary": "Mouez Kattoursi, considéré comme un caïd du trafic de stupéfiants, s'est volatilisé à la suite d'une bévue judiciaire.",
-      "paragraphs": [
-        "Neuf jours après sa remise en liberté sous bracelet électronique en raison d'une erreur de procédure des magistrats, le narcotrafiquant présumé Mouez Kattoursi fait l'objet d'un mandat d'arrêt international. L'homme, fiché parmi les figures majeures du crime organisé en France, s'est volatilisé le 26 décembre dernier.",
-        "Cette bévue judiciaire met en lumière de graves dysfonctionnements au sein de la chaîne pénitentiaire et de l'instruction, provoquant une vive polémique sur la sécurité des mesures de surveillance allégée pour des détenus hautement dangereux.",
-        "Les forces de l'ordre ont intensifié leurs recherches pour retrouver sa trace au plus vite, tandis que le ministère de la Justice subit de fortes pressions pour clarifier les responsabilités exactes dans cette libération erronée."
-      ],
-      "author": "Rédaction Le Monde",
-      "sourceName": "Le Monde",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T14:59:18Z",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/16/897/0/5379/2689/644/322/60/0/114dfe9_upload-1-9ylrgpdhhdwn-afp-20251112-83qv2c6-v1-highres-franceprisonjustice.jpg"
-    },
-    {
-      "id": "pnews-1a4de9a6a571",
-      "title": "Frappes à Cuba : Emmanuel Macron appelle à la retenue, face aux critiques",
-      "summary": "En exhortant Washington et la communauté internationale au respect du droit international, le président français s'attire de vives réactions politiques.",
-      "paragraphs": [
-        "La réaction officielle d'Emmanuel Macron suite aux frappes américaines à Cuba n'a pas tardé à provoquer des remous sur la scène politique française. En appelant ouvertement à la retenue et au respect des conventions internationales, le chef de l'État s'est attiré les foudres de l'administration américaine de Donald Trump.",
-        "En France, les oppositions se divisent vertement sur cette posture diplomatique. Tandis que certains reprochent au président un manque de fermeté face à l'allié américain, d'autres saluent un rappel nécessaire des règles multilatérales dans un contexte géopolitique extrêmement volatil.",
-        "Cette séquence illustre la difficulté pour la diplomatie française de naviguer entre solidarité transatlantique et défense intransigeante du droit international, alors que les capitales européennes peinent à adopter une position commune face à cette intervention."
-      ],
-      "author": "Rédaction Franceinfo Politique",
-      "sourceName": "Franceinfo Politique",
-      "sourceShort": "FIP",
-      "sourceColor": "#B45309",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T15:00:14Z",
-      "url": "https://www.franceinfo.fr/politique/les-reactions-politiques-francaises-aux-frappes-americaines-a-cuba_8348708.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/cGBk5I3MZX3rlgkg3yhXUtUbZA8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b33caac1a12a102199730.png"
-    },
-    {
-      "id": "pnews-4416219b2906",
-      "title": "Les stablecoins révolutionnent la vision de Wall Street sur la blockchain",
-      "summary": "Selon le co-PDG de Kraken, les géants de la finance traditionnelle abandonnent leurs réseaux privés pour adopter les monnaies stables.",
-      "paragraphs": [
-        "Il y a dix ans, les grandes banques de Wall Street cherchaient désespérément à répliquer la technologie blockchain sur des réseaux privés et cloisonnés, en prenant soin d'en extirper les caractéristiques publiques et décentralisées originelles. Aujourd'hui, la donne a radicalement changé.",
-        "L'adoption croissante des stablecoins adossés à des monnaies fiat pousse les institutions financières traditionnelles à repenser entièrement leur infrastructure technologique. Ces actifs numériques offrent désormais une passerelle fiable et réglementée pour les règlements interbancaires et les produits dérivés.",
-        "Cette évolution marque un tournant historique dans la légitimation des technologies décentralisées par la haute finance, ouvrant la voie à une intégration profonde entre actifs numériques et marchés traditionnels d'ici la fin de la décennie."
-      ],
-      "author": "Cointelegraph by Yohan Yun",
-      "sourceName": "Cointelegraph",
-      "sourceShort": "CT",
-      "sourceColor": "#B8860B",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T15:00:00Z",
-      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYHEZWZC7PRSES9MKZJN404/cointelegraph-trade-secrets-dave-ripley-kraken.png"
-    },
-    {
-      "id": "pnews-94fea16e6ff9",
-      "title": "L'Algérie intensifie sa diplomatie pour stabiliser le Sahel",
-      "summary": "Alger réunit les chefs de la diplomatie du Niger et du Tchad afin de renouer le dialogue et d'apaiser les tensions régionales.",
-      "paragraphs": [
-        "Dans le cadre d'une offensive diplomatique d'envergure, l'Algérie a accueilli les ministres des Affaires étrangères du Niger et du Tchad pour tenter de surmonter leurs récents différends géopolitiques. L'objectif affiché d'Alger est de restaurer des canaux de communication durables au sein d'une région sahélienne en proie à l'instabilité.",
-        "Ce repositionnement stratégique permet à l'État algérien de conforter son rôle de médiateur incontournable aux portes de l'Afrique subsaharienne, tout en protégeant ses intérêts sécuritaires et économiques frontaliers.",
-        "Alors que la zone subit de multiples influences extérieures et des menaces sécuritaires persistantes, cette initiative diplomatique est perçue par les experts comme un signal positif pour la pacification des relations interétatiques dans la sous-région."
-      ],
-      "author": "FRANCE24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T14:15:45Z",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-l-alg%C3%A9rie-se-repositionne-dans-le-sahel",
-      "imageUrl": "https://s.france24.com/media/display/8534335e-0390-11f2-bf38-b345180e84f4/w:1024/p:16x9/COUV-ALGERIE-AU-TCHAD-ET-AU-NIGER.jpg"
-    },
-    {
-      "id": "pnews-91e4d69ff76f",
-      "title": "Sony intègre l'exploitation des données des joueurs PlayStation pour entraîner son IA",
-      "summary": "Une mise à jour des conditions générales de confidentialité autorise la collecte des données d'usage à des fins d'apprentissage.",
-      "paragraphs": [
-        "La division PlayStation de Sony fait face à une controverse après la mise à jour discrète de sa politique de confidentialité, permettant l'utilisation des données collectées auprès des joueurs pour l'entraînement de modèles d'intelligence artificielle.",
-        "Bien que notifiée aux utilisateurs tardivement, cette pratique soulève de sérieuses questions éthiques quant au consentement implicite des millions de possesseurs de consoles à travers le monde.",
-        "Les associations de défense des consommateurs dénoncent un manque de transparence de la part des géants du divertissement numérique concernant l'exploitation commerciale des informations personnelles."
-      ],
-      "author": "Jess Weatherbed",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T13:57:14Z",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "pnews-bed8313f9c32",
-      "title": "Faille critique « BunkerBuster » dans le noyau Linux : les pare-feu IPv6 contournés",
-      "summary": "Une vulnérabilité inédite permet à du trafic public d'atteindre des services bloqués par les règles de sécurité.",
-      "paragraphs": [
-        "Des chercheurs en cybersécurité ont mis en lumière une faille critique affectant le noyau Linux, baptisée « BunkerBuster » et référencée CVE-2026-157642. Celle-ci permet au trafic provenant de l'Internet public IPv6 d'accéder à des services internes pourtant bloqués par les pare-feu.",
-        "Cette vulnérabilité nécessite l'application d'un correctif spécifique, indépendant des précédents correctifs de contournement de pare-feu déployés plus tôt dans le mois par les administrateurs système.",
-        "Les équipes de sécurité recommandent une mise en veille et une mise à jour immédiate des serveurs exposés pour contrer tout risque d'exploitation malveillante à grande échelle."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T12:46:39Z",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2026-12-31-evening",
+      "date": "2026-12-31",
+      "slot": "evening",
+      "slotLabel": "Bilan du Soir",
+      "generatedAt": "2026-12-30T23:55:00Z",
+      "generatedAtParis": "31/12/2026 00:55",
+      "headline": "Sécurité numérique, géopolitique et régulations : le point sur l'actualité",
+      "highlights": [
+        "Cyberattaques massives et failles critiques ciblent les infrastructures mondiales",
+        "Tensions géopolitiques accrues entre Washington, La Havane et Moscou",
+        "L'IA et les marchés prédictifs au cœur des nouvelles régulations économiques"
+      ],
+      "articles": [
+        {
+          "id": "pnews-cbb9f8e25f6f",
+          "title": "Enquête du FBI sur une cyberattaque ciblant les codes des modèles Gemini de Google",
+          "summary": "Le Federal Bureau of Investigation (FBI) mène actuellement une enquête approfondie suite au vol de codes sources appartenant à de récents modèles d'intelligence artificielle Gemini.",
+          "paragraphs": [
+            "La compromission de données sensibles chez Google met en lumière les risques croissants pesant sur la propriété intellectuelle des géants technologiques. Selon les premiers éléments rapportés, l'attaque a permis de dérober des fragments de code cruciaux pour le développement des dernières versions des modèles Gemini.",
+            "Face à la gravité de la situation, l'entreprise collabore activement avec les autorités fédérales américaines pour identifier les auteurs et évaluer l'étendue exacte des préjudices subis. Cet incident relance le débat sur la robustesse des mesures de cybersécurité mises en place pour protéger les actifs stratégiques de l'IA générative."
+          ],
+          "author": "Jess Weatherbed",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T14:28:47Z",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-88041659ff8a",
+          "title": "Exploitation critique d'une faille Citrix NetScaler : des dizaines de sessions compromises",
+          "summary": "Une campagne de cyberattaques massive a frappé des milliers de serveurs Citrix NetScaler à travers le monde en exploitant une vulnérabilité critique.",
+          "paragraphs": [
+            "Des chercheurs en sécurité ont mis au jour une vague d'attaques automatisées ayant ciblé près de 10 000 points de terminaison non patchés répartis dans des dizaines de pays. La vulnérabilité, référencée CVE-2026-19490 avec un score CVSS de 9.3, permet un contournement d'authentification redoutable.",
+            "Les attaquants ont pu s'emparer de nombreuses sessions autorisées en un temps record, illustrant la vitesse foudroyante à laquelle les menaces automatisées profitent des failles de sécurité non corrigées par les administrateurs système."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.8,
+          "isBreaking": true,
+          "publishedAt": "2026-12-30T15:18:58Z",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg"
+        },
+        {
+          "id": "pnews-514b6569dbd4",
+          "title": "Guerre en Ukraine : le Kremlin envisage un nouveau cycle de négociations à Abou Dhabi",
+          "summary": "À la suite d'un entretien téléphonique entre Donald Trump et Vladimir Poutine, Moscou entrouvre la porte à de nouvelles discussions de paix.",
+          "paragraphs": [
+            "Le Kremlin a confirmé étudier la possibilité de participer à un cycle de négociations inédit sous médiation américaine, prévu dès le mois de janvier aux Émirats arabes unis, plus précisément à Abou Dhabi.",
+            "Cette annonce intervient alors qu'une trêve fragile du Nouvel An est entrée en vigueur sur le terrain, illustrant les pressions diplomatiques croissantes exercées par Washington pour parvenir à une désescalade du conflit ukrainien."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T22:54:56Z",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg"
+        },
+        {
+          "id": "pnews-5f26196d9248",
+          "title": "Entrée en vigueur de la trêve du Nouvel An en Ukraine malgré des frappes de dernière minute",
+          "summary": "Un cessez-le-feu de 48 heures parrainé par les États-Unis a débuté sur la ligne de front, précédé par des tirs meurtriers dans l'oblast de Louhansk.",
+          "paragraphs": [
+            "La période de cessez-le-feu, censée apporter un répit temporaire aux populations civiles des zones de combat, a été précédée par des affrontements particulièrement violents. Les autorités prorusses locales ont notamment déploré des victimes civiles suite à des tirs d'artillerie ukrainiens.",
+            "Malgré ces violences de dernière minute, les deux belligérants ont officiellement validé cette deuxième trêve négociée pour les fêtes de fin d'année, tout en menaçant de riposter immédiatement en cas de violation avérée du pacte."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T21:26:54Z",
+          "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-des-morts-signales-juste-avant-dans-l-oblast-occupe-de-louhansk_6825724_3210.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/30/616/0/8251/4125/644/322/60/0/a53e2a5_ftp-1-3rhcsgizjrel-3d2d9f927ad44944996bca0702edee39-1-c665afa80dd24a2a813239e781cd98a9.jpg"
+        },
+        {
+          "id": "pnews-2d29e2d323d7",
+          "title": "Fin de litige entre LVMH et l'héritier d'Hermès Nicolas Puech après une médiation",
+          "summary": "Un accord amiable met un terme au bras de fer judiciaire opposant Nicolas Puech au groupe de luxe LVMH et à Bernard Arnault.",
+          "paragraphs": [
+            "Après des mois de procédures et des accusations portant sur une spoliation estimée à 14 milliards d'euros d'actions, les parties ont trouvé un terrain d'entente à l'issue d'une médiation rigoureuse. Nicolas Puech reprochait initialement à son ancien gestionnaire de fortune d'avoir orchestré la perte de ses titres au profit du géant du luxe.",
+            "Cet accord met un terme définitif à l'un des feuilletons financiers les plus retentissants de ces dernières années dans le secteur du patrimoine et du luxe français, apaisant les tensions entre les différents acteurs impliqués."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 7.9,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T19:50:51Z",
+          "url": "https://www.bfmtv.com/economie/entreprises/l-heritier-d-hermes-s-estimait-depossede-de-14-milliards-d-euros-d-actions-lvmh-et-nicolas-puech-ont-conclu-un-accord-mettant-fin-a-leur-litige_AD-202612300504.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4x3kZMlLR-IyvrHQtE4EZ177kQw=/0x40:768x472/800x0/images/Le-numero-un-mondial-du-luxe-LVMH-tient-jeudi-son-assemblee-generale-dans-un-contexte-delicat-apres-avoir-ete-detrone-par-son-rival-Hermes-en-tant-que-premiere-capitalisation-boursiere-du-CAC-40-2067545.jpg"
+        },
+        {
+          "id": "pnews-c93cb1d9a537",
+          "title": "Trump signe une loi interdisant les paris sur la guerre et la mort aux États-Unis",
+          "summary": "La législation américaine serre la vis sur les marchés de prédiction en ligne après des polémiques liées à des parieurs avertis.",
+          "paragraphs": [
+            "Face aux vives critiques soulevées par des paris lucratifs enregistrés sur des plateformes comme Polymarket juste avant des frappes militaires américaines, une nouvelle loi a été promulguée pour interdire formellement les paris spéculatifs sur les conflits armés et les décès.",
+            "Cette mesure vise à contrer les risques croissants de délits d'initiés et à moraliser des marchés alternatifs dont la croissance rapide échappait jusqu'ici aux garde-fous réglementaires traditionnels de Wall Street."
+          ],
+          "author": "Cointelegraph by Isabelle Castro",
+          "sourceName": "Cointelegraph",
+          "sourceShort": "CT",
+          "sourceColor": "#B8860B",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.1,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T22:11:27Z",
+          "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report",
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg"
+        },
+        {
+          "id": "pnews-4718f886baba",
+          "title": "Frappes américaines à Cuba : le président Miguel Diaz-Canel refuse de s'agenouiller",
+          "summary": "Le dirigeant cubain rejette les accusations de menace militaire formulées par Washington après les récentes frappes sur le port de La Havane.",
+          "paragraphs": [
+            "Au lendemain des raids aériens américains menés contre des sites industriels et militaires dans la zone portuaire de la capitale cubaine, la tension reste maximale entre les deux pays. Le président Miguel Diaz-Canel a publiquement affirmé que son pays ne céderait en rien face à ce qu'il qualifie d'impérialisme agressif.",
+            "Il a également assuré que les drones et installations cubaines n'avaient à aucun moment représenté le moindre danger pour les intérêts ou la sécurité des États-Unis, dénonçant une agression injustifiée."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T22:55:22Z",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/pxXkZd3bL_e0Kx1bS2rSj_UpA8Q/0x179:4647x2793/432x243/filters:format(jpg)/2026/12/28/6b32d13ff1395737615783.jpg"
+        },
+        {
+          "id": "pnews-3d97dbce5bdb",
+          "title": "Vague de cyberattaques sans précédent contre les institutions françaises",
+          "summary": "Après le ministère de l'Intérieur, les sites de l'Assemblée nationale et des élections législatives sont la cible de hackers.",
+          "paragraphs": [
+            "La France fait face à une recrudescence spectaculaire d'actes de malveillance informatique visant directement ses infrastructures étatiques et démocratiques. Le Premier ministre Sébastien Lecornu a qualifié cette campagne de vagues de cyberattaques d'une intensité inédite.",
+            "Face à la vulnérabilité apparente des portails institutionnels, les agences gouvernementales de cybersécurité renforcent en urgence les protocoles de défense pour contrer ces intrusions répétées et protéger la souveraineté numérique du pays."
+          ],
+          "author": "Cécile GALLUCCIO",
+          "sourceName": "France 24",
+          "sourceShort": "F24",
+          "sourceColor": "#0086C9",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.6,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T20:54:23Z",
+          "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
+          "imageUrl": "https://s.france24.com/media/display/54544074-0491-11f2-920c-dda51d11c6f2/w:1024/p:16x9/FR-20261230-210323-210823-CS.jpg"
+        },
+        {
+          "id": "pnews-488180969009",
+          "title": "Des milliers d'iphones infectés par un logiciel espion via des logos de marques",
+          "summary": "Une campagne malveillante sophistiquée utilise des images de logos célèbres pour dissimuler ses serveurs de commande à travers le monde.",
+          "paragraphs": [
+            "Les chercheurs en cybersécurité ont mis en évidence un nouveau stealer baptisé P7, capable de contaminer des milliers d'appareils Apple sous iOS dans plus de 90 pays. Le logiciel malveillant se distingue par l'utilisation ingénieuse d'images de marques grand public pour masquer l'adresse de ses serveurs clandestins.",
+            "Une fois installée, la menace peut collecter des mots de passe, des identifiants de messageries sécurisées comme WeChat ainsi que des données de portefeuilles de cryptomonnaies, constituant l'une des menaces mobiles majeures de cette fin d'année."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.4,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T07:57:59Z",
+          "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png"
+        },
+        {
+          "id": "pnews-14b2d5809146",
+          "title": "Nvidia et les \"neoclouds\" : incertitudes sur le financement de l'écosystème IA en 2027",
+          "summary": "Le géant des puces graphiques pourrait réduire son soutien financier aux fournisseurs de puissance de calcul pour l'intelligence artificielle.",
+          "paragraphs": [
+            "L'industrie des structures de calcul cloud spécialisées dans l'IA, largement propulsée par les investissements massifs de Nvidia, s'apprête à traverser une période de turbulences. Des acteurs majeurs du secteur dépendent fortement des fonds et des processeurs alloués par le fabricant de puces.",
+            "Un éventuel désengagement ou un resserrement des conditions de financement de la part de Nvidia risquerait de bouleverser un marché en pleine surchauffe, forçant de nombreuses jeunes pousses à revoir leur modèle économique pour survivre."
+          ],
+          "author": "Elizabeth Lopatto",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 7.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T13:00:00Z",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-midday",
       "date": "2026-12-30",
