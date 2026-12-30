@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T12:39:04Z",
-  "updatedAtParis": "30/12/2026 13:39",
+  "generatedAt": "2026-12-30T14:38:31Z",
+  "updatedAtParis": "30/12/2026 15:38",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-cbb9f8e25f6f",
+      "title": "Le FBI ouvre une enquête sur le vol du code source des modèles Gemini de Google",
+      "summary": "Une faille de sécurité a permis à des pirates de dérober le code de modèles d'intelligence artificielle récents de Google.",
+      "paragraphs": [
+        "Le Federal Bureau of Investigation (FBI) s'est saisi de l'enquête concernant la cyberattaque de grande ampleur subie par Google, qui a conduit au vol de codes sources liés à deux versions récentes de ses modèles d'intelligence artificielle Gemini.",
+        "L'incident, survenu durant la période de Noël, a touché un environnement de test isolé où un pirate a exploité des informations d'identification dérobées à un employé pour s'introduire dans les systèmes de l'entreprise.",
+        "Alors que la firme de Mountain View collabore activement avec les agences fédérales pour évaluer l'étendue exacte des données compromises, cet événement met en lumière les risques croissants pesant sur la propriété intellectuelle des technologies d'IA générative."
+      ],
+      "author": "Jess Weatherbed",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.9,
+      "isBreaking": true,
+      "publishedAt": "2026-12-30T14:28:47Z",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "id": "pnews-f7f0fd81e172",
       "title": "Vague de cyberattaques : Lecornu promet d'accélérer la sécurisation de l'État",
@@ -29,6 +50,174 @@
       "publishedAt": "2026-12-30T12:35:08Z",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/yePBv-Oa8gFU-PqyLod6HwwdNbY/0x53:1024x629/432x243/filters:format(jpg)/2026/12/30/6b34f6ad652dc262873320.jpg"
+    },
+    {
+      "id": "pnews-5f8e2df0f58e",
+      "title": "Ukraine et Russie procèdent à un premier échange massif de 700 prisonniers",
+      "summary": "Un accord conclu en novembre permet la libération de 350 détenus de chaque camp, un second volet étant prévu.",
+      "paragraphs": [
+        "Un important échange de prisonniers de guerre s'est déroulé entre l'Ukraine et la Russie, marquant la concrétisation d'un accord diplomatique négocié le mois précédent entre les belligérants.",
+        "Au total, 700 personnes — 350 de chaque côté — ont été concernées par cette première vague de libérations, les contingents russes rapatriés transitant initialement par le territoire biélorusse.",
+        "Cette opération humanitaire d'envergure doit se poursuivre avec un second volet du même format, offrant une lueur d'espoir au milieu du conflit prolongé qui continue de ravager la région."
+      ],
+      "author": "FRANCE 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T14:15:56Z",
+      "url": "https://www.france24.com/fr/europe/20261230-russie-dit-avoir-%C3%A9chang%C3%A9-ukraine-350-prisonniers-guerre-chaque-camp",
+      "imageUrl": "https://s.france24.com/media/display/b527e62c-0459-11f2-babd-dda51d11c6f2/w:1024/p:16x9/AP26350511869965.jpg"
+    },
+    {
+      "id": "pnews-ac9577af8373",
+      "title": "Cuba face aux défis de sa transition politique après les frappes américaines",
+      "summary": "Le régime cubain, verrouillé par le parti unique et l'armée, peine à faire émerger de nouvelles figures.",
+      "paragraphs": [
+        "Dans le sillage des récentes tensions diplomatiques et des bombardements attribués aux États-Unis, le pouvoir centralisé à La Havane fait face à des interrogations cruciales sur son avenir institutionnel.",
+        "Organisé autour du Parti communiste et de l'appareil militaire depuis près de sept décennies, le système politique maintient Miguel Diaz-Canel à la tête de l'État jusqu'en 2028.",
+        "Toutefois, l'absence d'ouverture démocratique et la mainmise persistante de figures historiques ou de leurs cercles rapprochés bloquent l'émergence d'une véritable alternative de transition pour l'île."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T14:22:08Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-un-pouvoir-cubain-centralise-qui-laisse-peu-d-espace-a-l-emergence-d-une-figure-de-transition_6826600_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/28/281/0/3179/1589/644/322/60/0/1e847b5_ftp-1-5w3lvdurqn9r-2026-12-28t205503z-1189807138-rc28hpabngqu-rtrmadp-3-cuba-crisis-usa-protest.JPG"
+    },
+    {
+      "id": "pnews-c192e573fe0f",
+      "title": "Paracétamol « made in France » : la stratégie de Seqens vivement contestée",
+      "summary": "Le lancement prochain de la production locale de paracétamol fait l'objet de critiques acerbes de la part de concurrents.",
+      "paragraphs": [
+        "Alors que les premières boîtes de paracétamol issues de la future production française de Seqens sont attendues en pharmacie pour l'été 2027, le projet fait face à un tir croisé de la part de ses rivaux industriels.",
+        "Le dirigeant d'Ipsophène a notamment qualifié cette initiative de « marketing politique », affirmant que l'essentiel de la chaîne d'approvisionnement resterait fortement dépendant de la Chine pour la fourniture du principe actif.",
+        "Ce débat relance la question cruciale de la souveraineté sanitaire européenne et de la définition réelle d'une production pharmaceutique nationale face aux impératifs de la mondialisation des composants chimiques."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T14:24:39Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/industries/c-est-comme-importer-des-vetements-du-sri-lanka-ajouter-des-boutons-et-dire-que-c-est-made-in-france-le-futur-paracetamol-de-seqens-critique-par-son-concurrent_AD-202612300356.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/g29kakM4H2XbRrNZ6Jcy1ZK6LoY=/0x6:1232x699/800x0/images/-316127.jpg"
+    },
+    {
+      "id": "pnews-e0dccb55bd05",
+      "title": "Tensions chez Kering : la famille Pinault renouvelle sa confiance à son management",
+      "summary": "Malgré des propos controversés tenus par le dirigeant italien Luca de Meo, le géant du luxe fait bloc.",
+      "paragraphs": [
+        "La direction du groupe de luxe Kering se retrouve au cœur d'une polémique suite à la diffusion d'une vidéo de réunion interne dans laquelle le dirigeant compare certains clients importants à des « vaches à lait ».",
+        "Ces déclarations maladroites, rapidement virales sur les réseaux sociaux, ont entraîné une volatilité immédiate du cours de l'action en bourse et suscité l'incompréhension des observateurs du secteur.",
+        "En dépit de cette tempête médiatique et des critiques acerbes sur la gestion de la relation client haut de gamme, la famille Pinault a tenu à réaffirmer publiquement son soutien total à la direction."
+      ],
+      "author": "Rédaction Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T14:22:37Z",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
+      "imageUrl": "https://img.lemde.fr/2026/05/28/210/0/8192/4096/644/322/60/0/2cb729e_ftp-1-wbm875nu5vpf-2026-05-28t131859z-1662539249-rc2cila2h63p-rtrmadp-3-kering-agm.JPG"
+    },
+    {
+      "id": "pnews-31bbcc2676e9",
+      "title": "L'Union européenne instaure enfin sa réglementation contre la déforestation importée",
+      "summary": "Reporté à plusieurs reprises, ce texte ambitieux est salué par les ONG malgré quelques zones d'ombre.",
+      "paragraphs": [
+        "Après des années de reports successifs depuis 2023, le règlement européen visant à contrer la déforestation importée entre officiellement en application au sein de l'Union européenne.",
+        "Les organisations non gouvernementales de défense de l'environnement ont salué cette avancée majeure qui impose aux entreprises des vérifications strictes sur l'origine des matières premières comme le soja, l'huile de palme ou le bois.",
+        "Bien que jugée encore incomplète sur certains aspects par les associations écologistes, cette législation constitue un outil inédit pour contraindre les multinationales à assainir leurs chaînes d'approvisionnement mondiales."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T14:00:18Z",
+      "url": "https://www.franceinfo.fr/environnement/c-est-une-vraie-avancee-la-loi-contre-la-deforestation-importee-dans-l-ue-est-saluee-par-les-ong-meme-si-elle-reste-incomplete_8349635.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/7b-bU2wlxIKYWj8tUwRS5ahl6rQ/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/30/6b34d6d4d6faa707385184.jpg"
+    },
+    {
+      "id": "pnews-30d2945540be",
+      "title": "Affaire de la sextape à Saint-Étienne : Gaël Perdriau remis en liberté",
+      "summary": "L'ancien maire, condamné en appel à de la prison ferme, est placé sous contrôle judiciaire en attendant la Cassation.",
+      "paragraphs": [
+        "L'ancien maire de Saint-Étienne, Gaël Perdriau, condamné à une peine de quatre ans de prison ferme dans l'affaire du chantage à la sextape visant son ancien premier adjoint, a obtenu sa remise en liberté.",
+        "La justice a accepté sa demande formulée dans l'attente de l'examen de son pourvoi par la Cour de cassation, assortissant cette décision d'un strict contrôle judiciaire.",
+        "Cette affaire, qui a profondément ébranlé la vie politique locale et mis en lumière des méthodes de complot au sommet de la municipalité, continue ainsi ses soubresauts judiciaires."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T13:54:49Z",
+      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/l-ex-maire-de-saint-etienne-gael-perdriau-condamne-a-quatre-ans-de-prison-ferme-pour-chantage-a-la-sextape-remis-en-liberte-sous-controle-judiciaire_8350040.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/vqQrifF-oR0SWOD2zaCD9oClGBc/0x46:1200x721/432x243/filters:format(jpg)/2026/12/30/6b350dfecfd6f788999466.jpg"
+    },
+    {
+      "id": "pnews-14b2d5809146",
+      "title": "Nvidia et les fournisseurs de cloud : l'année 2027 sous le signe de l'incertitude",
+      "summary": "Les acteurs du « neocloud », soutenus massivement par Nvidia, s'apprêtent à traverser une période charnière.",
+      "paragraphs": [
+        "L'écosystème florissant des « neoclouds », ces entreprises qui achètent des puces Nvidia en quantité industrielle pour louer de la puissance de calcul aux développeurs d'IA, fait face à des perspectives financières incertaines pour l'année à venir.",
+        "Construit à coups de financements massifs et de partenariats étroits avec le géant des semi-conducteurs, ce marché pourrait connaître un ralentissement ou des restructurations notables si le rythme des investissements venait à s'ajuster.",
+        "Pour des acteurs majeurs de la location de GPU comme CoreWeave, Lambda ou Nebius, la capacité à diversifier leurs sources de revenus et à pérenniser leurs infrastructures sera déterminante face à un marché en pleine décantation."
+      ],
+      "author": "Elizabeth Lopatto",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 7.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T13:00:00Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "pnews-1f9dbd873b93",
+      "title": "Un nouveau cheval de Troie macOS cible les outils de développement et d'IA",
+      "summary": "Déguisé en mise à jour Chrome, le malware « RPG Stealer » sévit sur les ordinateurs Apple.",
+      "paragraphs": [
+        "La sécurité des utilisateurs de macOS est mise à rude épreuve avec la découverte d'un nouveau logiciel malveillant baptisé RPG Stealer, qui se fait passer pour une mise à jour légitime du navigateur Google Chrome.",
+        "Une fois installé sur la machine de la victime, le programme malveillant procède au vol systématique de données sensibles, incluant les mots de passe des navigateurs et les identifiants de portefeuilles numériques.",
+        "Spécificité notable de cette menace : elle s'attaque également aux clés d'API et aux identifiants utilisés pour interagir avec des outils de codage basés sur l'intelligence artificielle comme Claude Code ou Codex."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T11:42:48Z",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg"
     },
     {
       "id": "pnews-3fa83563a4c8",
@@ -71,27 +260,6 @@
       "publishedAt": "2026-12-30T12:01:41Z",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
       "imageUrl": "https://s.france24.com/media/display/8e6a6016-0448-11f2-b9cb-b345180e84f4/w:1024/p:16x9/Screenshot-2026-12-30-125240.png"
-    },
-    {
-      "id": "pnews-1f9dbd873b93",
-      "title": "MacOS : un redoutable malware se fait passer pour une mise à jour de Chrome",
-      "summary": "Baptisé RPG Stealer, un nouveau logiciel malveillant cible les utilisateurs de Mac en volant mots de passe, portefeuilles crypto et identifiants d'outils d'IA.",
-      "paragraphs": [
-        "Découvert par les chercheurs en cybersécurité de Jamf Threat Labs, ce trojan se dissimule sous les traits d'une mise à jour légitime de Google Chrome pour tromper la vigilance des utilisateurs.",
-        "Une fois installé, le malware est capable de siphonner des données sensibles variées, incluant des clés de chiffrement, des accès à des cryptomonnaies et des identifiants liés à des assistants de codage par IA.",
-        "Cette menace met en lumière la diversification des vecteurs d'attaque visant spécifiquement l'écosystème macOS et les environnements de développement."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 7.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T11:42:48Z",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg"
     },
     {
       "id": "pnews-44abcd2fbfd4",
@@ -157,27 +325,6 @@
       "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg"
     },
     {
-      "id": "pnews-31bbcc2676e9",
-      "title": "L'Union européenne instaure enfin sa loi contre la déforestation importée",
-      "summary": "Longtemps reporté, le règlement européen visant à interdire la commercialisation de produits issus de la déforestation entre en application, salué par les ONG.",
-      "paragraphs": [
-        "Ce texte majeur impose aux entreprises prouvant l'origine non-déforestée de matières premières clés comme le cacao, le café ou le bois d'accéder au marché communautaire.",
-        "Bien que les organisations environnementales applaudissent cette avancée réglementaire historique, elles regrettent l'existence de failles et de compromis dans son application finale.",
-        "Les multinationales vont devoir adapter en profondeur leurs chaînes d'approvisionnement mondiales pour se conformer à ces exigences de traçabilité intransigeantes."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T11:51:35Z",
-      "url": "https://www.franceinfo.fr/environnement/c-est-une-vraie-avancee-la-loi-contre-la-deforestation-importee-dans-l-ue-est-saluee-par-les-ong-meme-si-elle-reste-incomplete_8349635.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/7b-bU2wlxIKYWj8tUwRS5ahl6rQ/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/30/6b34d6d4d6faa707385184.jpg"
-    },
-    {
       "id": "pnews-5faf72604248",
       "title": "Missiles russes en Ukraine : la France n'exclut pas une interception",
       "summary": "Le chef d'état-major de l'armée de l'air a évoqué l'hypothèse d'une interception par la France de missiles russes dans le ciel ukrainien, suscitant une vive réaction de Moscou.",
@@ -200,12 +347,12 @@
     },
     {
       "id": "pnews-488180969009",
-      "title": "Des milliers d'iPhones infectés par un logiciel espion dissimulé dans des logos",
-      "summary": "Une vaste campagne de cyberespionnage utilise des images de marques connues pour masquer l'adresse de ses serveurs de commande et dérober les données de milliers d'appareils.",
+      "title": "Des milliers d'iPhone infectés par un logiciel espion sophistiqué",
+      "summary": "Une campagne mondiale utilise des images de logos de marques pour masquer les serveurs de commande de malwares.",
       "paragraphs": [
-        "La campagne, active fin décembre, a touché des iPhone dans plus de 90 pays à travers le monde grâce au malware baptisé P7.",
-        "Le stratagème technique repose sur la dissimulation d'adresses de serveurs C2 au cœur de pixels d'images de logos populaires pour contourner les analyses comportementales classiques.",
-        "Le logiciel espion récupère activement des informations critiques telles que des mots de passe, des identifiants de messagerie et des données financières mobiles."
+        "Une vaste campagne de cyberattaques a compromis des milliers d'appareils Apple iPhone répartis dans plus de 90 pays à travers le monde, selon les révélations récentes de chercheurs en cybersécurité.",
+        "Baptisé P7, le logiciel espion découvert exploite une méthode ingénieuse consistant à cacher les adresses des serveurs de commande et de contrôle au sein même de pixels d'images de marques grand public.",
+        "Le malware dispose de redoutables capacités d'exfiltration de données, ciblant notamment les mots de passe enregistrés, les portefeuilles de cryptomonnaies et les historiques de messagerie instantanée des utilisateurs."
       ],
       "author": "Rédaction The Hacker News",
       "sourceName": "The Hacker News",
@@ -213,7 +360,7 @@
       "sourceColor": "#4338CA",
       "pillar": "sciences-cyber",
       "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 7.6,
+      "score": 8.7,
       "isBreaking": false,
       "publishedAt": "2026-12-30T07:57:59Z",
       "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
@@ -1121,156 +1268,235 @@
       "publishedAt": "2026-12-29T11:37:46Z",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "imageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png"
-    },
-    {
-      "id": "pnews-10b019e7896d",
-      "title": "Exploitation active d'une faille critique CVSS 10.0 dans l'agent IA ByteDance",
-      "summary": "Une vulnérabilité majeure non corrigée dans des paquets open-source expose les serveurs à des exécutions de commandes arbitraires.",
-      "paragraphs": [
-        "Une vulnérabilité critique affichant un score maximal de 10.0 sur l'échelle CVSS (CVE-2026-81735) frappe l'outil d'intelligence artificielle open-source ByteDance UI-TARS. Des campagnes d'exploitation active ont d'ores et đã été signalées dans la nature par les cabinets de sécurité.",
-        "Le problème réside dans une absence totale d'authentification pour des fonctions critiques, permettant à des attaquants distants d'exécuter des commandes arbitraires avec les privilèges de l'utilisateur exécutant le serveur.",
-        "Plusieurs paquets npm maintenus par des tiers tardant à intégrer les correctifs nécessaires, les administrateurs de systèmes utilisant ces agents IA sont appelés à auditer d'urgence leurs dépendances pour éviter toute compromission totale."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T07:50:25Z",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg"
-    },
-    {
-      "id": "pnews-c0bf960f3367",
-      "title": "Frappes américaines à Cuba : condamnation internationale et rupture des relations",
-      "summary": "Les États-Unis ont frappé des cibles militaires à La Havane, provoquant une condamnation unanime à l'international et la rupture des relations diplomatiques par Cuba.",
-      "paragraphs": [
-        "Dans la nuit, des frappes américaines ont touché une installation militaire portuaire à La Havane, marquant une escalade brutale dans le contentieux historique de près de 70 ans entre les États-Unis et Cuba. Le président Donald Trump justifie cette action par des impératifs de sécurité nationale, évoquant une menace militaire cubaine imminente.",
-        "En réaction, le président cubain Miguel Diaz-Canel a immédiatement annoncé la rupture des relations diplomatiques avec Washington, affirmant que Cuba ne céderait pas sous la contrainte. L'ONU, la Chine, la Russie et l'Iran ont dénoncé une violation manifeste de la souveraineté, tandis que l'Union européenne et plusieurs pays latino-américains appellent d'urgence à la retenue.",
-        "Cette confrontation directe entraîne des répercussions concrètes immédiates, notamment la fermeture de l'espace aérien cubain par les autorités aéronautiques mondiales, perturbant durablement le trafic aérien dans la région des Caraïbes."
-      ],
-      "author": "FRANCE 24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.5,
-      "isBreaking": true,
-      "publishedAt": "2026-12-29T00:46:20Z",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
-      "imageUrl": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
-    },
-    {
-      "id": "pnews-229a4b9f02b9",
-      "title": "Frappes américaines sur Cuba : Washington et La Havane s'affirment au bord du gouffre",
-      "summary": "Les États-Unis ont mené des frappes aériennes contre La Havane dans la nuit, provoquant la rupture des relations diplomatiques par Cuba et une onde de choc géopolitique internationale.",
-      "paragraphs": [
-        "Dans un retour spectaculaire aux heures les plus tendues de la guerre froide, l'administration de Donald Trump a ordonné des bombardements ciblés sur le port et des infrastructures militaires à La Havane, invoquant une impérieuse menace sécuritaire.",
-        "Le président cubain Miguel Diaz-Canel a immédiatement réagi en rompant les liens diplomatiques avec Washington, tout en affirmant que son pays ne céderait à aucune intimidation, tandis que Donald Trump n'exclut pas de nouvelles actions.",
-        "Cette escalade soudaine provoque des ondes de choc diplomatiques mondiales, le Mexique exigeant le respect de la souveraineté cubaine et l'Europe s'inquiétant de la déstabilisation de la région des Caraïbes."
-      ],
-      "author": "France 24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.5,
-      "isBreaking": true,
-      "publishedAt": "2026-12-28T22:39:27Z",
-      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261228-usa-cuba-le-retour-d-un-bras-de-fer-historique",
-      "imageUrl": "https://s.france24.com/media/display/a963f9e4-030e-11f2-b2d5-b345180e84f4/w:1024/p:16x9/JT00025183-VOD-00062158-CS2200.jpg"
-    },
-    {
-      "id": "pnews-8154799e3234",
-      "title": "Frappes américaines à Cuba : La Havane visée, vives réactions internationales",
-      "summary": "Des installations militaires ont été touchées par des tirs américains, provoquant une onde de choc diplomatique.",
-      "paragraphs": [
-        "Dans la nuit, des frappes aériennes attribuées aux États-Unis ont touché une infrastructure militaire à La Havane, marquant une escalade majeure et inattendue dans les relations bilatérales entre Washington et le régime cubain.",
-        "Le président cubain Miguel Diaz-Canel a immédiatement condamné une agression injustifiée, affirmant que l'île ne céderait à aucune intimidation ni contrainte. De son côté, l'administration américaine a justifié l'opération par des impératifs de sécurité nationale.",
-        "Cette action militaire a suscité de vives condamnations à travers le monde, notamment en Europe, et a entraîné des perturbations immédiates du trafic aérien régional ainsi que des rassemblements de protestation."
-      ],
-      "author": "Chloé LAUVERGNIER",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.4,
-      "isBreaking": true,
-      "publishedAt": "2026-12-28T21:46:30Z",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines",
-      "imageUrl": "https://s.france24.com/media/display/2b7b332c-02fe-11f2-a65a-c96e65c7c051/w:1024/p:16x9/image2-159.png"
-    },
-    {
-      "id": "pnews-d98d15f21a0a",
-      "title": "Cyberattaque massive au Japon : 300 000 dossiers compromis sur le portail gouvernemental",
-      "summary": "L'Agence numérique japonaise a suspendu plusieurs services en ligne après une intrusion non autorisée ayant potentiellement exposé des données sensibles.",
-      "paragraphs": [
-        "L'incident de cybersécurité touche directement le « My Number Portal », un système d'application gouvernemental centralisé qui sert de pierre angulaire aux services administratifs numériques au Japon.",
-        "Près de 300 000 personnes pourraient voir leurs informations personnelles compromises, obligeant les autorités à couper en urgence les passerelles informatiques concernées pour mener des investigations approfondies.",
-        "Cet événement relance le débat crucial sur la résilience des infrastructures numériques étatiques face à la sophistication croissante des cyberattaques ciblant les services publics."
-      ],
-      "author": "BleepingComputer",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T22:51:08Z",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/28/japan.jpg"
-    },
-    {
-      "id": "pnews-a555b7107f8a",
-      "title": "Rome durcit le ton : l'oubli de la bouteille d'eau pour nettoyer les déjections canines devi…",
-      "summary": "La municipalité de Rome impose de nouvelles règles d'hygiène urbaine obligeant les propriétaires de chiens à rincer les rues sous peine de lourdes sanctions.",
-      "paragraphs": [
-        "Face aux défis récurrents de la propreté urbaine, la ville de Rome a mis en place une obligation stricte pour tous les propriétaires de chiens, qui doivent désormais circuler munis d'une bouteille d'eau pour nettoyer systématiquement les zones souillées par leurs animaux.",
-        "Le non-respect de cette mesure municipale expose les contrevenants à des amendes pouvant s'élever jusqu'à 500 euros, traduisant la volonté des autorités locales de sévir contre les incivilités du quotidien.",
-        "Si la mesure vise à améliorer la salubrité des espaces publics de la capitale italienne, elle susvient de vives discussions et des retours partagés au sein de la communauté des résidents et des propriétaires d'animaux."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T22:41:04Z",
-      "url": "https://www.franceinfo.fr/monde/italie/a-rome-laisser-son-chien-uriner-dans-la-rue-peut-desormais-couter-cher_8347679.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/FDbPj5WM71ykvnzDPzPftvPskpY/43x0:1471x803/432x243/filters:format(jpg)/2026/12/28/6b32d99a7b5e8078391220.jpg"
-    },
-    {
-      "id": "pnews-05570a74186c",
-      "title": "Frappes contre Cuba : la présidente du Mexique brise la neutralité et exige le dialogue",
-      "summary": "Claudia Sheinbaum a condamné l'intervention américaine et rappelé l'aide humanitaire fournie par son pays, actant un virage diplomatique régional majeur.",
-      "paragraphs": [
-        "Rompant avec la tradition de non-ingérence stricte observée jusqu'ici par Mexico, la présidente mexicaine Claudia Sheinbaum a exigé le respect inconditionnel de la souveraineté cubaine au lendemain des frappes de Washington.",
-        "Le Mexique, qui fournit déjà un soutien énergétique et humanitaire à l'île, s'inquiète ouvertement de l'embrasement de sa zone frontalière et appelle à une désescalade immédiate par la voie diplomatique.",
-        "Cette prise de position isole un peu plus la stratégie unilatérale américaine en Amérique latine et place les gouvernements voisins face à un choix géopolitique délicat."
-      ],
-      "author": "France 24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-28T22:21:37Z",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-la-pr%C3%A9sidente-du-mexique-sort-de-sa-position-de-non-ing%C3%A9rence-et-appelle-au-dialogue",
-      "imageUrl": "https://s.france24.com/media/display/038a4dfc-0309-11f2-9061-b345180e84f4/w:1024/p:16x9/NW329967-O-01-20261228-01.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2026-12-30-morning",
+      "date": "2026-12-30",
+      "slot": "morning",
+      "slotLabel": "Édition du Matin",
+      "generatedAt": "2026-12-30T14:38:31Z",
+      "generatedAtParis": "30/12/2026 15:38",
+      "headline": "Sécurité des géants de la tech, tensions géopolitiques et enjeux industriels majeurs",
+      "highlights": [
+        "Enquête du FBI sur le vol du code source des modèles Gemini de Google",
+        "Échange historique de 700 prisonniers de guerre entre l'Ukraine et la Russie",
+        "Découverte d'une campagne de malwares ciblant des milliers d'iPhone dans le monde"
+      ],
+      "articles": [
+        {
+          "id": "pnews-cbb9f8e25f6f",
+          "title": "Le FBI ouvre une enquête sur le vol du code source des modèles Gemini de Google",
+          "summary": "Une faille de sécurité a permis à des pirates de dérober le code de modèles d'intelligence artificielle récents de Google.",
+          "paragraphs": [
+            "Le Federal Bureau of Investigation (FBI) s'est saisi de l'enquête concernant la cyberattaque de grande ampleur subie par Google, qui a conduit au vol de codes sources liés à deux versions récentes de ses modèles d'intelligence artificielle Gemini.",
+            "L'incident, survenu durant la période de Noël, a touché un environnement de test isolé où un pirate a exploité des informations d'identification dérobées à un employé pour s'introduire dans les systèmes de l'entreprise.",
+            "Alors que la firme de Mountain View collabore activement avec les agences fédérales pour évaluer l'étendue exacte des données compromises, cet événement met en lumière les risques croissants pesant sur la propriété intellectuelle des technologies d'IA générative."
+          ],
+          "author": "Jess Weatherbed",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.9,
+          "isBreaking": true,
+          "publishedAt": "2026-12-30T14:28:47Z",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-14b2d5809146",
+          "title": "Nvidia et les fournisseurs de cloud : l'année 2027 sous le signe de l'incertitude",
+          "summary": "Les acteurs du « neocloud », soutenus massivement par Nvidia, s'apprêtent à traverser une période charnière.",
+          "paragraphs": [
+            "L'écosystème florissant des « neoclouds », ces entreprises qui achètent des puces Nvidia en quantité industrielle pour louer de la puissance de calcul aux développeurs d'IA, fait face à des perspectives financières incertaines pour l'année à venir.",
+            "Construit à coups de financements massifs et de partenariats étroits avec le géant des semi-conducteurs, ce marché pourrait connaître un ralentissement ou des restructurations notables si le rythme des investissements venait à s'ajuster.",
+            "Pour des acteurs majeurs de la location de GPU comme CoreWeave, Lambda ou Nebius, la capacité à diversifier leurs sources de revenus et à pérenniser leurs infrastructures sera déterminante face à un marché en pleine décantation."
+          ],
+          "author": "Elizabeth Lopatto",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 7.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T13:00:00Z",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-c192e573fe0f",
+          "title": "Paracétamol « made in France » : la stratégie de Seqens vivement contestée",
+          "summary": "Le lancement prochain de la production locale de paracétamol fait l'objet de critiques acerbes de la part de concurrents.",
+          "paragraphs": [
+            "Alors que les premières boîtes de paracétamol issues de la future production française de Seqens sont attendues en pharmacie pour l'été 2027, le projet fait face à un tir croisé de la part de ses rivaux industriels.",
+            "Le dirigeant d'Ipsophène a notamment qualifié cette initiative de « marketing politique », affirmant que l'essentiel de la chaîne d'approvisionnement resterait fortement dépendant de la Chine pour la fourniture du principe actif.",
+            "Ce débat relance la question cruciale de la souveraineté sanitaire européenne et de la définition réelle d'une production pharmaceutique nationale face aux impératifs de la mondialisation des composants chimiques."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T14:24:39Z",
+          "url": "https://www.bfmtv.com/economie/entreprises/industries/c-est-comme-importer-des-vetements-du-sri-lanka-ajouter-des-boutons-et-dire-que-c-est-made-in-france-le-futur-paracetamol-de-seqens-critique-par-son-concurrent_AD-202612300356.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/g29kakM4H2XbRrNZ6Jcy1ZK6LoY=/0x6:1232x699/800x0/images/-316127.jpg"
+        },
+        {
+          "id": "pnews-e0dccb55bd05",
+          "title": "Tensions chez Kering : la famille Pinault renouvelle sa confiance à son management",
+          "summary": "Malgré des propos controversés tenus par le dirigeant italien Luca de Meo, le géant du luxe fait bloc.",
+          "paragraphs": [
+            "La direction du groupe de luxe Kering se retrouve au cœur d'une polémique suite à la diffusion d'une vidéo de réunion interne dans laquelle le dirigeant compare certains clients importants à des « vaches à lait ».",
+            "Ces déclarations maladroites, rapidement virales sur les réseaux sociaux, ont entraîné une volatilité immédiate du cours de l'action en bourse et suscité l'incompréhension des observateurs du secteur.",
+            "En dépit de cette tempête médiatique et des critiques acerbes sur la gestion de la relation client haut de gamme, la famille Pinault a tenu à réaffirmer publiquement son soutien total à la direction."
+          ],
+          "author": "Rédaction Le Monde Économie",
+          "sourceName": "Le Monde Économie",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 7.6,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T14:22:37Z",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
+          "imageUrl": "https://img.lemde.fr/2026/05/28/210/0/8192/4096/644/322/60/0/2cb729e_ftp-1-wbm875nu5vpf-2026-05-28t131859z-1662539249-rc2cila2h63p-rtrmadp-3-kering-agm.JPG"
+        },
+        {
+          "id": "pnews-5f8e2df0f58e",
+          "title": "Ukraine et Russie procèdent à un premier échange massif de 700 prisonniers",
+          "summary": "Un accord conclu en novembre permet la libération de 350 détenus de chaque camp, un second volet étant prévu.",
+          "paragraphs": [
+            "Un important échange de prisonniers de guerre s'est déroulé entre l'Ukraine et la Russie, marquant la concrétisation d'un accord diplomatique négocié le mois précédent entre les belligérants.",
+            "Au total, 700 personnes — 350 de chaque côté — ont été concernées par cette première vague de libérations, les contingents russes rapatriés transitant initialement par le territoire biélorusse.",
+            "Cette opération humanitaire d'envergure doit se poursuivre avec un second volet du même format, offrant une lueur d'espoir au milieu du conflit prolongé qui continue de ravager la région."
+          ],
+          "author": "FRANCE 24",
+          "sourceName": "France 24",
+          "sourceShort": "F24",
+          "sourceColor": "#0086C9",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T14:15:56Z",
+          "url": "https://www.france24.com/fr/europe/20261230-russie-dit-avoir-%C3%A9chang%C3%A9-ukraine-350-prisonniers-guerre-chaque-camp",
+          "imageUrl": "https://s.france24.com/media/display/b527e62c-0459-11f2-babd-dda51d11c6f2/w:1024/p:16x9/AP26350511869965.jpg"
+        },
+        {
+          "id": "pnews-ac9577af8373",
+          "title": "Cuba face aux défis de sa transition politique après les frappes américaines",
+          "summary": "Le régime cubain, verrouillé par le parti unique et l'armée, peine à faire émerger de nouvelles figures.",
+          "paragraphs": [
+            "Dans le sillage des récentes tensions diplomatiques et des bombardements attribués aux États-Unis, le pouvoir centralisé à La Havane fait face à des interrogations cruciales sur son avenir institutionnel.",
+            "Organisé autour du Parti communiste et de l'appareil militaire depuis près de sept décennies, le système politique maintient Miguel Diaz-Canel à la tête de l'État jusqu'en 2028.",
+            "Toutefois, l'absence d'ouverture démocratique et la mainmise persistante de figures historiques ou de leurs cercles rapprochés bloquent l'émergence d'une véritable alternative de transition pour l'île."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T14:22:08Z",
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-un-pouvoir-cubain-centralise-qui-laisse-peu-d-espace-a-l-emergence-d-une-figure-de-transition_6826600_3210.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/28/281/0/3179/1589/644/322/60/0/1e847b5_ftp-1-5w3lvdurqn9r-2026-12-28t205503z-1189807138-rc28hpabngqu-rtrmadp-3-cuba-crisis-usa-protest.JPG"
+        },
+        {
+          "id": "pnews-30d2945540be",
+          "title": "Affaire de la sextape à Saint-Étienne : Gaël Perdriau remis en liberté",
+          "summary": "L'ancien maire, condamné en appel à de la prison ferme, est placé sous contrôle judiciaire en attendant la Cassation.",
+          "paragraphs": [
+            "L'ancien maire de Saint-Étienne, Gaël Perdriau, condamné à une peine de quatre ans de prison ferme dans l'affaire du chantage à la sextape visant son ancien premier adjoint, a obtenu sa remise en liberté.",
+            "La justice a accepté sa demande formulée dans l'attente de l'examen de son pourvoi par la Cour de cassation, assortissant cette décision d'un strict contrôle judiciaire.",
+            "Cette affaire, qui a profondément ébranlé la vie politique locale et mis en lumière des méthodes de complot au sommet de la municipalité, continue ainsi ses soubresauts judiciaires."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 7.7,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T13:54:49Z",
+          "url": "https://www.franceinfo.fr/faits-divers/justice-proces/l-ex-maire-de-saint-etienne-gael-perdriau-condamne-a-quatre-ans-de-prison-ferme-pour-chantage-a-la-sextape-remis-en-liberte-sous-controle-judiciaire_8350040.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/vqQrifF-oR0SWOD2zaCD9oClGBc/0x46:1200x721/432x243/filters:format(jpg)/2026/12/30/6b350dfecfd6f788999466.jpg"
+        },
+        {
+          "id": "pnews-31bbcc2676e9",
+          "title": "L'Union européenne instaure enfin sa réglementation contre la déforestation importée",
+          "summary": "Reporté à plusieurs reprises, ce texte ambitieux est salué par les ONG malgré quelques zones d'ombre.",
+          "paragraphs": [
+            "Après des années de reports successifs depuis 2023, le règlement européen visant à contrer la déforestation importée entre officiellement en application au sein de l'Union européenne.",
+            "Les organisations non gouvernementales de défense de l'environnement ont salué cette avancée majeure qui impose aux entreprises des vérifications strictes sur l'origine des matières premières comme le soja, l'huile de palme ou le bois.",
+            "Bien que jugée encore incomplète sur certains aspects par les associations écologistes, cette législation constitue un outil inédit pour contraindre les multinationales à assainir leurs chaînes d'approvisionnement mondiales."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 7.9,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T14:00:18Z",
+          "url": "https://www.franceinfo.fr/environnement/c-est-une-vraie-avancee-la-loi-contre-la-deforestation-importee-dans-l-ue-est-saluee-par-les-ong-meme-si-elle-reste-incomplete_8349635.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/7b-bU2wlxIKYWj8tUwRS5ahl6rQ/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/30/6b34d6d4d6faa707385184.jpg"
+        },
+        {
+          "id": "pnews-488180969009",
+          "title": "Des milliers d'iPhone infectés par un logiciel espion sophistiqué",
+          "summary": "Une campagne mondiale utilise des images de logos de marques pour masquer les serveurs de commande de malwares.",
+          "paragraphs": [
+            "Une vaste campagne de cyberattaques a compromis des milliers d'appareils Apple iPhone répartis dans plus de 90 pays à travers le monde, selon les révélations récentes de chercheurs en cybersécurité.",
+            "Baptisé P7, le logiciel espion découvert exploite une méthode ingénieuse consistant à cacher les adresses des serveurs de commande et de contrôle au sein même de pixels d'images de marques grand public.",
+            "Le malware dispose de redoutables capacités d'exfiltration de données, ciblant notamment les mots de passe enregistrés, les portefeuilles de cryptomonnaies et les historiques de messagerie instantanée des utilisateurs."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.7,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T07:57:59Z",
+          "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png"
+        },
+        {
+          "id": "pnews-1f9dbd873b93",
+          "title": "Un nouveau cheval de Troie macOS cible les outils de développement et d'IA",
+          "summary": "Déguisé en mise à jour Chrome, le malware « RPG Stealer » sévit sur les ordinateurs Apple.",
+          "paragraphs": [
+            "La sécurité des utilisateurs de macOS est mise à rude épreuve avec la découverte d'un nouveau logiciel malveillant baptisé RPG Stealer, qui se fait passer pour une mise à jour légitime du navigateur Google Chrome.",
+            "Une fois installé sur la machine de la victime, le programme malveillant procède au vol systématique de données sensibles, incluant les mots de passe des navigateurs et les identifiants de portefeuilles numériques.",
+            "Spécificité notable de cette menace : elle s'attaque également aux clés d'API et aux identifiants utilisés pour interagir avec des outils de codage basés sur l'intelligence artificielle comme Claude Code ou Codex."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2026-12-30T11:42:48Z",
+          "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-evening",
       "date": "2026-12-30",
