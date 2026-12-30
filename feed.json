@@ -1,8 +1,97 @@
 {
-  "generatedAt": "2026-12-29T14:31:54Z",
-  "latestDate": "2026-12-29",
-  "totalBriefings": 5,
+  "generatedAt": "2026-12-30T13:42:17Z",
+  "latestDate": "2026-12-30",
+  "totalBriefings": 6,
   "items": [
+    {
+      "id": "2026-12-30-tgv-bloque-8-heures-l-importance-d-anticip-b5d0536b",
+      "date": "2026-12-30",
+      "profile": "resilience-fr",
+      "profileLabel": "Résilience & Crises France",
+      "title": "TGV bloqué 8 heures : l'importance d'anticiper les imprévus de transport",
+      "score": 6.0,
+      "summary": "Un TGV reliant Paris à Toulon a subi un retard total de 8 heures, portant le trajet à 12 heures au lieu de 4, à cause de la panne d'une rame survenue en Saône-et-Loire. Bloqués toute la nuit du mardi 29 décembre, les 450 passagers ont souffert de la chaleur, de l'absence d'électricité et de l'impossibilité d'ouvrir les fenêtres, avant d'être transférés dans une autre rame. Cet incident a fortement perturbé le trafic ferroviaire sur la ligne Sud-Est.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-commencait-a-avoir-tres-chaud-le-temoignage-des-passagers-du-tgv-paris-toulon-retarde-de-heures_8348984.html#xtor=RSS-3-%5Bfrance%5D",
+      "hookIdea": "Hook (3s) : « 12h de train au lieu de 4 et plus de clim : la galère des passagers du TGV Paris-Toulon. » — Angle : Pourquoi avoir toujours de l'eau et des vivres sur soi en voyage.",
+      "seoAngle": "Que mettre dans son sac pour survivre à une panne de transport prolongée ?",
+      "tags": [
+        "transport",
+        "panne",
+        "autonomie",
+        "prevention"
+      ]
+    },
+    {
+      "id": "2026-12-30-la-prochaine-vague-d-innovation-logicielle-e2d0fe67",
+      "date": "2026-12-30",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "La prochaine vague d'innovation logicielle passera-t-elle par la suppression des couches ?",
+      "score": 6.0,
+      "summary": "Une discussion de la communauté analyse l'impact de la génération de code par l'IA sur les abstractions et les couches logicielles. Alors que certains estiment que le coût quasi nul du code permettra de supprimer des couches superflues, d'autres soulignent que ces standards restent indispensables pour la coordination et la fiabilité des grands systèmes.",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "ia",
+        "dev-tools",
+        "architecture",
+        "open-source"
+      ]
+    },
+    {
+      "id": "2026-12-30-une-faille-de-26-ans-dans-glibc-permet-l-e-73f4d608",
+      "date": "2026-12-30",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Une faille de 26 ans dans glibc permet l'élévation de privilèges root",
+      "score": 6.0,
+      "summary": "Une vulnérabilité critique d'élévation de privilège local vieille de 26 ans a été découverte dans glibc, permettant d'obtenir les droits root sans mot de passe. Le mécanisme exploite des opérations sur les chaînes de caractères, un oubli de blacklist de variables d'environnement et le traitement des jeux de caractères.",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "security",
+        "linux",
+        "devops"
+      ]
+    },
+    {
+      "id": "2026-12-30-battre-les-reseaux-de-neurones-avec-du-cod-15b761bf",
+      "date": "2026-12-30",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Battre les réseaux de neurones avec du code",
+      "score": 6.0,
+      "summary": "Une analyse technique explore la correspondance conceptuelle entre les réseaux de neurones et le code logique traditionnel, assimilant les réseaux à de vastes structures conditionnelles imbriquées. L'article met en lumière comment le choix historique des GPU a favorisé l'exécution matricielle de ces structures.",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "ia",
+        "neural-networks",
+        "dev-tools",
+        "architecture"
+      ]
+    },
+    {
+      "id": "2026-12-30-jarvis-controle-vocal-et-modelisation-3d-p-38ab887c",
+      "date": "2026-12-30",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Jarvis : contrôle vocal et modélisation 3D par Simon Willison",
+      "score": 6.0,
+      "summary": "Simon Willison partage son expérience d'utilisation de l'outil Skydive d'OpenAI pour contrôler vocalement le logiciel Bambu Studio sur Mac. Il décrit la modélisation à l'oral d'un objet simple qui est ensuite généré et envoyé directement à l'imprimante 3D.",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "ia",
+        "agents",
+        "dev-tools",
+        "generative-ai"
+      ]
+    },
     {
       "id": "2026-12-29-openrouter-pour-les-modeles-non-censures-a5ab8ecf",
       "date": "2026-12-29",
