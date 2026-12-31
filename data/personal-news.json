@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T19:27:59Z",
-  "updatedAtParis": "31/12/2026 20:27",
+  "generatedAt": "2026-12-31T20:28:13Z",
+  "updatedAtParis": "31/12/2026 21:28",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -31,25 +31,46 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
     },
     {
-      "id": "pnews-a00a694b94ab",
-      "title": "Guerre en Ukraine : un enfant tué à Kharkiv malgré la trêve du Nouvel An",
-      "summary": "Alors qu'un cessez-le-feu de 48 heures était entré en vigueur, des frappes de drones russes ont touché Kharkiv, provoquant de nouvelles accusations mutuelles.",
+      "id": "pnews-03be38c21507",
+      "title": "Vœux d'Emmanuel Macron : un bilan agité et un appel à l'unité",
+      "summary": "Pour ses derniers vœux du Nouvel An, le chef de l'État a défendu son action tout en reconnaissant des échecs à l'approche de la présidentielle.",
       "paragraphs": [
-        "La trêve de quarante-deux heures négociée sous l'égide des États-Unis pour les fêtes de fin d'année a été assombrie par la mort d'un enfant à Kharkiv, victime de frappes de drones attribuées aux forces russes.",
-        "De son côté, Moscou a fermement rejeté la responsabilité de cette rupture, accusant Kiev d'avoir violé le cessez-le-feu à plusieurs centaines de reprises par des tirs d'artillerie et des attaques de drones.",
-        "Cet incident tragique souligne la fragilité extrême des accords de paix temporaires et la persistance des hostilités sur le terrain malgré les efforts diplomatiques en cours."
+        "Dans une allocution solennelle marquant la fin de ses dix années à l'Élysée, Emmanuel Macron a dressé un bilan contrasté de son double quinquennat. S'il a salué la création d'emplois, la relance du nucléaire et l'essor de l'intelligence artificielle française avec Mistral AI, il a admis n'avoir « pas tout réussi » et a regretté de n'avoir su convaincre de la nécessité de réformer le système de retraites.",
+        "À trois mois de l'élection présidentielle et alors qu'il ne peut se représenter, le président sortant a insisté sur l'importance de préserver les institutions et l'esprit républicain. Il a lancé un appel vibrant à l'unité et à « l'esprit de résistance » face aux incertitudes géopolitiques et économiques mondiales.",
+        "Cette dernière prise de parole officielle lance de facto la dernière ligne droite de la campagne présidentielle, où les différents candidats se positionnent déjà pour lui succéder, sur fond de tensions sociales et d'attentes fortes des électeurs."
       ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.9,
-      "isBreaking": true,
-      "publishedAt": "2026-12-31T14:16:20Z",
-      "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/31/768/0/4953/2476/644/322/60/0/b3bdddb_ftp-1-ows3msihxawd-afp-e3qa79e.jpg"
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T20:07:54Z",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/Tu1crJrkQ15b8Tq0AU7KxdcdEoA/0x70:1024x646/432x243/filters:format(jpg)/2026/12/31/6b36b350804bd566540446.jpg"
+    },
+    {
+      "id": "pnews-5b3faa55c3a1",
+      "title": "Surpopulation carcérale record : plus de 91 000 détenus en France",
+      "summary": "La densité des prisons françaises atteint un niveau inédit de 144,3 %, accentuant la pression sur l'administration pénitentiaire.",
+      "paragraphs": [
+        "Au 1er décembre, la France a franchi un nouveau seuil critique avec 91 606 personnes écrouées à travers le pays. Cette hausse constante porte le taux d'occupation global des établissements pénitentiaires à 144,3 %, un chiffre alarmant qui témoigne de la saturation chronique du système.",
+        "Cette situation de surpopulation touche particulièrement les maisons d'arrêt, où la densité dépasse fréquemment les 200 %, contraignant de nombreux détenus à dormir sur des matelas posés au sol dans des conditions jugées indignes par les organisations de défense des droits humains.",
+        "Face à cette crise structurelle, les appels se multiplient pour réformer la politique pénale, favoriser les peines alternatives et engager un plan massif de construction de nouvelles infrastructures, bien que les solutions à court terme manquent cruellement."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T20:19:29Z",
+      "url": "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/V761sTG8WUQ_qaukkbaT48Cl1R8/0x0:5385x3029/432x243/filters:format(jpg)/2026/12/31/6b36881e101c1919960337.jpg"
     },
     {
       "id": "pnews-42fc8658ceef",
@@ -136,6 +157,69 @@
       "imageUrl": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg"
     },
     {
+      "id": "pnews-882e0b8f940d",
+      "title": "Guerre en Ukraine : un adolescent tué par un drone à Kharkiv malgré la trêve",
+      "summary": "Malgré un cessez-le-feu théorique, les violences se poursuivent et endeuillent la ville de Kharkiv.",
+      "paragraphs": [
+        "Un adolescent a perdu la vie dans la région de Kharkiv à la suite d'une attaque de drone attribuée aux forces russes, en pleine période de trêve proclamée pour les fêtes de fin d'année. Kiev et Moscou se rejetant mutuellement la responsabilité de multiples violations de l'accord.",
+        "Cette frappe mortelle illustre la fragilité des arrangements humanitaires temporaires sur le front ukrainien, alors qu'une nouvelle trêve est d'ores et déjà planifiée pour début janvier à l'occasion de la célébration du Noël orthodoxe.",
+        "La situation humanitaire reste critique dans les zones disputées, où la population civile continue de payer le plus lourd tribut d'un conflit qui dure depuis près de cinq ans sans issue diplomatique immédiate."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T18:20:24Z",
+      "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/25/364/0/4366/2183/644/322/60/0/0599e2c_ftp-1-wfp9kov8fx4d-afp-e3ed7cq.jpg"
+    },
+    {
+      "id": "pnews-87e6ae8de4fa",
+      "title": "Irak : Bagdad accentue la pression sur les milices pro-iraniennes",
+      "summary": "Le gouvernement irakien multiplie les actions pour neutraliser les factions armées chiites et réaffirmer la souveraineté de l'État.",
+      "paragraphs": [
+        "Soutenu par Washington, le Premier ministre irakien Ali Al-Zaidi intensifie sa stratégie visant à reprendre le contrôle effectif des milices pro-iraniennes opérant sur le territoire national. Ces mesures s'inscrivent dans une tentative délicate de réduire l'influence extérieure et de pacifier l'appareil sécuritaire.",
+        "Cependant, le désarmement de ces groupes s'avère extrêmement complexe, les factions étant profondément imbriquées dans les structures politiques, économiques et sécuritaires de l'État irakien depuis de nombreuses années.",
+        "Cette reprise en main représente un enjeu géopolitique crucial pour la stabilité du Moyen-Orient, dans un contexte régional marqué par des tensions persistantes entre l'Iran et les puissances occidentales."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T17:30:03Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/0/0/4914/2457/644/322/60/0/fec426e_upload-1-lcveof7qpyoh-afp-20261117-d7rp8qe-v1-highres-iraqiranconflict.jpg"
+    },
+    {
+      "id": "pnews-a00a694b94ab",
+      "title": "Guerre en Ukraine : un enfant tué à Kharkiv malgré la trêve du Nouvel An",
+      "summary": "Alors qu'un cessez-le-feu de 48 heures était entré en vigueur, des frappes de drones russes ont touché Kharkiv, provoquant de nouvelles accusations mutuelles.",
+      "paragraphs": [
+        "La trêve de quarante-deux heures négociée sous l'égide des États-Unis pour les fêtes de fin d'année a été assombrie par la mort d'un enfant à Kharkiv, victime de frappes de drones attribuées aux forces russes.",
+        "De son côté, Moscou a fermement rejeté la responsabilité de cette rupture, accusant Kiev d'avoir violé le cessez-le-feu à plusieurs centaines de reprises par des tirs d'artillerie et des attaques de drones.",
+        "Cet incident tragique souligne la fragilité extrême des accords de paix temporaires et la persistance des hostilités sur le terrain malgré les efforts diplomatiques en cours."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.9,
+      "isBreaking": true,
+      "publishedAt": "2026-12-31T14:16:20Z",
+      "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/768/0/4953/2476/644/322/60/0/b3bdddb_ftp-1-ows3msihxawd-afp-e3qa79e.jpg"
+    },
+    {
       "id": "pnews-0255080ba65e",
       "title": "Fortune mondiale 2026 : la tech et l'énergie portent les milliardaires",
       "summary": "Malgré les turbulences économiques, le patrimoine des 500 plus grandes fortunes a grimpé de plus de 580 milliards d'euros cette année.",
@@ -155,6 +239,90 @@
       "publishedAt": "2026-12-31T16:54:13Z",
       "url": "https://www.bfmtv.com/economie/international/leur-patrimoine-cumule-a-progresse-de-plus-de-580-milliards-d-euros-les-gagnants-et-les-perdants-du-classement-des-grandes-fortunes-mondiales-en-2026-elon-musk-et-aliko-dangote-s-envolent-larry-ellison-et-jensen-huang-devissent_AN-202612310397.html",
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/fgMKLu81jBxekGMcSuEY7JuZvEo=/0x0:2048x1152/800x0/images/Elon-Musk-et-Jensen-Huang-2382595.jpg"
+    },
+    {
+      "id": "pnews-709b198fa6ec",
+      "title": "Tempête Éric : vigilance orange et perturbations en vue pour le 1er janvier",
+      "summary": "Plusieurs dizaines de départements sont placés en alerte face à l'arrivée de violentes intempéries pour le premier jour de l'an.",
+      "paragraphs": [
+        "Le passage de la tempête Éric perturbe le premier jour de l'année 2027 en France, avec une cinquantaine de départements placés en vigilance orange pour vents violents, pluies abondantes, neige et verglas. Des rafales de l'ordre de 130 km/h sont attendues entre la Bretagne et le Cotentin.",
+        "Les autorités appellent à la plus grande prudence sur les routes et dans les transports en commun, fortement touchés par ces conditions météorologiques extrêmes qui compliquent les retours de vacances et les déplacements des fêtes de fin d'année.",
+        "Les services de secours sont mobilisés sur l'ensemble du territoire pour faire face aux éventuelles coupures de courant, chutes d'arbres et dégâts matériels liés aux intempéries."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T17:01:12Z",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/vents-violents-transports-perturbes-deplacements-deconseilles-a-quoi-faut-il-s-attendre-au-passage-de-la-tempete-eric-le-1er-janvier_8351105.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/8ihE_WV_rcCfDj-RSokjOdGpYqI/0x266:5120x3146/432x243/filters:format(jpg)/2026/12/31/6b362f5c5160b228236614.jpg"
+    },
+    {
+      "id": "pnews-65275beebbd8",
+      "title": "Polémique chez Kering : Luca de Meo s'excuse après des propos internes",
+      "summary": "Le dirigeant du géant du luxe a présenté ses regrets suite à la fuite d'une vidéo le montrant qualifiant ses clients de « vaches à lait ».",
+      "paragraphs": [
+        "Le directeur général du groupe Kering s'est retrouvé au cœur d'une tempête médiatique après la diffusion sur les réseaux sociaux d'extraits vidéo issus d'une réunion interne, dans lesquels il tenait des propos peu amènes envers la clientèle du groupe.",
+        "Face à l'ampleur de la polémique et aux risques d'atteinte à l'image des marques de luxe du groupe, le dirigeant a rapidement publié un message vidéo sur LinkedIn pour présenter ses excuses publiques et tenter de dissiper le malentendu.",
+        "Cet incident illustre les risques de communication interne à l'ère numérique, où la fuite de propos décomplexés tenus par des dirigeants peut instantanément impacter la réputation des mastodontes de l'industrie."
+      ],
+      "author": "Rédaction Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T17:23:02Z",
+      "url": "https://www.lemonde.fr/economie/video/2026/12/31/polemique-chez-kering-apres-la-diffusion-d-une-video-ou-luca-de-meo-traite-ses-clients-de-vaches-a-lait-et-de-fous_6827008_3234.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/594/0/7116/3558/644/322/60/0/c21f7dc_ftp-1-jqchgfq2zamv-2026-12-31t123931z-1045253840-rc2dila6x7ai-rtrmadp-3-kering-waste.JPG"
+    },
+    {
+      "id": "pnews-de70ed04aac8",
+      "title": "Fiscalité des ruptures de convention : le fisc fera preuve de bienveillance",
+      "summary": "Matignon tente d'apaiser l'inquiétude des contribuables face au durcissement fiscal sur les indemnités de licenciement.",
+      "paragraphs": [
+        "L'entourage du Premier ministre a annoncé que les services fiscaux devront faire preuve de « bienveillance » à l'égard des 40 000 contribuables touchés par la modification de la fiscalité des indemnités de licenciement et de rupture conventionnelle, votée dans le cadre du budget 2027.",
+        "Confronté à une vive polémique, le gouvernement a précisé que le surplus d'impôt généré par ces nouvelles dispositions pourra être étalé dans le temps afin d'éviter d'asphyxier financièrement les ménages concernés.",
+        "Cette mesure d'aménagement vise à désamorcer le mécontentement social tout en maintenant les objectifs budgétaires fixés par l'exécutif pour l'exercice à venir."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T17:07:28Z",
+      "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/le-fisc-devra-faire-preuve-de-bienveillance-matignon-assure-que-le-surplus-d-impot-sur-les-ruptures-de-contrat-pourra-etre-etale-dans-le-temps_AD-202612310403.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/RI2zKz1zECTa1YvO5jb0cUsK8t8=/0x40:768x472/800x0/images/Le-Premier-ministre-Sebastien-Lecornu-a-l-Assemblee-nationale-a-Paris-le-8-decembre-2026-2398020.jpg"
+    },
+    {
+      "id": "pnews-8270ffa0d3ea",
+      "title": "Cyberattaques contre Anthropic et violation de données chez Google",
+      "summary": "Les géants de l'IA font face à des menaces de sécurité majeures après des tentatives d'intrusion et le vol de modèles Gemini.",
+      "paragraphs": [
+        "Le secteur de l'intelligence artificielle est sous le choc après la confirmation par Anthropic d'une série de cyberattaques infructueuses l'ayant pris pour cible. Ces attaques ont coïncidé temporellement avec une brèche majeure chez Google, où des pirates informatiques sont parvenus à dérober du code source lié à deux de ses modèles d'IA Gemini.",
+        "Ces incidents soulignent la vulnérabilité croissante des infrastructures des laboratoires de pointe, qui détiennent des actifs technologiques hautement stratégiques et convoités par des acteurs malveillants étatiques ou criminels.",
+        "La sécurisation des modèles de nouvelle génération et des chaînes de développement devient une urgence absolue pour la Silicon Valley, alors que la course à l'IA générative s'accompagne d'une intensification évidente des opérations d'espionnage industriel et de cybercriminalité."
+      ],
+      "author": "Lawrence Abrams",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T16:14:11Z",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg"
     },
     {
       "id": "pnews-fea2c35370b9",
@@ -1092,173 +1260,6 @@
       "publishedAt": "2026-12-30T14:00:18Z",
       "url": "https://www.franceinfo.fr/environnement/c-est-une-vraie-avancee-la-loi-contre-la-deforestation-importee-dans-l-ue-est-saluee-par-les-ong-meme-si-elle-reste-incomplete_8349635.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/7b-bU2wlxIKYWj8tUwRS5ahl6rQ/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/30/6b34d6d4d6faa707385184.jpg"
-    },
-    {
-      "id": "pnews-30d2945540be",
-      "title": "Affaire de la sextape à Saint-Étienne : Gaël Perdriau remis en liberté",
-      "summary": "L'ancien maire, condamné en appel à de la prison ferme, est placé sous contrôle judiciaire en attendant la Cassation.",
-      "paragraphs": [
-        "L'ancien maire de Saint-Étienne, Gaël Perdriau, condamné à une peine de quatre ans de prison ferme dans l'affaire du chantage à la sextape visant son ancien premier adjoint, a obtenu sa remise en liberté.",
-        "La justice a accepté sa demande formulée dans l'attente de l'examen de son pourvoi par la Cour de cassation, assortissant cette décision d'un strict contrôle judiciaire.",
-        "Cette affaire, qui a profondément ébranlé la vie politique locale et mis en lumière des méthodes de complot au sommet de la municipalité, continue ainsi ses soubresauts judiciaires."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T13:54:49Z",
-      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/l-ex-maire-de-saint-etienne-gael-perdriau-condamne-a-quatre-ans-de-prison-ferme-pour-chantage-a-la-sextape-remis-en-liberte-sous-controle-judiciaire_8350040.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/vqQrifF-oR0SWOD2zaCD9oClGBc/0x46:1200x721/432x243/filters:format(jpg)/2026/12/30/6b350dfecfd6f788999466.jpg"
-    },
-    {
-      "id": "pnews-14b2d5809146",
-      "title": "Nvidia et les \"neoclouds\" : incertitudes sur le financement de l'écosystème IA en 2027",
-      "summary": "Le géant des puces graphiques pourrait réduire son soutien financier aux fournisseurs de puissance de calcul pour l'intelligence artificielle.",
-      "paragraphs": [
-        "L'industrie des structures de calcul cloud spécialisées dans l'IA, largement propulsée par les investissements massifs de Nvidia, s'apprête à traverser une période de turbulences. Des acteurs majeurs du secteur dépendent fortement des fonds et des processeurs alloués par le fabricant de puces.",
-        "Un éventuel désengagement ou un resserrement des conditions de financement de la part de Nvidia risquerait de bouleverser un marché en pleine surchauffe, forçant de nombreuses jeunes pousses à revoir leur modèle économique pour survivre."
-      ],
-      "author": "Elizabeth Lopatto",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 7.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T13:00:00Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "pnews-1f9dbd873b93",
-      "title": "Un nouveau malware macOS se fait passer pour Chrome pour dérober données et sessions",
-      "summary": "Baptisé RPG Stealer, ce logiciel malveillant cible les utilisateurs de Mac en usurpant les mises à jour légitimes du navigateur de Google.",
-      "paragraphs": [
-        "Des chercheurs en cybersécurité ont mis en garde contre la propagation active d'un nouveau cheval de Troie ciblant spécifiquement les systèmes macOS, baptisé RPG Stealer.",
-        "Le logiciel malveillant utilise la ruse d'une fausse mise à jour de Google Chrome pour s'installer discrètement et aspirer des informations sensibles, mots de passe de navigateurs et portefeuilles de cryptomonnaies.",
-        "Il se distingue également par sa capacité à cibler les jetons d'authentification des outils de développement d'intelligence artificielle les plus populaires, représentant une menace directe pour les ingénieurs."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T11:42:48Z",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg"
-    },
-    {
-      "id": "pnews-3fa83563a4c8",
-      "title": "Piratage des sites de l'Assemblée nationale et des élections législatives",
-      "summary": "Les sites institutionnels de l'Assemblée nationale et des élections législatives ont été la cible d'une cyberattaque par défaçage dans la nuit.",
-      "paragraphs": [
-        "Une enquête a été ouverte après l'intrusion survenue dans la nuit de mardi à mercredi, qui a temporairement rendu inaccessibles les plateformes officielles et modifié leur page d'accueil avec un message de revendication.",
-        "Cet incident s'inscrit dans un contexte national particulièrement tendu sur le plan numérique, marqué par une recrudescence d'actions malveillantes visant des symboles de la République.",
-        "Les équipes techniques et les services spécialisés s'attellent à auditer l'étendue des dégâts potentiels et à restaurer l'intégrité des services en ligne concernés."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T11:52:33Z",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/-VaGKT8yVNxtv6iP0ZA09KnA5DM/0x285:4931x3059/432x243/filters:format(jpg)/2026/12/30/6b34f01d58b97357848677.jpg"
-    },
-    {
-      "id": "pnews-73fbe9bcc180",
-      "title": "Donald Trump réaffirme sa volonté de \"libérer\" Cuba lors d'un sommet",
-      "summary": "Aux côtés d'alliés latino-américains, Donald Trump a défendu son action contre Cuba et promis d'éradiquer l'influence communiste dans la région.",
-      "paragraphs": [
-        "Lors d'un sommet en Floride, l'ancien président américain a justifié sa ligne dure face à La Havane, s'engageant à œuvrer pour un changement de régime sur l'île caraïbéenne.",
-        "Cette posture agressive s'accompagne d'une attention accrue des services de renseignement américains, qui pointent du doigt la position stratégique de Cuba pour des activités d'écoute et d'espionnage.",
-        "Ces déclarations renforcent les incertitudes diplomatiques et économiques dans la zone caraïbe et sud-américaine, ravivant les tensions de la guerre froide."
-      ],
-      "author": "FRANCE24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T12:01:41Z",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
-      "imageUrl": "https://s.france24.com/media/display/8e6a6016-0448-11f2-b9cb-b345180e84f4/w:1024/p:16x9/Screenshot-2026-12-30-125240.png"
-    },
-    {
-      "id": "pnews-44abcd2fbfd4",
-      "title": "Tensions entre le Tchad et le Niger sur fond de menace terroriste",
-      "summary": "Après une attaque meurtrière de Boko Haram ayant coûté la vie à 56 soldats tchadiens, N'Djamena accuse Niamey d'abriter les assaillants, poussant l'Algérie à entamer une médiation.",
-      "paragraphs": [
-        "Les relations diplomatiques entre le Tchad et le Niger traversent une zone de turbulences aiguë suite à un raid jihadiste sanglant qui a endeuillé l'armée tchadienne la semaine dernière.",
-        "Le président Mahamat Idriss Déby affirme que les terroristes provenaient du territoire nigérien, alimentant la suspicion mutuelle au Sahel.",
-        "Face à cette escalade verbale et sécuritaire, l'Algérie tente de mener une médiation diplomatique pour éviter un embrasement régional aux conséquences dramatiques."
-      ],
-      "author": "David RICH",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T11:55:04Z",
-      "url": "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire",
-      "imageUrl": "https://s.france24.com/media/display/ce144e76-03d4-11f2-a6f4-59ec80bf33d0/w:1024/p:16x9/mix.png"
-    },
-    {
-      "id": "pnews-7f4711659b60",
-      "title": "Leboncoin, Vinted : l'Urssaf obtient un droit de regard accru sur les vendeurs",
-      "summary": "Un nouveau décret permet à l'Urssaf de collecter davantage de données sur les plateformes de revente pour traquer les activités professionnelles dissimulées.",
-      "paragraphs": [
-        "Le dispositif vise à identifier plus efficacement les utilisateurs générant des revenus réguliers sur des sites comme Leboncoin ou Vinted sans s'acquitter des déclarations sociales obligatoires.",
-        "Les autorités disposent désormais d'outils juridiques renforcés pour contacter ces vendeurs et vérifier la nature commerciale de leurs transactions en ligne.",
-        "Cette mesure s'inscrit dans la volonté de réguler la fiscalité de l'économie collaborative et de lutter contre la concurrence déloyale face au commerce traditionnel."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T12:06:32Z",
-      "url": "https://www.franceinfo.fr/economie/impots/leboncoin-vinted-pourquoi-l-urssaf-peut-desormais-obtenir-plus-de-donnees-sur-les-vendeurs_8349923.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/_rDpO-cBujnv6RMhjmRJ5kTscmc/0x205:3936x2419/432x243/filters:format(jpg)/2026/12/24/6b2d0f3f2973d678904273.jpg"
-    },
-    {
-      "id": "pnews-de5dbf4723f8",
-      "title": "Près d'un milliard de dollars en Bitcoin rattachés à Satoshi Nakamoto",
-      "summary": "Une analyse approfondie de l'activité minière historique du réseau Bitcoin suggère l'existence d'un nouveau magot de 20 800 BTC potentiellement détenu par le créateur anonyme.",
-      "paragraphs": [
-        "L'examen mené par des experts de Coinbase met en lumière des portefeuilles inactifs datant des tout premiers jours de la cryptomonnaie, présentant des signatures minières caractéristiques.",
-        "Si l'attribution à Satoshi Nakamoto reste hypothétique, la découverte de ces réserves endormies ravive le fantasme de mouvements de fonds majeurs sur le marché des actifs numériques.",
-        "Cette étude intervient alors que le secteur crypto cherche à consolider ses liens avec la finance traditionnelle et à anticiper les dynamiques de marché pour l'année à venir."
-      ],
-      "author": "Cointelegraph by Helen Partz",
-      "sourceName": "Cointelegraph",
-      "sourceShort": "CT",
-      "sourceColor": "#B8860B",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T11:44:23Z",
-      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg"
     }
   ],
   "briefings": [
