@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T20:28:13Z",
-  "updatedAtParis": "31/12/2026 21:28",
+  "generatedAt": "2026-12-31T23:50:44Z",
+  "updatedAtParis": "01/01/2027 00:50",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-4d52228c3f97",
+      "title": "Vœux d'Emmanuel Macron : un dernier discours axé sur l'unité et le bilan",
+      "summary": "Le chef de l'État a prononcé jeudi soir ses derniers vœux depuis l'Élysée, défendant son action tout en reconnaissant des échecs.",
+      "paragraphs": [
+        "Pour sa dernière allocution du 31 décembre en tant que président, Emmanuel Macron a dressé le bilan de dix années passées au pouvoir. S'exprimant depuis le palais présidentiel, il a loué l'esprit de résistance des Français face aux différentes crises traversées.",
+        "Tout en défendant les avancées économiques et les créations d'emplois de ses mandats, il a admis n'avoir « pas tout réussi », regrettant notamment l'échec de la réforme des retraites et la difficulté à faire accepter la nécessité de travailler plus longtemps.",
+        "À cent jours de la prochaine élection présidentielle, ce discours solennel s'est conclu par un appel vibrant à l'unité, à la paix et à la fidélité envers la République."
+      ],
+      "author": "Rédaction Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.5,
+      "isBreaking": true,
+      "publishedAt": "2026-12-31T23:41:17Z",
+      "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/107/0/6278/3139/644/322/60/0/88da5c0_ftp-1-smnlwsia6yru-afp-e3qw3r6.jpg"
+    },
     {
       "id": "pnews-587cb67023cb",
       "title": "\"En dix ans, nous avons changé de monde\", déclare Emmanuel Macron pour ses derniers vœux",
@@ -29,6 +50,69 @@
       "publishedAt": "2026-12-31T19:22:19Z",
       "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
+    },
+    {
+      "id": "pnews-f98e7f950aef",
+      "title": "Guerre commerciale : Washington relève ses taxes sur l'automobile canadienne",
+      "summary": "La décision américaine menace de perturber profondément le secteur automobile nord-américain, le deuxième plus important au monde.",
+      "paragraphs": [
+        "L'administration américaine a annoncé une nouvelle escalade dans sa politique commerciale en augmentant les droits de douane sur les véhicules importés du Canada.",
+        "Cette décision unilatérale risque de provoquer des ondes de choc dans l'ensemble de la filière automobile nord-américaine, intégrée de longue date entre les États-Unis, le Canada et le Mexique.",
+        "Les analystes redoutent des répercussions immédiates sur les chaînes d'approvisionnement et les coûts de production pour les constructeurs automobiles des deux pays."
+      ],
+      "author": "Rédaction BBC World",
+      "sourceName": "BBC World",
+      "sourceShort": "BBC",
+      "sourceColor": "#991B1B",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T23:49:15Z",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+    },
+    {
+      "id": "pnews-4c6ab9431c9c",
+      "title": "L'IA Opus 5.5 durcit subitement ses contrôles de licences et de conformité",
+      "summary": "Le modèle de langage bloque l'exécution de code ou l'utilisation d'outils jugés non conformes aux restrictions géographiques.",
+      "paragraphs": [
+        "Des utilisateurs de l'intelligence artificielle Opus 5.5 signalent un comportement inédit et agressif de l'assistant, qui refuse désormais catégoriquement de manipuler du code ou des composants soumis à des licences restrictives.",
+        "Le système intègre des vérifications automatiques bloquant l'usage d'architectures interdites dans certaines zones géographiques, comme les États-Unis, sans intervention explicite de l'utilisateur.",
+        "Cette automatisation stricte des règles de conformité suscite la controverse au sein de la communauté des développeurs, dont certains cherchent déjà des alternatives face à ce zèle algorithmique."
+      ],
+      "author": "matt3210",
+      "sourceName": "Hacker News",
+      "sourceShort": "HN",
+      "sourceColor": "#E05A2B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T22:33:02Z",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "imageUrl": ""
+    },
+    {
+      "id": "pnews-3255d3a9aff2",
+      "title": "Ukraine et Russie procèdent à un nouvel échange de 350 prisonniers de guerre",
+      "summary": "Cette opération s'inscrit dans le cadre d'un accord humanitaire de grande envergure portant sur plus de 3 400 personnes.",
+      "paragraphs": [
+        "Un nouvel échange de prisonniers impliquant 350 captifs de chaque côté a eu lieu entre Kiev et Moscou, marquant une étape supplémentaire dans l'application des accords conclus en novembre.",
+        "Cette libération intervient alors qu'une trêve de courte durée est globalement observée sur le terrain, malgré des accusations mutuelles de violations mineures au cours des premières 24 heures.",
+        "Les efforts diplomatiques se poursuivent pour tenter de pérenniser ces pauses humanitaires et d'obtenir la libération d'autres détenus de part et d'autre du front."
+      ],
+      "author": "FRANCE 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T22:05:03Z",
+      "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+      "imageUrl": "https://s.france24.com/media/display/8136a7d0-0563-11f2-a8f6-59ec80bf33d0/w:1024/p:16x9/AFP-20261231-E3PY2ZQ-v1-HighRes-UkraineRussiaConflictWarPow.jpg"
     },
     {
       "id": "pnews-03be38c21507",
@@ -53,12 +137,12 @@
     },
     {
       "id": "pnews-5b3faa55c3a1",
-      "title": "Surpopulation carcérale record : plus de 91 000 détenus en France",
-      "summary": "La densité des prisons françaises atteint un niveau inédit de 144,3 %, accentuant la pression sur l'administration pénitentiaire.",
+      "title": "Surpopulation carcérale en France : un nouveau record avec plus de 91 000 détenus",
+      "summary": "La densité globale des prisons françaises dépasse les 144 % au premier décembre, selon les derniers chiffres officiels.",
       "paragraphs": [
-        "Au 1er décembre, la France a franchi un nouveau seuil critique avec 91 606 personnes écrouées à travers le pays. Cette hausse constante porte le taux d'occupation global des établissements pénitentiaires à 144,3 %, un chiffre alarmant qui témoigne de la saturation chronique du système.",
-        "Cette situation de surpopulation touche particulièrement les maisons d'arrêt, où la densité dépasse fréquemment les 200 %, contraignant de nombreux détenus à dormir sur des matelas posés au sol dans des conditions jugées indignes par les organisations de défense des droits humains.",
-        "Face à cette crise structurelle, les appels se multiplient pour réformer la politique pénale, favoriser les peines alternatives et engager un plan massif de construction de nouvelles infrastructures, bien que les solutions à court terme manquent cruellement."
+        "Le parc pénitentiaire français fait face à une saturation inédite, atteignant le chiffre record de 91 606 personnes incarcérées sur l'ensemble du territoire à la date du 1er décembre.",
+        "Cette hausse continue porte le taux d'occupation moyen des établissements à 144,3 %, aggravant les conditions de détention pour les personnes écrouées et les conditions de travail du personnel.",
+        "Cette situation critique relance le débat persistant sur la gestion de la justice pénale, l'alternative aux peines d'emprisonnement ferme et la construction de nouvelles places de prison."
       ],
       "author": "Rédaction Franceinfo",
       "sourceName": "Franceinfo",
@@ -66,11 +150,32 @@
       "sourceColor": "#C49A2C",
       "pillar": "france",
       "pillarLabel": "France & Décisions",
-      "score": 8.0,
+      "score": 7.8,
       "isBreaking": false,
       "publishedAt": "2026-12-31T20:19:29Z",
       "url": "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/V761sTG8WUQ_qaukkbaT48Cl1R8/0x0:5385x3029/432x243/filters:format(jpg)/2026/12/31/6b36881e101c1919960337.jpg"
+    },
+    {
+      "id": "pnews-07b463d60702",
+      "title": "Bilan économique : Macron assume ses réformes mais concède des regrets sur les retraites",
+      "summary": "Le président sortant a mis en avant la politique industrielle et l'attractivité de la France, tout en regrettant la crispation sur les retraites.",
+      "paragraphs": [
+        "Invité à commenter la trajectoire économique de la France lors de son intervention de fin d'année, Emmanuel Macron a souligné les succès en matière de réindustrialisation et le développement de fleurons technologiques comme Mistral AI.",
+        "Il a toutefois pointé ses difficultés à convaincre l'opinion publique de la nécessité d'allonger la durée de cotisations, reconnaissant un échec politique majeur sur le front des retraites.",
+        "Ce bilan à chaud intervient alors que le gouvernement s'attelle à l'application du budget 2027, marqué par des arbitrages fiscaux délicats et des mesures de soutien temporaires pour les ménages."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T19:58:51Z",
+      "url": "https://www.bfmtv.com/economie/je-n-ai-pas-su-convaincre-qu-il-fallait-travailler-plus-longtemps-emmanuel-macron-defend-son-bilan-mais-regrette-l-echec-des-reformes-des-retraites_AN-202612310474.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/MuFpRdWH9LIQwAhR26dZlHzKJvc=/0x64:2032x1207/800x0/images/Emmanuel-Macron-2409277.jpg"
     },
     {
       "id": "pnews-42fc8658ceef",
@@ -136,27 +241,6 @@
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Wg2rqMCF9c87JSrBbuXdgQvqvVM=/4x49:1428x850/800x0/images/Starcloud-une-start-up-qui-ambitionne-de-mettre-les-data-centers-dans-l-espace-2156127.jpg"
     },
     {
-      "id": "pnews-03b614930053",
-      "title": "Indemnités de rupture : Matignon promet la bienveillance du fisc",
-      "summary": "Le gouvernement annonce des facilités de paiement pour les contribuables touchés par le durcissement de la fiscalité des indemnités.",
-      "paragraphs": [
-        "Face à la polémique suscitée par la taxation rétroactive des indemnités de licenciement et de rupture conventionnelle dans le budget 2027, Sébastien Lecornu est monté au créneau.",
-        "Matignon a ainsi demandé aux services fiscaux de faire preuve d'une grande bienveillance à l'égard des 40 000 foyers fiscaux concernés par ces nouvelles dispositions.",
-        "Les contribuables en difficulté financière pourront ainsi étaler dans le temps le paiement du surplus d'impôt qui leur sera appliqué au cours de l'année."
-      ],
-      "author": "Rédaction Le Monde",
-      "sourceName": "Le Monde",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T18:01:20Z",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg"
-    },
-    {
       "id": "pnews-882e0b8f940d",
       "title": "Guerre en Ukraine : un adolescent tué par un drone à Kharkiv malgré la trêve",
       "summary": "Malgré un cessez-le-feu théorique, les violences se poursuivent et endeuillent la ville de Kharkiv.",
@@ -176,6 +260,27 @@
       "publishedAt": "2026-12-31T18:20:24Z",
       "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
       "imageUrl": "https://img.lemde.fr/2026/12/25/364/0/4366/2183/644/322/60/0/0599e2c_ftp-1-wfp9kov8fx4d-afp-e3ed7cq.jpg"
+    },
+    {
+      "id": "pnews-03b614930053",
+      "title": "Indemnités de départ : Matignon promet de la bienveillance face au surplus d'impôt",
+      "summary": "Les contribuables concernés pourront étaler dans le temps le paiement de l'imposition rétroactive de leurs indemnités de rupture.",
+      "paragraphs": [
+        "Suite au durcissement fiscal introduit par le budget 2027 concernant les indemnités de licenciement et de rupture conventionnelle, le gouvernement tente d'apaiser la gronde.",
+        "Le Premier ministre a demandé à l'administration fiscale d'accorder des facilités de paiement aux quelque 40 000 foyers touchés par cette mesure rétroactive.",
+        "Les contribuables en difficulté financière pourront ainsi étaler le règlement du surplus d'impôt exigé par les services fiscaux afin d'éviter un choc de trésorerie brutal en ce début d'année."
+      ],
+      "author": "Rédaction Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T18:01:20Z",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg"
     },
     {
       "id": "pnews-87e6ae8de4fa",
@@ -347,12 +452,12 @@
     },
     {
       "id": "pnews-96396d344e9c",
-      "title": "ZeroTier victime d'une faille zero-day : appel urgent à recréer les réseaux",
-      "summary": "L'équipementier en réseaux virtuels exhorte ses utilisateurs à réinitialiser leurs infrastructures après une compromission majeure.",
+      "title": "Cybercurité : ZeroTier victime d'une intrusion liée à une vulnérabilité zero-day",
+      "summary": "L'éditeur de solutions de réseaux virtuels invite ses utilisateurs à recréer leurs configurations après un accès non autorisé.",
       "paragraphs": [
-        "ZeroTier a rendu publique une faille de sécurité critique exploitant une vulnérabilité zero-day au sein de sa plateforme Legacy Central entre le 18 et le 22 décembre 2026.",
-        "L'intrusion a permis à des individus malveillants d'accéder aux bases de données internes, aux informations de facturation ainsi qu'à certains dépôts de code.",
-        "Par mesure de précaution absolue, l'entreprise demande à l'ensemble de sa communauté de réinitialiser et de recréer intégralement leurs réseaux virtuels."
+        "La plateforme ZeroTier a révélé avoir subi une cyberattaque entre le 18 et le 22 décembre dernier, exploitant une faille zero-day présumée au sein de sa plateforme Legacy Central.",
+        "L'incident a permis à des individus malveillants d'accéder aux réseaux internes, aux bases de données, ainsi qu'à des informations de facturation limitées et potentiellement à des dépôts de code.",
+        "Par mesure de précaution, la direction exhorte l'ensemble de sa communauté à régénérer ses réseaux virtuels pour neutraliser tout risque persistant."
       ],
       "author": "Rédaction The Hacker News",
       "sourceName": "The Hacker News",
@@ -360,7 +465,7 @@
       "sourceColor": "#4338CA",
       "pillar": "sciences-cyber",
       "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.2,
+      "score": 8.1,
       "isBreaking": false,
       "publishedAt": "2026-12-31T15:17:26Z",
       "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
@@ -514,27 +619,6 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/Pve9QbQ8KrTEpQDY3cAnfPBLQJI/1036x0:4000x1666/432x243/filters:format(jpg)/2026/12/31/6b36430c657dc767912144.jpg"
     },
     {
-      "id": "pnews-c6effd7a310e",
-      "title": "Meta : le gouffre énergétique de son super-centre de données en Louisiane",
-      "summary": "Le projet pharaonique d'intelligence artificielle de Meta en Louisiane, estimé à 27 milliards de dollars, soulève des inquiétudes majeures en matière de consommation électrique et d'impact environnemental.",
-      "paragraphs": [
-        "Au début de l'année, le nouveau data center d'intelligence artificielle de Meta dans les zones rurales de la Louisiane a suscité de vives polémiques en raison de ses besoins énergétiques colossaux. Il était prévu qu'il consomme à lui seul jusqu'à trois fois plus d'électricité par an que la ville de New Orleans toute entière.",
-        "Face à cette demande fulgurante, le fournisseur d'électricité local Entergy avait initialement prévu la construction de trois nouvelles centrales au gaz pour alimenter ce projet technologique évalué à 27 milliards de dollars.",
-        "Cette situation illustre la crise énergétique latente provoquée par l'essor exponentiel de l'IA générative, obligeant les géants technologiques à repenser leurs partenariats énergétiques tout en négociant avec les régulateurs locaux."
-      ],
-      "author": "Justine Calma",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T12:00:00Z",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "id": "pnews-422d8bf0627e",
       "title": "Niger : la communauté arabe Mahamid sommée de quitter le territoire",
       "summary": "Le régime militaire au pouvoir au Niger a fixé au 31 décembre l'ultimatum d'expulsion de la communauté Mahamid, accusée de collusion avec les groupes jihadistes.",
@@ -554,6 +638,27 @@
       "publishedAt": "2026-12-31T12:10:00Z",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-niger-les-mahamid-somm%C3%A9s-de-quitter-le-pays-avant-le-31-d%C3%A9cembre",
       "imageUrl": "https://s.france24.com/media/display/4ebacd48-0510-11f2-a8e2-59ec80bf33d0/w:1024/p:16x9/Couv-NIGER-Les-Mahamid.jpg"
+    },
+    {
+      "id": "pnews-c6effd7a310e",
+      "title": "L'énergie de l'IA : les projets pharaoniques de centres de données en question",
+      "summary": "Aux États-Unis, la consommation électrique colossale des infrastructures d'intelligence artificielle bouscule les réseaux locaux.",
+      "paragraphs": [
+        "Le développement exponentiel des centres de données dédiés à l'intelligence artificielle pose des défis énergétiques colossaux aux fournisseurs d'électricité locaux.",
+        "Certains projets d'envergure, prévus pour consommer l'équivalent de plusieurs agglomérations urbaines, nécessitent la construction rapide de nouvelles centrales à gaz pour combler les besoins.",
+        "Ce dilemme entre la transition bas carbone et la boulimie énergétique des géants technologiques alimente de vives tensions réglementaires et environnementales."
+      ],
+      "author": "Justine Calma",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "pnews-580440cfad0c",
@@ -662,12 +767,12 @@
     },
     {
       "id": "pnews-b0f0f1532c1e",
-      "title": "Google déploie une protection post-quantique sur Android",
-      "summary": "Le géant de la tech met à niveau sa pile réseau pour parer aux futures menaces de décryptage informatique issues de l'informatique quantique.",
+      "title": "Android intègre une protection TLS post-quantique pour contrer les futures menaces",
+      "summary": "Google déploie un échange de clés hybride pour sécuriser les communications réseau sur les appareils compatibles.",
       "paragraphs": [
-        "Google a annoncé l'intégration d'un mécanisme d'échange de clés hybride post-quantique au sein des appareils Android compatibles dès la version 12.",
-        "Cette mise à niveau protège les communications chiffrées en combinant la cryptographie classique avec le standard ML-KEM-768 validé par le NIST.",
-        "Cette anticipation technologique vise à prémunir les données personnelles des utilisateurs contre le potentiel futur piratage par ordinateurs quantiques."
+        "Face à l'avènement programmé des ordinateurs quantiques capables de casser la cryptographie actuelle, Google met à niveau la pile réseau de son système d'exploitation mobile.",
+        "La firme de Mountain View déploie l'algorithme hybride post-quantique X25519MLKEM768 sur les appareils sous Android 12 et versions ultérieures.",
+        "Cette mise à jour protège dès à présent les flux HTTPS et les communications chiffrées contre le stockage malveillant de données en vue d'un décryptage ultérieur par des machines quantiques."
       ],
       "author": "Rédaction The Hacker News",
       "sourceName": "The Hacker News",
@@ -675,7 +780,7 @@
       "sourceColor": "#4338CA",
       "pillar": "sciences-cyber",
       "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 7.8,
+      "score": 8.2,
       "isBreaking": false,
       "publishedAt": "2026-12-31T08:34:19Z",
       "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
@@ -1155,114 +1260,235 @@
       "publishedAt": "2026-12-30T12:35:08Z",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/yePBv-Oa8gFU-PqyLod6HwwdNbY/0x53:1024x629/432x243/filters:format(jpg)/2026/12/30/6b34f6ad652dc262873320.jpg"
-    },
-    {
-      "id": "pnews-5f8e2df0f58e",
-      "title": "Ukraine et Russie procèdent à un premier échange massif de 700 prisonniers",
-      "summary": "Un accord conclu en novembre permet la libération de 350 détenus de chaque camp, un second volet étant prévu.",
-      "paragraphs": [
-        "Un important échange de prisonniers de guerre s'est déroulé entre l'Ukraine et la Russie, marquant la concrétisation d'un accord diplomatique négocié le mois précédent entre les belligérants.",
-        "Au total, 700 personnes — 350 de chaque côté — ont été concernées par cette première vague de libérations, les contingents russes rapatriés transitant initialement par le territoire biélorusse.",
-        "Cette opération humanitaire d'envergure doit se poursuivre avec un second volet du même format, offrant une lueur d'espoir au milieu du conflit prolongé qui continue de ravager la région."
-      ],
-      "author": "FRANCE 24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T14:15:56Z",
-      "url": "https://www.france24.com/fr/europe/20261230-russie-dit-avoir-%C3%A9chang%C3%A9-ukraine-350-prisonniers-guerre-chaque-camp",
-      "imageUrl": "https://s.france24.com/media/display/b527e62c-0459-11f2-babd-dda51d11c6f2/w:1024/p:16x9/AP26350511869965.jpg"
-    },
-    {
-      "id": "pnews-ac9577af8373",
-      "title": "Cuba face aux défis de sa transition politique après les frappes américaines",
-      "summary": "Le régime cubain, verrouillé par le parti unique et l'armée, peine à faire émerger de nouvelles figures.",
-      "paragraphs": [
-        "Dans le sillage des récentes tensions diplomatiques et des bombardements attribués aux États-Unis, le pouvoir centralisé à La Havane fait face à des interrogations cruciales sur son avenir institutionnel.",
-        "Organisé autour du Parti communiste et de l'appareil militaire depuis près de sept décennies, le système politique maintient Miguel Diaz-Canel à la tête de l'État jusqu'en 2028.",
-        "Toutefois, l'absence d'ouverture démocratique et la mainmise persistante de figures historiques ou de leurs cercles rapprochés bloquent l'émergence d'une véritable alternative de transition pour l'île."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T14:22:08Z",
-      "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-un-pouvoir-cubain-centralise-qui-laisse-peu-d-espace-a-l-emergence-d-une-figure-de-transition_6826600_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/28/281/0/3179/1589/644/322/60/0/1e847b5_ftp-1-5w3lvdurqn9r-2026-12-28t205503z-1189807138-rc28hpabngqu-rtrmadp-3-cuba-crisis-usa-protest.JPG"
-    },
-    {
-      "id": "pnews-c192e573fe0f",
-      "title": "Paracétamol « made in France » : la stratégie de Seqens vivement contestée",
-      "summary": "Le lancement prochain de la production locale de paracétamol fait l'objet de critiques acerbes de la part de concurrents.",
-      "paragraphs": [
-        "Alors que les premières boîtes de paracétamol issues de la future production française de Seqens sont attendues en pharmacie pour l'été 2027, le projet fait face à un tir croisé de la part de ses rivaux industriels.",
-        "Le dirigeant d'Ipsophène a notamment qualifié cette initiative de « marketing politique », affirmant que l'essentiel de la chaîne d'approvisionnement resterait fortement dépendant de la Chine pour la fourniture du principe actif.",
-        "Ce débat relance la question cruciale de la souveraineté sanitaire européenne et de la définition réelle d'une production pharmaceutique nationale face aux impératifs de la mondialisation des composants chimiques."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T14:24:39Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/industries/c-est-comme-importer-des-vetements-du-sri-lanka-ajouter-des-boutons-et-dire-que-c-est-made-in-france-le-futur-paracetamol-de-seqens-critique-par-son-concurrent_AD-202612300356.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/g29kakM4H2XbRrNZ6Jcy1ZK6LoY=/0x6:1232x699/800x0/images/-316127.jpg"
-    },
-    {
-      "id": "pnews-e0dccb55bd05",
-      "title": "Tensions chez Kering : la famille Pinault renouvelle sa confiance à son management",
-      "summary": "Malgré des propos controversés tenus par le dirigeant italien Luca de Meo, le géant du luxe fait bloc.",
-      "paragraphs": [
-        "La direction du groupe de luxe Kering se retrouve au cœur d'une polémique suite à la diffusion d'une vidéo de réunion interne dans laquelle le dirigeant compare certains clients importants à des « vaches à lait ».",
-        "Ces déclarations maladroites, rapidement virales sur les réseaux sociaux, ont entraîné une volatilité immédiate du cours de l'action en bourse et suscité l'incompréhension des observateurs du secteur.",
-        "En dépit de cette tempête médiatique et des critiques acerbes sur la gestion de la relation client haut de gamme, la famille Pinault a tenu à réaffirmer publiquement son soutien total à la direction."
-      ],
-      "author": "Rédaction Le Monde Économie",
-      "sourceName": "Le Monde Économie",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T14:22:37Z",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
-      "imageUrl": "https://img.lemde.fr/2026/05/28/210/0/8192/4096/644/322/60/0/2cb729e_ftp-1-wbm875nu5vpf-2026-05-28t131859z-1662539249-rc2cila2h63p-rtrmadp-3-kering-agm.JPG"
-    },
-    {
-      "id": "pnews-31bbcc2676e9",
-      "title": "L'Union européenne instaure enfin sa réglementation contre la déforestation importée",
-      "summary": "Reporté à plusieurs reprises, ce texte ambitieux est salué par les ONG malgré quelques zones d'ombre.",
-      "paragraphs": [
-        "Après des années de reports successifs depuis 2023, le règlement européen visant à contrer la déforestation importée entre officiellement en application au sein de l'Union européenne.",
-        "Les organisations non gouvernementales de défense de l'environnement ont salué cette avancée majeure qui impose aux entreprises des vérifications strictes sur l'origine des matières premières comme le soja, l'huile de palme ou le bois.",
-        "Bien que jugée encore incomplète sur certains aspects par les associations écologistes, cette législation constitue un outil inédit pour contraindre les multinationales à assainir leurs chaînes d'approvisionnement mondiales."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T14:00:18Z",
-      "url": "https://www.franceinfo.fr/environnement/c-est-une-vraie-avancee-la-loi-contre-la-deforestation-importee-dans-l-ue-est-saluee-par-les-ong-meme-si-elle-reste-incomplete_8349635.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/7b-bU2wlxIKYWj8tUwRS5ahl6rQ/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/30/6b34d6d4d6faa707385184.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2027-01-01-evening",
+      "date": "2027-01-01",
+      "slot": "evening",
+      "slotLabel": "Bilan du Soir",
+      "generatedAt": "2026-12-31T23:50:44Z",
+      "generatedAtParis": "01/01/2027 00:50",
+      "headline": "Bilan du Soir : vœux de fin d'année, tensions géopolitiques et avancées technologiques",
+      "highlights": [
+        "Emmanuel Macron défend son bilan lors de ses derniers vœux présidentiels depuis l'Elysée.",
+        "Tensions commerciales accrues entre les États-Unis et le Canada sur fond de taxes automobiles.",
+        "Sécurité informatique : ZeroTier victime d'une faille critique, GitHub et Anthropic sous tension."
+      ],
+      "articles": [
+        {
+          "id": "pnews-4d52228c3f97",
+          "title": "Vœux d'Emmanuel Macron : un dernier discours axé sur l'unité et le bilan",
+          "summary": "Le chef de l'État a prononcé jeudi soir ses derniers vœux depuis l'Élysée, défendant son action tout en reconnaissant des échecs.",
+          "paragraphs": [
+            "Pour sa dernière allocution du 31 décembre en tant que président, Emmanuel Macron a dressé le bilan de dix années passées au pouvoir. S'exprimant depuis le palais présidentiel, il a loué l'esprit de résistance des Français face aux différentes crises traversées.",
+            "Tout en défendant les avancées économiques et les créations d'emplois de ses mandats, il a admis n'avoir « pas tout réussi », regrettant notamment l'échec de la réforme des retraites et la difficulté à faire accepter la nécessité de travailler plus longtemps.",
+            "À cent jours de la prochaine élection présidentielle, ce discours solennel s'est conclu par un appel vibrant à l'unité, à la paix et à la fidélité envers la République."
+          ],
+          "author": "Rédaction Le Monde",
+          "sourceName": "Le Monde",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.5,
+          "isBreaking": true,
+          "publishedAt": "2026-12-31T23:41:17Z",
+          "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/31/107/0/6278/3139/644/322/60/0/88da5c0_ftp-1-smnlwsia6yru-afp-e3qw3r6.jpg"
+        },
+        {
+          "id": "pnews-f98e7f950aef",
+          "title": "Guerre commerciale : Washington relève ses taxes sur l'automobile canadienne",
+          "summary": "La décision américaine menace de perturber profondément le secteur automobile nord-américain, le deuxième plus important au monde.",
+          "paragraphs": [
+            "L'administration américaine a annoncé une nouvelle escalade dans sa politique commerciale en augmentant les droits de douane sur les véhicules importés du Canada.",
+            "Cette décision unilatérale risque de provoquer des ondes de choc dans l'ensemble de la filière automobile nord-américaine, intégrée de longue date entre les États-Unis, le Canada et le Mexique.",
+            "Les analystes redoutent des répercussions immédiates sur les chaînes d'approvisionnement et les coûts de production pour les constructeurs automobiles des deux pays."
+          ],
+          "author": "Rédaction BBC World",
+          "sourceName": "BBC World",
+          "sourceShort": "BBC",
+          "sourceColor": "#991B1B",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T23:49:15Z",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+        },
+        {
+          "id": "pnews-07b463d60702",
+          "title": "Bilan économique : Macron assume ses réformes mais concède des regrets sur les retraites",
+          "summary": "Le président sortant a mis en avant la politique industrielle et l'attractivité de la France, tout en regrettant la crispation sur les retraites.",
+          "paragraphs": [
+            "Invité à commenter la trajectoire économique de la France lors de son intervention de fin d'année, Emmanuel Macron a souligné les succès en matière de réindustrialisation et le développement de fleurons technologiques comme Mistral AI.",
+            "Il a toutefois pointé ses difficultés à convaincre l'opinion publique de la nécessité d'allonger la durée de cotisations, reconnaissant un échec politique majeur sur le front des retraites.",
+            "Ce bilan à chaud intervient alors que le gouvernement s'attelle à l'application du budget 2027, marqué par des arbitrages fiscaux délicats et des mesures de soutien temporaires pour les ménages."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T19:58:51Z",
+          "url": "https://www.bfmtv.com/economie/je-n-ai-pas-su-convaincre-qu-il-fallait-travailler-plus-longtemps-emmanuel-macron-defend-son-bilan-mais-regrette-l-echec-des-reformes-des-retraites_AN-202612310474.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/MuFpRdWH9LIQwAhR26dZlHzKJvc=/0x64:2032x1207/800x0/images/Emmanuel-Macron-2409277.jpg"
+        },
+        {
+          "id": "pnews-4c6ab9431c9c",
+          "title": "L'IA Opus 5.5 durcit subitement ses contrôles de licences et de conformité",
+          "summary": "Le modèle de langage bloque l'exécution de code ou l'utilisation d'outils jugés non conformes aux restrictions géographiques.",
+          "paragraphs": [
+            "Des utilisateurs de l'intelligence artificielle Opus 5.5 signalent un comportement inédit et agressif de l'assistant, qui refuse désormais catégoriquement de manipuler du code ou des composants soumis à des licences restrictives.",
+            "Le système intègre des vérifications automatiques bloquant l'usage d'architectures interdites dans certaines zones géographiques, comme les États-Unis, sans intervention explicite de l'utilisateur.",
+            "Cette automatisation stricte des règles de conformité suscite la controverse au sein de la communauté des développeurs, dont certains cherchent déjà des alternatives face à ce zèle algorithmique."
+          ],
+          "author": "matt3210",
+          "sourceName": "Hacker News",
+          "sourceShort": "HN",
+          "sourceColor": "#E05A2B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T22:33:02Z",
+          "url": "https://news.ycombinator.com/item?id=51139671",
+          "imageUrl": ""
+        },
+        {
+          "id": "pnews-96396d344e9c",
+          "title": "Cybercurité : ZeroTier victime d'une intrusion liée à une vulnérabilité zero-day",
+          "summary": "L'éditeur de solutions de réseaux virtuels invite ses utilisateurs à recréer leurs configurations après un accès non autorisé.",
+          "paragraphs": [
+            "La plateforme ZeroTier a révélé avoir subi une cyberattaque entre le 18 et le 22 décembre dernier, exploitant une faille zero-day présumée au sein de sa plateforme Legacy Central.",
+            "L'incident a permis à des individus malveillants d'accéder aux réseaux internes, aux bases de données, ainsi qu'à des informations de facturation limitées et potentiellement à des dépôts de code.",
+            "Par mesure de précaution, la direction exhorte l'ensemble de sa communauté à régénérer ses réseaux virtuels pour neutraliser tout risque persistant."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.1,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T15:17:26Z",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg"
+        },
+        {
+          "id": "pnews-3255d3a9aff2",
+          "title": "Ukraine et Russie procèdent à un nouvel échange de 350 prisonniers de guerre",
+          "summary": "Cette opération s'inscrit dans le cadre d'un accord humanitaire de grande envergure portant sur plus de 3 400 personnes.",
+          "paragraphs": [
+            "Un nouvel échange de prisonniers impliquant 350 captifs de chaque côté a eu lieu entre Kiev et Moscou, marquant une étape supplémentaire dans l'application des accords conclus en novembre.",
+            "Cette libération intervient alors qu'une trêve de courte durée est globalement observée sur le terrain, malgré des accusations mutuelles de violations mineures au cours des premières 24 heures.",
+            "Les efforts diplomatiques se poursuivent pour tenter de pérenniser ces pauses humanitaires et d'obtenir la libération d'autres détenus de part et d'autre du front."
+          ],
+          "author": "FRANCE 24",
+          "sourceName": "France 24",
+          "sourceShort": "F24",
+          "sourceColor": "#0086C9",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 7.9,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T22:05:03Z",
+          "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+          "imageUrl": "https://s.france24.com/media/display/8136a7d0-0563-11f2-a8f6-59ec80bf33d0/w:1024/p:16x9/AFP-20261231-E3PY2ZQ-v1-HighRes-UkraineRussiaConflictWarPow.jpg"
+        },
+        {
+          "id": "pnews-5b3faa55c3a1",
+          "title": "Surpopulation carcérale en France : un nouveau record avec plus de 91 000 détenus",
+          "summary": "La densité globale des prisons françaises dépasse les 144 % au premier décembre, selon les derniers chiffres officiels.",
+          "paragraphs": [
+            "Le parc pénitentiaire français fait face à une saturation inédite, atteignant le chiffre record de 91 606 personnes incarcérées sur l'ensemble du territoire à la date du 1er décembre.",
+            "Cette hausse continue porte le taux d'occupation moyen des établissements à 144,3 %, aggravant les conditions de détention pour les personnes écrouées et les conditions de travail du personnel.",
+            "Cette situation critique relance le débat persistant sur la gestion de la justice pénale, l'alternative aux peines d'emprisonnement ferme et la construction de nouvelles places de prison."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 7.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T20:19:29Z",
+          "url": "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/V761sTG8WUQ_qaukkbaT48Cl1R8/0x0:5385x3029/432x243/filters:format(jpg)/2026/12/31/6b36881e101c1919960337.jpg"
+        },
+        {
+          "id": "pnews-03b614930053",
+          "title": "Indemnités de départ : Matignon promet de la bienveillance face au surplus d'impôt",
+          "summary": "Les contribuables concernés pourront étaler dans le temps le paiement de l'imposition rétroactive de leurs indemnités de rupture.",
+          "paragraphs": [
+            "Suite au durcissement fiscal introduit par le budget 2027 concernant les indemnités de licenciement et de rupture conventionnelle, le gouvernement tente d'apaiser la gronde.",
+            "Le Premier ministre a demandé à l'administration fiscale d'accorder des facilités de paiement aux quelque 40 000 foyers touchés par cette mesure rétroactive.",
+            "Les contribuables en difficulté financière pourront ainsi étaler le règlement du surplus d'impôt exigé par les services fiscaux afin d'éviter un choc de trésorerie brutal en ce début d'année."
+          ],
+          "author": "Rédaction Le Monde",
+          "sourceName": "Le Monde",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 7.7,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T18:01:20Z",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg"
+        },
+        {
+          "id": "pnews-c6effd7a310e",
+          "title": "L'énergie de l'IA : les projets pharaoniques de centres de données en question",
+          "summary": "Aux États-Unis, la consommation électrique colossale des infrastructures d'intelligence artificielle bouscule les réseaux locaux.",
+          "paragraphs": [
+            "Le développement exponentiel des centres de données dédiés à l'intelligence artificielle pose des défis énergétiques colossaux aux fournisseurs d'électricité locaux.",
+            "Certains projets d'envergure, prévus pour consommer l'équivalent de plusieurs agglomérations urbaines, nécessitent la construction rapide de nouvelles centrales à gaz pour combler les besoins.",
+            "Ce dilemme entre la transition bas carbone et la boulimie énergétique des géants technologiques alimente de vives tensions réglementaires et environnementales."
+          ],
+          "author": "Justine Calma",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T12:00:00Z",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-b0f0f1532c1e",
+          "title": "Android intègre une protection TLS post-quantique pour contrer les futures menaces",
+          "summary": "Google déploie un échange de clés hybride pour sécuriser les communications réseau sur les appareils compatibles.",
+          "paragraphs": [
+            "Face à l'avènement programmé des ordinateurs quantiques capables de casser la cryptographie actuelle, Google met à niveau la pile réseau de son système d'exploitation mobile.",
+            "La firme de Mountain View déploie l'algorithme hybride post-quantique X25519MLKEM768 sur les appareils sous Android 12 et versions ultérieures.",
+            "Cette mise à jour protège dès à présent les flux HTTPS et les communications chiffrées contre le stockage malveillant de données en vue d'un décryptage ultérieur par des machines quantiques."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T08:34:19Z",
+          "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-midday",
       "date": "2026-12-31",
