@@ -1,8 +1,97 @@
 {
-  "generatedAt": "2026-12-30T13:42:17Z",
-  "latestDate": "2026-12-30",
-  "totalBriefings": 6,
+  "generatedAt": "2026-12-31T13:53:11Z",
+  "latestDate": "2026-12-31",
+  "totalBriefings": 7,
   "items": [
+    {
+      "id": "2026-12-31-tempete-eric-le-port-de-la-rochelle-se-pre-5f42e2df",
+      "date": "2026-12-31",
+      "profile": "resilience-fr",
+      "profileLabel": "Résilience & Crises France",
+      "title": "Tempête Éric : le port de La Rochelle se prépare aux fortes rafales",
+      "score": 7.0,
+      "summary": "À l'approche de la tempête Éric, le port de La Rochelle (Charente-Maritime) se mobilise pour sécuriser les installations et les plus de 5 000 bateaux face à des rafales attendues à plus de 100 km/h le 1er janvier. La Charente-Maritime fait partie des 55 départements placés en vigilance orange, incitant les plaisanciers et les habitants à anticiper les mesures de protection avant le pic de la tempête.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/tempete-eric-le-port-de-la-rochelle-se-prepare-a-affronter-les-fortes-rafales-de-vent-attendues_8351384.html#xtor=RSS-3-%5Bfrance%5D",
+      "hookIdea": "Hook (3s) : « Tu laisserais ta voiture sans frein sur une pente ? Alors pourquoi négliger tes amarres avant une tempête ? » — Angle : Les bons réflexes de sécurisation préventive face à des rafales à 100 km/h.",
+      "seoAngle": "Tempête et vents violents : comment sécuriser son habitation et ses biens avant l'alerte météo",
+      "tags": [
+        "meteo-vigilance",
+        "tempete",
+        "securite-civile",
+        "prevention"
+      ]
+    },
+    {
+      "id": "2026-12-31-preoccupations-de-confidentialite-autour-d-05674222",
+      "date": "2026-12-31",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Préoccupations de confidentialité autour de l'utilisation d'un tracker tiers par Anthropic",
+      "score": 8.0,
+      "summary": "Des analyses de trafic révèlent qu'Anthropic utilise un outil de suivi tiers (Sift Science) pour la télémétrie, masqué sous un domaine interne. Cet outil transmettrait des données matérielles ainsi que des titres de conversations en clair, y compris des requêtes à caractère personnel. Ces révélations soulignent des lacunes importantes en matière de transparence sur la gestion des données.",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "ia",
+        "privacy",
+        "security",
+        "dev-tools"
+      ]
+    },
+    {
+      "id": "2026-12-31-picgrep-397d57f4",
+      "date": "2026-12-31",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Picgrep",
+      "score": 8.0,
+      "summary": "Picgrep est un outil open-source inspiré de ripgrep qui permet de chercher dans des collections d'images en combinant l'OCR et le modèle CLIP. Il offre une approche textuelle pour interroger des banques d'images locales.",
+      "url": "https://github.com/sunmodza/picgrep",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "open-source",
+        "dev-tools",
+        "ia",
+        "clip",
+        "ocr"
+      ]
+    },
+    {
+      "id": "2026-12-31-ladybird-disponible-en-version-alpha-sur-w-09b30fa9",
+      "date": "2026-12-31",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Ladybird disponible en version alpha sur Windows",
+      "score": 6.0,
+      "summary": "Le moteur de navigateur indépendant Ladybird, conçu entièrement à partir de zéro, propose désormais une version alpha sur Windows. L'outil se distingue par une empreinte mémoire réactive mais présente encore quelques limites de performance sur les usages intensifs (Canvas ou WebAssembly) par rapport à Chrome.",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "open-source",
+        "dev-tools",
+        "browser-engine"
+      ]
+    },
+    {
+      "id": "2026-12-31-computer-please-e591d31c",
+      "date": "2026-12-31",
+      "profile": "tech-ia-business",
+      "profileLabel": "Tech, IA & Business Indie",
+      "title": "Computer, Please",
+      "score": 6.0,
+      "summary": "« Computer, Please » est un outil expérimental qui utilise l'authentification par clé SSH pour provisionner et persister des environnements interactifs légers. L'utilisation d'une nouvelle clé publique génère un serveur vierge dédié, tandis qu'une reconnexion avec la même clé recharge l'environnement existant.",
+      "url": "https://computerplease.dev/",
+      "hookIdea": "",
+      "seoAngle": "",
+      "tags": [
+        "dev-tools",
+        "open-source",
+        "linux"
+      ]
+    },
     {
       "id": "2026-12-30-tgv-bloque-8-heures-l-importance-d-anticip-b5d0536b",
       "date": "2026-12-30",
