@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T14:49:32Z",
-  "updatedAtParis": "31/12/2026 15:49",
+  "generatedAt": "2026-12-31T19:27:59Z",
+  "updatedAtParis": "31/12/2026 20:27",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-587cb67023cb",
+      "title": "\"En dix ans, nous avons changé de monde\", déclare Emmanuel Macron pour ses derniers vœux",
+      "summary": "Pour son ultime allocution du Nouvel An en tant que chef de l'État, Emmanuel Macron a dressé le bilan de ses deux mandats marqués par de multiples crises.",
+      "paragraphs": [
+        "À l'occasion de ses derniers vœux présidentiels du 31 décembre 2026, Emmanuel Macron a souligné les bouleversements profonds traversés par la France et la planète au cours de la dernière décennie.",
+        "Rappelant la résilience des Français face aux épreuves successives, il a appelé, à cent jours de l'élection présidentielle, à se tourner résolument vers l'avenir.",
+        "Alors qu'il ne peut constitutionnellement pas se représenter, le président sortant a exhorté les citoyens à privilégier la concorde nationale face aux fractures politiques."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-31T19:22:19Z",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
+    },
     {
       "id": "pnews-a00a694b94ab",
       "title": "Guerre en Ukraine : un enfant tué à Kharkiv malgré la trêve du Nouvel An",
@@ -31,6 +52,111 @@
       "imageUrl": "https://img.lemde.fr/2026/12/31/768/0/4953/2476/644/322/60/0/b3bdddb_ftp-1-ows3msihxawd-afp-e3qa79e.jpg"
     },
     {
+      "id": "pnews-42fc8658ceef",
+      "title": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile",
+      "summary": "Le Kremlin a présenté ses excuses à Helsinki tout en cherchant à attiser les désaccords au sein de l'OTAN après l'incursion d'un projectile.",
+      "paragraphs": [
+        "La réaction mesurée de Vladimir Poutine après la violation de l'espace aérien finlandais par un missile interpelle les observateurs internationaux.",
+        "En présentant rapidement ses excuses officielles à son homologue Alexander Stubb, Moscou cherche manifestement à dissocier la Finlande de ses alliés occidentaux.",
+        "Cette stratégie diplomatique intervient alors que les tensions persistent aux frontières orientales de l'Europe, sur fond de trêves fragiles et d'accusations croissantes."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T19:00:08Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/28/534/0/5865/2932/644/322/60/0/f5702d6_ftp-1-9kys2cf2blmt-2026-12-28t185928z-791877152-rc25hpa5wfty-rtrmadp-3-ukraine-crisis-russia-finland-putin.JPG"
+    },
+    {
+      "id": "pnews-fc6b1a765903",
+      "title": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
+      "summary": "Khartoum accuse Addis-Abeba de faciliter les incursions des Forces de soutien rapide, faisant redouter une extension régionale du conflit.",
+      "paragraphs": [
+        "Les relations diplomatiques entre le Soudan et l'Éthiopie se dégradent brutalement après de nouvelles accusations formulées par Khartoum.",
+        "Le gouvernement soudanais affirme que les autorités éthiopiennes soutiennent logistiquement les paramilitaires du FSR, alimentant l'instabilité frontalière.",
+        "Cette escalade verbale et militaire ravive les craintes d'un embrasement géopolitique à l'échelle de toute la Corne de l'Afrique."
+      ],
+      "author": "FRANCE24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T18:47:59Z",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
+      "imageUrl": "https://s.france24.com/media/display/e2829a42-0542-11f2-98f1-595a5dbdf734/w:1024/p:16x9/Couv-SOUDAN-ETHIOPIE.jpg"
+    },
+    {
+      "id": "pnews-cec79bbf06f1",
+      "title": "Starcloud autorisé à lancer des centres de données pour l'IA dans l'espace",
+      "summary": "Le régulateur américain a donné son feu vert à un projet pharaonique visant à placer des milliers de satellites de calcul en orbite.",
+      "paragraphs": [
+        "Face à la consommation énergétique gargantuesque des modèles d'intelligence artificielle sur Terre, l'entreprise américaine Starcloud innove en déplaçant ses infrastructures dans l'espace.",
+        "L'autorité américaine compétente vient d'accorder les autorisations nécessaires pour le déploiement progressif d'une constellation géante de 88 000 satellites dédiés au traitement informatique.",
+        "Ce pari technologique audacieux vise à exploiter l'énergie solaire en orbite tout en s'affranchissant des contraintes environnementales et énergétiques terrestres."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T17:54:36Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/elle-veut-envoyer-88-000-satellites-dans-l-espace-apres-space-x-l-entreprise-starcloud-est-autorisee-a-lancer-des-centres-de-donnees-pour-l-ia-en-orbite_AD-202612310430.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Wg2rqMCF9c87JSrBbuXdgQvqvVM=/4x49:1428x850/800x0/images/Starcloud-une-start-up-qui-ambitionne-de-mettre-les-data-centers-dans-l-espace-2156127.jpg"
+    },
+    {
+      "id": "pnews-03b614930053",
+      "title": "Indemnités de rupture : Matignon promet la bienveillance du fisc",
+      "summary": "Le gouvernement annonce des facilités de paiement pour les contribuables touchés par le durcissement de la fiscalité des indemnités.",
+      "paragraphs": [
+        "Face à la polémique suscitée par la taxation rétroactive des indemnités de licenciement et de rupture conventionnelle dans le budget 2027, Sébastien Lecornu est monté au créneau.",
+        "Matignon a ainsi demandé aux services fiscaux de faire preuve d'une grande bienveillance à l'égard des 40 000 foyers fiscaux concernés par ces nouvelles dispositions.",
+        "Les contribuables en difficulté financière pourront ainsi étaler dans le temps le paiement du surplus d'impôt qui leur sera appliqué au cours de l'année."
+      ],
+      "author": "Rédaction Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T18:01:20Z",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg"
+    },
+    {
+      "id": "pnews-0255080ba65e",
+      "title": "Fortune mondiale 2026 : la tech et l'énergie portent les milliardaires",
+      "summary": "Malgré les turbulences économiques, le patrimoine des 500 plus grandes fortunes a grimpé de plus de 580 milliards d'euros cette année.",
+      "paragraphs": [
+        "Le classement annuel de Bloomberg révèle une année globalement fastueuse pour l'élite économique mondiale, dont le capital cumulé a continué de croître de manière spectaculaire.",
+        "Les magnats liés à l'intelligence artificielle, au secteur technologique et à l'énergie ont particulièrement tiré leur épingle du jeu, à l'instar d'Elon Musk.",
+        "À l'inverse, certains conglomérats ont lourdement chuté en Bourse, illustrant la volatilité croissante des marchés mondiaux face aux incertitudes géopolitiques."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T16:54:13Z",
+      "url": "https://www.bfmtv.com/economie/international/leur-patrimoine-cumule-a-progresse-de-plus-de-580-milliards-d-euros-les-gagnants-et-les-perdants-du-classement-des-grandes-fortunes-mondiales-en-2026-elon-musk-et-aliko-dangote-s-envolent-larry-ellison-et-jensen-huang-devissent_AN-202612310397.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/fgMKLu81jBxekGMcSuEY7JuZvEo=/0x0:2048x1152/800x0/images/Elon-Musk-et-Jensen-Huang-2382595.jpg"
+    },
+    {
       "id": "pnews-fea2c35370b9",
       "title": "Tensions au Moyen-Orient : l'Iran se dit « prêt » face aux menaces de Donald Trump",
       "summary": "Le chef de la diplomatie iranienne a affirmé que son pays était en état d'alerte maximale, alors que des informations font état de discussions à Washington sur de nouvelles frappes.",
@@ -50,6 +176,27 @@
       "publishedAt": "2026-12-31T12:33:17Z",
       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "pnews-96396d344e9c",
+      "title": "ZeroTier victime d'une faille zero-day : appel urgent à recréer les réseaux",
+      "summary": "L'équipementier en réseaux virtuels exhorte ses utilisateurs à réinitialiser leurs infrastructures après une compromission majeure.",
+      "paragraphs": [
+        "ZeroTier a rendu publique une faille de sécurité critique exploitant une vulnérabilité zero-day au sein de sa plateforme Legacy Central entre le 18 et le 22 décembre 2026.",
+        "L'intrusion a permis à des individus malveillants d'accéder aux bases de données internes, aux informations de facturation ainsi qu'à certains dépôts de code.",
+        "Par mesure de précaution absolue, l'entreprise demande à l'ensemble de sa communauté de réinitialiser et de recréer intégralement leurs réseaux virtuels."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T15:17:26Z",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg"
     },
     {
       "id": "pnews-6e37c2f95d5e",
@@ -305,12 +452,12 @@
     },
     {
       "id": "pnews-e18599940cbb",
-      "title": "Cyberattaques : Anthropic cible à son tour par une offensive similaire à celle visant Google",
-      "summary": "La société d'intelligence artificielle Anthropic a réussi à repousser une tentative de cyberintrusion visant ses infrastructures sensibles.",
+      "title": "Anthropic ciblé par une cyberattaque similaire à celle visant Google Gemini",
+      "summary": "Le géant de l'intelligence artificielle a réussi à bloquer une tentative d'intrusion visant à dérober ses secrets industriels.",
       "paragraphs": [
-        "L'entreprise spécialisée en intelligence artificielle Anthropic a été la cible d'une tentative de cyberattaque de grande envergure, présentant de fortes similitudes avec l'incident récemment divulgué par Google concernant le vol de code de Gemini.",
-        "Selon des sources proches du dossier, les équipes de sécurité de l'entreprise ont détecté et bloqué les intrusions avant qu'elles ne puissent causer des dommages matériels ou compromettre des données propriétaires.",
-        "Aucune fuite de code source ou d'informations relatives aux clients n'a été constatée, confirmant la résilience accrue des acteurs majeurs de l'IA face aux menaces étatiques et criminelles."
+        "L'entreprise d'intelligence artificielle Anthropic a récemment fait l'objet d'une tentative de cyberattaque d'envergure, conçue sur le modèle de l'incident ayant touché Google et son code source Gemini.",
+        "Les équipes de sécurité ont toutefois détecté et bloqué la menace à temps, empêchant tout vol de données sensibles ou de code source propriétaire.",
+        "Cet événement met en lumière l'exposition croissante des laboratoires de pointe face à des opérations de cyberespionnage de plus en plus sophistiquées."
       ],
       "author": "Rédaction The Hacker News",
       "sourceName": "The Hacker News",
@@ -318,32 +465,11 @@
       "sourceColor": "#4338CA",
       "pillar": "sciences-cyber",
       "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.5,
+      "score": 8.7,
       "isBreaking": false,
       "publishedAt": "2026-12-31T08:51:31Z",
       "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg"
-    },
-    {
-      "id": "pnews-b0f0f1532c1e",
-      "title": "Sécurité numérique : Google déploie la protection post-quantique sur Android",
-      "summary": "Pour parer aux menaces informatiques futures liées à l'informatique quantique, Google met à niveau la pile réseau d'Android avec une cryptographie hybride.",
-      "paragraphs": [
-        "Conscient de la menace à long terme que feront peser les ordinateurs quantiques sur les chiffrements actuels, Google a annoncé l'intégration de protections post-quantiques sur les appareils sous Android 12 et versions ultérieures.",
-        "Le géant de Mountain View déploie le mécanisme d'échange de clés hybride X25519MLKEM768, combinant la cryptographie classique X25519 et le standard ML-KEM-768 recommandé par le NIST.",
-        "Cette mise à niveau majeure du protocole TLS 1.3 garantit que les données des utilisateurs mobiles restent protégées contre de futures attaques de type « stocker maintenant, déchiffrer plus tard »."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T08:34:19Z",
-      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg"
     },
     {
       "id": "pnews-25f6a5942fc5",
@@ -365,6 +491,27 @@
       "publishedAt": "2026-12-31T09:16:33Z",
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "imageUrl": ""
+    },
+    {
+      "id": "pnews-b0f0f1532c1e",
+      "title": "Google déploie une protection post-quantique sur Android",
+      "summary": "Le géant de la tech met à niveau sa pile réseau pour parer aux futures menaces de décryptage informatique issues de l'informatique quantique.",
+      "paragraphs": [
+        "Google a annoncé l'intégration d'un mécanisme d'échange de clés hybride post-quantique au sein des appareils Android compatibles dès la version 12.",
+        "Cette mise à niveau protège les communications chiffrées en combinant la cryptographie classique avec le standard ML-KEM-768 validé par le NIST.",
+        "Cette anticipation technologique vise à prémunir les données personnelles des utilisateurs contre le potentiel futur piratage par ordinateurs quantiques."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T08:34:19Z",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg"
     },
     {
       "id": "pnews-22494c23da08",
@@ -1112,155 +1259,214 @@
       "publishedAt": "2026-12-30T11:44:23Z",
       "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
       "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg"
-    },
-    {
-      "id": "pnews-5faf72604248",
-      "title": "Missiles russes en Ukraine : la France n'exclut pas une interception",
-      "summary": "Le chef d'état-major de l'armée de l'air a évoqué l'hypothèse d'une interception par la France de missiles russes dans le ciel ukrainien, suscitant une vive réaction de Moscou.",
-      "paragraphs": [
-        "Interrogé sur le rôle potentiel de l'armée française face aux frappes aériennes, le général Jérôme Bellanger a indiqué qu'une réflexion était menée concernant l'interception de projectiles russes au-dessus de l'Ukraine.",
-        "Cette option stratégique marque une potentielle évolution de l'implication des partenaires occidentaux dans la protection du territoire ukrainien face aux bombardements massifs.",
-        "La Russie a immédiatement qualifié cette éventualité de démarche hautement conflictuelle, risquant d'accroître encore les tensions géopolitiques en Europe."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T10:35:54Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/defense/il-faut-reflechir-la-france-n-exclut-pas-l-interception-de-missiles-russes-dans-le-ciel-ukrainien-la-russie-evoque-une-demarche-hautement-conflictuelle_AV-202612300264.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SjnPjjsmWD4TawhzLaWZ2ElSkU8=/0x106:2048x1258/800x0/images/Le-chef-d-etat-major-de-l-armee-de-l-air-et-de-l-espace-general-Jerome-Bellanger-le-12-janvier-2026-2408669.jpg"
-    },
-    {
-      "id": "pnews-488180969009",
-      "title": "Des milliers d'iphones infectés par un logiciel espion via des logos de marques",
-      "summary": "Une campagne malveillante sophistiquée utilise des images de logos célèbres pour dissimuler ses serveurs de commande à travers le monde.",
-      "paragraphs": [
-        "Les chercheurs en cybersécurité ont mis en évidence un nouveau stealer baptisé P7, capable de contaminer des milliers d'appareils Apple sous iOS dans plus de 90 pays. Le logiciel malveillant se distingue par l'utilisation ingénieuse d'images de marques grand public pour masquer l'adresse de ses serveurs clandestins.",
-        "Une fois installée, la menace peut collecter des mots de passe, des identifiants de messageries sécurisées comme WeChat ainsi que des données de portefeuilles de cryptomonnaies, constituant l'une des menaces mobiles majeures de cette fin d'année."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T07:57:59Z",
-      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png"
-    },
-    {
-      "id": "pnews-0c5b625e4e30",
-      "title": "Google victime d'un vol de secrets industriels sur ses modèles d'IA Gemini",
-      "summary": "Un pirate informatique a exploité une faille d'authentification pour dérober des copies de code des modèles Gemini 4 Hydrogen et Carbon.",
-      "paragraphs": [
-        "Google a officialisé un incident de cybersécurité d'envergure après une intrusion menée pendant les fêtes de fin d'année. Un attaquant inconnu a réussi à s'introduire dans un environnement cloud de test isolé en exploitant les identifiants d'un employé.",
-        "Le préjudice porte sur le vol de copies de code source des modèles de nouvelle génération Gemini 4 Hydrogen et Gemini 4 Charbon. Cet accès non autorisé à des secrets de fabrication industriels place l'incident dans la catégorie boursière des failles majeures.",
-        "Cet événement relance les inquiétudes concernant la sécurisation des infrastructures hébergeant les actifs stratégiques de l'intelligence artificielle, alors que les laboratoires font face à des menaces d'espionnage informatique de plus en plus sophistiquées."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-29T22:55:45Z",
-      "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/R7bvQ6VP-2TCzcSzdIvpWvXTSfg/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/29/6b3439e26367d926519884.jpg"
-    },
-    {
-      "id": "pnews-eceb2090498e",
-      "title": "Google victime d’un vol de secrets de fabrication de l'IA Gemini 4",
-      "summary": "Le géant de la tech fait face à une compromission majeure de ses modèles de pointe, orchestrée via une vulnérabilité d'identifiant d'employé.",
-      "paragraphs": [
-        "Google collabore activement avec le FBI pour identifier l'auteur d'un vol de secrets industriels concernant les modèles d'intelligence artificielle Gemini 4. L'intrusion a permis d'accéder à un espace en ligne hautement sécurisé et isolé, dédié exclusivement aux tests.",
-        "L'attaque a exploité une faille liée à un identifiant d'employé, mettant en lumière les risques croissants de cyberespionnage industriel pesant sur les infrastructures des laboratoires d'IA les plus avancés au monde.",
-        "Cet incident relance les débats sur la sécurité des données critiques de l'IA générative, alors que la course au leadership technologique aiguise les convoitises de acteurs étatiques et criminels."
-      ],
-      "author": "Le Monde",
-      "sourceName": "Le Monde",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.5,
-      "isBreaking": true,
-      "publishedAt": "2026-12-29T22:59:23Z",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
-      "imageUrl": "https://img.lemde.fr/2026/10/13/305/0/5000/2500/644/322/60/0/140454f_ftp-1-ptvclipshr9i-2026-10-13t160324z-1336090057-rc29yjada4c6-rtrmadp-3-google-ai.JPG"
-    },
-    {
-      "id": "pnews-2942c9d6d568",
-      "title": "Congo-Brazzaville : libération des figures de l'opposition Mokoko et Okombi",
-      "summary": "Condamnés en 2018 et 2019 à de lourdes peines, l'ex-chef d'état-major et l'ancien ministre ont bénéficié d'une grâce présidentielle.",
-      "paragraphs": [
-        "Jean-Marie Michel Mokoko et André Okombi Salissa, figures majeures de l'opposition congolaise et anciens candidats à l'élection présidentielle de 2016, ont été libérés après plusieurs années de détention. Ils purgeraient initialement des peines de vingt ans de prison.",
-        "Leur élargissement fait suite à une grâce accordée par le président Denis Sassou Nguesso, ouvrant potentiellement la voie à un apaisement du climat politique dans le pays après une longue période de tensions institutionnelles.",
-        "Cette décision surprise est saluite par les avocats et les défenseurs des droits humains, qui espéraient de longue date une réouverture du dialogue démocratique au Congo-Brazzaville."
-      ],
-      "author": "Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T01:14:45Z",
-      "url": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html",
-      "imageUrl": "https://img.lemde.fr/2020/07/03/133/0/4818/2409/644/322/60/0/17da4aa_275716713-RTS1R0C9.JPG"
-    },
-    {
-      "id": "pnews-db1c16009c30",
-      "title": "Tensions Washington-La Havane : Donald Trump salue les discussions avec Cuba",
-      "summary": "Malgré des frappes récentes et des passes d'armes à l'ONU, des canaux diplomatiques secrets ou directs se maintiennent.",
-      "paragraphs": [
-        "Le président américain Donald Trump a qualifié d'« extrêmement bonnes » les discussions en cours menées par son secrétaire d'État Marco Rubio avec les autorités cubaines, évoquant des échanges permanents.",
-        "Côté américain, l'administration affirme avoir agi pour parer une menace militaire, tandis que les alliés européens expriment leurs inquiétudes face à la ligne dure adoptée par Washington.",
-        "La Havane maintient une position de fermeté, affirmant refuser de négocier sous la contrainte, malgré la persistance de pourparlers de haut niveau pour tenter de désamorcer la crise."
-      ],
-      "author": "Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T00:44:11Z",
-      "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/30/1286/0/8179/4089/644/322/60/0/daad6df_ftp-1-nh794r4ptf2a-afp-e3m67h7.jpg"
-    },
-    {
-      "id": "pnews-d7fe347c719b",
-      "title": "Décès de Paul Jorion, l'économiste qui avait flairé les subprimes",
-      "summary": "Anthropologue et essayiste belge, il s'était imposé comme une figure critique impitoyable de la finance globalisée.",
-      "paragraphs": [
-        "Paul Jorion est décédé à l'âge de laisser derrière lui une œuvre dense consacrée aux mécanismes pervers de l'économie moderne et aux dérives du capitalisme financier.",
-        "Ancien enseignant à Bruxelles et Cambridge, il avait acquis une notoriété internationale en anticipant avec une précision redoutable la crise des subprimes de 2008.",
-        "Intellectuel iconoclaste, il n'avait cessé d'alerter sur les risques systémiques liés à la financiarisation à outrance et, plus récemment, sur les bouleversements éthiques induits par l'intelligence artificielle."
-      ],
-      "author": "Le Monde Économie",
-      "sourceName": "Le Monde Économie",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T00:56:50Z",
-      "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/deces-de-paul-jorion-anthropologue-et-economiste-belge-qui-avait-anticipe-la-crise-des-subprimes_6826450_3382.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/30/113/0/4256/2128/644/322/60/0/484cc79_upload-1-xrjobb1ubyvn-afp-20101208-par3649548-v2001-highres-interneteconomiefinance.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2026-12-31-midday",
+      "date": "2026-12-31",
+      "slot": "midday",
+      "slotLabel": "Point de Midi",
+      "generatedAt": "2026-12-31T19:27:59Z",
+      "generatedAtParis": "31/12/2026 20:27",
+      "headline": "Édition spéciale du Nouvel An : vœux présidentiels, tensions géopolitiques et défis technologiques",
+      "highlights": [
+        "Emmanuel Macron prononce ses derniers vœux présidentiels en appelant à préférer l'avenir aux rancœurs.",
+        "Vladimir Poutine minimise l'incident du missile en Finlande pour accentuer les divisions occidentales.",
+        "Anthropic et Google ciblés par des cyberattaques majeures, illustrant les menaces continues sur l'IA."
+      ],
+      "articles": [
+        {
+          "id": "pnews-587cb67023cb",
+          "title": "\"En dix ans, nous avons changé de monde\", déclare Emmanuel Macron pour ses derniers vœux",
+          "summary": "Pour son ultime allocution du Nouvel An en tant que chef de l'État, Emmanuel Macron a dressé le bilan de ses deux mandats marqués par de multiples crises.",
+          "paragraphs": [
+            "À l'occasion de ses derniers vœux présidentiels du 31 décembre 2026, Emmanuel Macron a souligné les bouleversements profonds traversés par la France et la planète au cours de la dernière décennie.",
+            "Rappelant la résilience des Français face aux épreuves successives, il a appelé, à cent jours de l'élection présidentielle, à se tourner résolument vers l'avenir.",
+            "Alors qu'il ne peut constitutionnellement pas se représenter, le président sortant a exhorté les citoyens à privilégier la concorde nationale face aux fractures politiques."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 9.2,
+          "isBreaking": true,
+          "publishedAt": "2026-12-31T19:22:19Z",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
+        },
+        {
+          "id": "pnews-42fc8658ceef",
+          "title": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile",
+          "summary": "Le Kremlin a présenté ses excuses à Helsinki tout en cherchant à attiser les désaccords au sein de l'OTAN après l'incursion d'un projectile.",
+          "paragraphs": [
+            "La réaction mesurée de Vladimir Poutine après la violation de l'espace aérien finlandais par un missile interpelle les observateurs internationaux.",
+            "En présentant rapidement ses excuses officielles à son homologue Alexander Stubb, Moscou cherche manifestement à dissocier la Finlande de ses alliés occidentaux.",
+            "Cette stratégie diplomatique intervient alors que les tensions persistent aux frontières orientales de l'Europe, sur fond de trêves fragiles et d'accusations croissantes."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T19:00:08Z",
+          "url": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/28/534/0/5865/2932/644/322/60/0/f5702d6_ftp-1-9kys2cf2blmt-2026-12-28t185928z-791877152-rc25hpa5wfty-rtrmadp-3-ukraine-crisis-russia-finland-putin.JPG"
+        },
+        {
+          "id": "pnews-e18599940cbb",
+          "title": "Anthropic ciblé par une cyberattaque similaire à celle visant Google Gemini",
+          "summary": "Le géant de l'intelligence artificielle a réussi à bloquer une tentative d'intrusion visant à dérober ses secrets industriels.",
+          "paragraphs": [
+            "L'entreprise d'intelligence artificielle Anthropic a récemment fait l'objet d'une tentative de cyberattaque d'envergure, conçue sur le modèle de l'incident ayant touché Google et son code source Gemini.",
+            "Les équipes de sécurité ont toutefois détecté et bloqué la menace à temps, empêchant tout vol de données sensibles ou de code source propriétaire.",
+            "Cet événement met en lumière l'exposition croissante des laboratoires de pointe face à des opérations de cyberespionnage de plus en plus sophistiquées."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.7,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T08:51:31Z",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg"
+        },
+        {
+          "id": "pnews-cec79bbf06f1",
+          "title": "Starcloud autorisé à lancer des centres de données pour l'IA dans l'espace",
+          "summary": "Le régulateur américain a donné son feu vert à un projet pharaonique visant à placer des milliers de satellites de calcul en orbite.",
+          "paragraphs": [
+            "Face à la consommation énergétique gargantuesque des modèles d'intelligence artificielle sur Terre, l'entreprise américaine Starcloud innove en déplaçant ses infrastructures dans l'espace.",
+            "L'autorité américaine compétente vient d'accorder les autorisations nécessaires pour le déploiement progressif d'une constellation géante de 88 000 satellites dédiés au traitement informatique.",
+            "Ce pari technologique audacieux vise à exploiter l'énergie solaire en orbite tout en s'affranchissant des contraintes environnementales et énergétiques terrestres."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T17:54:36Z",
+          "url": "https://www.bfmtv.com/economie/entreprises/elle-veut-envoyer-88-000-satellites-dans-l-espace-apres-space-x-l-entreprise-starcloud-est-autorisee-a-lancer-des-centres-de-donnees-pour-l-ia-en-orbite_AD-202612310430.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Wg2rqMCF9c87JSrBbuXdgQvqvVM=/4x49:1428x850/800x0/images/Starcloud-une-start-up-qui-ambitionne-de-mettre-les-data-centers-dans-l-espace-2156127.jpg"
+        },
+        {
+          "id": "pnews-03b614930053",
+          "title": "Indemnités de rupture : Matignon promet la bienveillance du fisc",
+          "summary": "Le gouvernement annonce des facilités de paiement pour les contribuables touchés par le durcissement de la fiscalité des indemnités.",
+          "paragraphs": [
+            "Face à la polémique suscitée par la taxation rétroactive des indemnités de licenciement et de rupture conventionnelle dans le budget 2027, Sébastien Lecornu est monté au créneau.",
+            "Matignon a ainsi demandé aux services fiscaux de faire preuve d'une grande bienveillance à l'égard des 40 000 foyers fiscaux concernés par ces nouvelles dispositions.",
+            "Les contribuables en difficulté financière pourront ainsi étaler dans le temps le paiement du surplus d'impôt qui leur sera appliqué au cours de l'année."
+          ],
+          "author": "Rédaction Le Monde",
+          "sourceName": "Le Monde",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T18:01:20Z",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg"
+        },
+        {
+          "id": "pnews-96396d344e9c",
+          "title": "ZeroTier victime d'une faille zero-day : appel urgent à recréer les réseaux",
+          "summary": "L'équipementier en réseaux virtuels exhorte ses utilisateurs à réinitialiser leurs infrastructures après une compromission majeure.",
+          "paragraphs": [
+            "ZeroTier a rendu publique une faille de sécurité critique exploitant une vulnérabilité zero-day au sein de sa plateforme Legacy Central entre le 18 et le 22 décembre 2026.",
+            "L'intrusion a permis à des individus malveillants d'accéder aux bases de données internes, aux informations de facturation ainsi qu'à certains dépôts de code.",
+            "Par mesure de précaution absolue, l'entreprise demande à l'ensemble de sa communauté de réinitialiser et de recréer intégralement leurs réseaux virtuels."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T15:17:26Z",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg"
+        },
+        {
+          "id": "pnews-fc6b1a765903",
+          "title": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
+          "summary": "Khartoum accuse Addis-Abeba de faciliter les incursions des Forces de soutien rapide, faisant redouter une extension régionale du conflit.",
+          "paragraphs": [
+            "Les relations diplomatiques entre le Soudan et l'Éthiopie se dégradent brutalement après de nouvelles accusations formulées par Khartoum.",
+            "Le gouvernement soudanais affirme que les autorités éthiopiennes soutiennent logistiquement les paramilitaires du FSR, alimentant l'instabilité frontalière.",
+            "Cette escalade verbale et militaire ravive les craintes d'un embrasement géopolitique à l'échelle de toute la Corne de l'Afrique."
+          ],
+          "author": "FRANCE24",
+          "sourceName": "France 24",
+          "sourceShort": "F24",
+          "sourceColor": "#0086C9",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T18:47:59Z",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
+          "imageUrl": "https://s.france24.com/media/display/e2829a42-0542-11f2-98f1-595a5dbdf734/w:1024/p:16x9/Couv-SOUDAN-ETHIOPIE.jpg"
+        },
+        {
+          "id": "pnews-0255080ba65e",
+          "title": "Fortune mondiale 2026 : la tech et l'énergie portent les milliardaires",
+          "summary": "Malgré les turbulences économiques, le patrimoine des 500 plus grandes fortunes a grimpé de plus de 580 milliards d'euros cette année.",
+          "paragraphs": [
+            "Le classement annuel de Bloomberg révèle une année globalement fastueuse pour l'élite économique mondiale, dont le capital cumulé a continué de croître de manière spectaculaire.",
+            "Les magnats liés à l'intelligence artificielle, au secteur technologique et à l'énergie ont particulièrement tiré leur épingle du jeu, à l'instar d'Elon Musk.",
+            "À l'inverse, certains conglomérats ont lourdement chuté en Bourse, illustrant la volatilité croissante des marchés mondiaux face aux incertitudes géopolitiques."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 7.9,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T16:54:13Z",
+          "url": "https://www.bfmtv.com/economie/international/leur-patrimoine-cumule-a-progresse-de-plus-de-580-milliards-d-euros-les-gagnants-et-les-perdants-du-classement-des-grandes-fortunes-mondiales-en-2026-elon-musk-et-aliko-dangote-s-envolent-larry-ellison-et-jensen-huang-devissent_AN-202612310397.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/fgMKLu81jBxekGMcSuEY7JuZvEo=/0x0:2048x1152/800x0/images/Elon-Musk-et-Jensen-Huang-2382595.jpg"
+        },
+        {
+          "id": "pnews-b0f0f1532c1e",
+          "title": "Google déploie une protection post-quantique sur Android",
+          "summary": "Le géant de la tech met à niveau sa pile réseau pour parer aux futures menaces de décryptage informatique issues de l'informatique quantique.",
+          "paragraphs": [
+            "Google a annoncé l'intégration d'un mécanisme d'échange de clés hybride post-quantique au sein des appareils Android compatibles dès la version 12.",
+            "Cette mise à niveau protège les communications chiffrées en combinant la cryptographie classique avec le standard ML-KEM-768 validé par le NIST.",
+            "Cette anticipation technologique vise à prémunir les données personnelles des utilisateurs contre le potentiel futur piratage par ordinateurs quantiques."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 7.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T08:34:19Z",
+          "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-morning",
       "date": "2026-12-31",
