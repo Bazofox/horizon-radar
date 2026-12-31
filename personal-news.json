@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T12:56:12Z",
-  "updatedAtParis": "31/12/2026 13:56",
+  "generatedAt": "2026-12-31T14:49:32Z",
+  "updatedAtParis": "31/12/2026 15:49",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-a00a694b94ab",
+      "title": "Guerre en Ukraine : un enfant tué à Kharkiv malgré la trêve du Nouvel An",
+      "summary": "Alors qu'un cessez-le-feu de 48 heures était entré en vigueur, des frappes de drones russes ont touché Kharkiv, provoquant de nouvelles accusations mutuelles.",
+      "paragraphs": [
+        "La trêve de quarante-deux heures négociée sous l'égide des États-Unis pour les fêtes de fin d'année a été assombrie par la mort d'un enfant à Kharkiv, victime de frappes de drones attribuées aux forces russes.",
+        "De son côté, Moscou a fermement rejeté la responsabilité de cette rupture, accusant Kiev d'avoir violé le cessez-le-feu à plusieurs centaines de reprises par des tirs d'artillerie et des attaques de drones.",
+        "Cet incident tragique souligne la fragilité extrême des accords de paix temporaires et la persistance des hostilités sur le terrain malgré les efforts diplomatiques en cours."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.9,
+      "isBreaking": true,
+      "publishedAt": "2026-12-31T14:16:20Z",
+      "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/768/0/4953/2476/644/322/60/0/b3bdddb_ftp-1-ows3msihxawd-afp-e3qa79e.jpg"
+    },
     {
       "id": "pnews-fea2c35370b9",
       "title": "Tensions au Moyen-Orient : l'Iran se dit « prêt » face aux menaces de Donald Trump",
@@ -31,6 +52,132 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
     },
     {
+      "id": "pnews-6e37c2f95d5e",
+      "title": "Cuba face aux tensions avec Washington après les récentes frappes américaines",
+      "summary": "Le président cubain Miguel Díaz-Canel affiche sa fermeté tandis que la population locale redoute une nouvelle escalade et ses répercussions économiques.",
+      "paragraphs": [
+        "Quelques jours après les frappes menées par les États-Unis sur l'île, le climat reste extrêmement tendu à La Havane. Le président Miguel Díaz-Canel a affirmé avec force que Cuba ne s'agenouillerait pas devant l'impérialisme américain.",
+        "Sur le terrain, les habitants subissent de plein fouet l'angoisse d'un isolement accru et de pénuries aggravées par ces démonstrations de force géopolitique.",
+        "Cette situation provoque également de vives réactions au sein de la diaspora, notamment à Miami, où les avis divergent entre satisfaction face à la pression exercée sur le régime et craintes pour l'avenir de leurs proches restés sur place."
+      ],
+      "author": "FRANCE24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T14:41:24Z",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-cuba-apr%C3%A8s-les-frappes-les-inqui%C3%A9tudes-des-habitants",
+      "imageUrl": "https://s.france24.com/media/display/7fa130a8-0526-11f2-b311-c96e65c7c051/w:1024/p:16x9/FR-20261231-150418-150615-CS.jpg"
+    },
+    {
+      "id": "pnews-c5e6a33f62db",
+      "title": "États-Unis : Donald Trump signe une loi interdisant l'importation de véhicules chinois",
+      "summary": "Washington durcit le ton en promulguant un texte interdisant pour au moins quinze ans la vente de voitures en provenance de plusieurs pays, dont la Chine.",
+      "paragraphs": [
+        "Le projet de loi, adopté par le Congrès le 17 décembre à la suite d'un scandale impliquant le secteur des semi-conducteurs, est entré en vigueur sous la houlette de Donald Trump.",
+        "Cette législation radicale vise à bloquer l'importation et la commercialisation de véhicules issus de nations ciblées, avec un accent particulier sur la Chine, pour une durée minimale de quinze ans.",
+        "Cette décision s'inscrit dans la continuité des politiques de protectionnisme industriel amorcées ces dernières années pour sanctuariser le marché automobile et technologique américain."
+      ],
+      "author": "Rédaction Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T14:37:45Z",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/0/0/4000/2000/644/322/60/0/6f140c9_ftp-1-huj5v3mkc1ip-afp-e3pn9g3.jpg"
+    },
+    {
+      "id": "pnews-39dfc994ffb1",
+      "title": "France : Emmanuel Macron face au départ de Sabrina Roubache et à la fin de son quinquennat",
+      "summary": "Alors que le chef de l'État prépare ses derniers vœux aux Français, la démission surprise d'une proche conseillère relance les spéculations sur un remaniement.",
+      "paragraphs": [
+        "À l'heure de prononcer ses vœux traditionnels, Emmanuel Macron doit gérer une transition politique délicate marquée par le départ surprise de Sabrina Roubache, figure fidèle de son premier cercle.",
+        "Cette démission intervenue en pleine période de rumeurs de remaniement vient percuter la volonté présidentielle de livrer un bilan ordonné de son action à l'approche de la campagne de 2027.",
+        "Les observateurs y voient un signal de l'accélération du calendrier politique, la majorité se préparant à une rude bataille pour la succession à l'élection présidentielle."
+      ],
+      "author": "Rédaction Franceinfo Politique",
+      "sourceName": "Franceinfo Politique",
+      "sourceShort": "FIP",
+      "sourceColor": "#B45309",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T14:19:44Z",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron-des-premiers-adieux-a-l-heure-des-derniers-v-ux_8351453.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/ezejc_wWyx_ksTWr0eSJVmqoQBs/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b3664201421b410458156.png"
+    },
+    {
+      "id": "pnews-b36737dd348e",
+      "title": "La croissance de la Chine ralentit à 4,6 % en 2026 sous le poids d'une demande atone",
+      "summary": "Pékin confirme une décélération de son économie, contrainte de s'appuyer massivement sur ses exportations face à la faiblesse de la consommation intérieure.",
+      "paragraphs": [
+        "Le président chinois Xi Jinping a annoncé que la croissance économique du pays devrait s'établir autour de 4,6 % pour l'année 2026. Un chiffre qui, bien que conforme aux objectifs officiels de Pékin, marque un net ralentissement par rapport aux décennies précédentes.",
+        "Cette baisse de régime est principalement imputable à une demande intérieure atone, les consommateurs locaux faisant preuve de prudence face aux incertitudes économiques et immobilières persistantes.",
+        "Pour maintenir son activité, la deuxième économie mondiale se voit ainsi contrainte de miser de manière accrue sur ses exportations, ce qui ravive les tensions commerciales avec ses partenaires occidentaux."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T13:11:12Z",
+      "url": "https://www.bfmtv.com/economie/international/freinee-par-une-demande-interieure-atone-la-croissance-de-la-chine-ralentit-a-4-6-en-2026-et-depend-davantage-des-exportations_AV-202612310338.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qmMqXqjz6cJywrmhp-3ZfGYnthQ=/0x6:2032x1149/800x0/images/Xi-Jinping-2409151.jpg"
+    },
+    {
+      "id": "pnews-48601c4038ef",
+      "title": "Santé publique en France : deux nouvelles maladies rares intégrées au dépistage néonatal en…",
+      "summary": "À compter de septembre 2027, le dépistage systématique à la naissance s'enrichira de tests pour le déficit en biotinidase et la galactosémie.",
+      "paragraphs": [
+        "Le dispositif français de dépistage néonatal s'apprête à franchir une nouvelle étape majeure dans la prise en charge précoce des pathologies graves.",
+        "À partir du 1er septembre 2027, la liste des maladies recherchées chez les nouveau-nés passera à 18 affections, grâce à l'inclusion officielle du déficit en biotinidase et de la galactosémie.",
+        "Cette mesure vise à garantir une détection et une prise en charge médicale immédiate, améliorant ainsi considérablement le pronostic de santé pour les enfants concernés."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T13:24:23Z",
+      "url": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/RbY2badPd_4vFe2lxApgEwZEwJc/0x555:5329x3553/432x243/filters:format(jpg)/2026/12/31/6b3652d525652319529441.jpg"
+    },
+    {
+      "id": "pnews-f198a53ac9f7",
+      "title": "Kimi 3.2 Flash : la course aux modèles de langage légers s'accélère",
+      "summary": "L'écosystème de l'intelligence artificielle accueille un nouveau modèle hautement optimisé, ciblant les performances et l'efficacité opérationnelle à grande échelle.",
+      "paragraphs": [
+        "Le paysage des grands modèles de langage (LLM) continue d'évoluer à un rythme effréné avec l'émergence de architectures taillées pour l'efficacité, à l'image du nouveau Kimi 3.2 Flash et ses 332 milliards de paramètres.",
+        "Ces itérations visent à concrétiser les gains de productivité pour les entreprises tout en réduisant drastiquement le coût par requête, un enjeu crucial pour la monétisation des services d'IA.",
+        "Les experts soulignent la compétition féroce que se livrent les acteurs technologiques pour proposer des solutions à la fois ultra-rapides et capables de rivaliser avec les mastodontes du secteur."
+      ],
+      "author": "jamesblonde",
+      "sourceName": "Hacker News",
+      "sourceShort": "HN",
+      "sourceColor": "#E05A2B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 7.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T13:13:51Z",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "imageUrl": ""
+    },
+    {
       "id": "pnews-6207ff96b4f6",
       "title": "Cybermenace en France : Parcoursup inaccessible et revendication de vol de données",
       "summary": "Le site institutionnel Parcoursup fait l'objet d'une interruption, tandis qu'un groupe de cybercriminels revendique l'exfiltration de données sensibles suite à l'attaque de l'Assemblée nationale.",
@@ -50,6 +197,27 @@
       "publishedAt": "2026-12-31T11:57:48Z",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/Pve9QbQ8KrTEpQDY3cAnfPBLQJI/1036x0:4000x1666/432x243/filters:format(jpg)/2026/12/31/6b36430c657dc767912144.jpg"
+    },
+    {
+      "id": "pnews-c6effd7a310e",
+      "title": "Meta : le gouffre énergétique de son super-centre de données en Louisiane",
+      "summary": "Le projet pharaonique d'intelligence artificielle de Meta en Louisiane, estimé à 27 milliards de dollars, soulève des inquiétudes majeures en matière de consommation électrique et d'impact environnemental.",
+      "paragraphs": [
+        "Au début de l'année, le nouveau data center d'intelligence artificielle de Meta dans les zones rurales de la Louisiane a suscité de vives polémiques en raison de ses besoins énergétiques colossaux. Il était prévu qu'il consomme à lui seul jusqu'à trois fois plus d'électricité par an que la ville de New Orleans toute entière.",
+        "Face à cette demande fulgurante, le fournisseur d'électricité local Entergy avait initialement prévu la construction de trois nouvelles centrales au gaz pour alimenter ce projet technologique évalué à 27 milliards de dollars.",
+        "Cette situation illustre la crise énergétique latente provoquée par l'essor exponentiel de l'IA générative, obligeant les géants technologiques à repenser leurs partenariats énergétiques tout en négociant avec les régulateurs locaux."
+      ],
+      "author": "Justine Calma",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "pnews-422d8bf0627e",
@@ -137,24 +305,45 @@
     },
     {
       "id": "pnews-e18599940cbb",
-      "title": "Cybersécurité : Anthropic ciblée par une cyberattaque similaire à celle visant Google",
-      "summary": "L'entreprise d'intelligence artificielle Anthropic a été la cible d'une tentative d'intrusion informatique, dans le sillage de l'attaque ayant touché Google.",
+      "title": "Cyberattaques : Anthropic cible à son tour par une offensive similaire à celle visant Google",
+      "summary": "La société d'intelligence artificielle Anthropic a réussi à repousser une tentative de cyberintrusion visant ses infrastructures sensibles.",
       "paragraphs": [
-        "Le secteur stratégique de l'intelligence artificielle fait face à une recrudescence de menaces d'envergure. Après la compromission du code source de Google Gemini, c'est au tour d'Anthropic d'avoir été ciblée par une tentative d'attaque informatique sophistiquée, selon des sources proches du dossier.",
-        "Heureusement, les systèmes de défense de l'entreprise ont détecté et bloqué la manœuvre avant qu'aucun dommage matériel ne soit constaté. Aucun code source sensible ni donnée client n'ont été compromis, confirmant la robustesse des protocoles de sécurité mis en place par le géant de l'IA.",
-        "Cet incident met en lumière la pression croissante exercée par des acteurs malveillants sur les infrastructures des laboratoires d'IA les plus avancés de la planète, considérés comme des cibles de premier plan sur l'échiquier technologique mondial."
+        "L'entreprise spécialisée en intelligence artificielle Anthropic a été la cible d'une tentative de cyberattaque de grande envergure, présentant de fortes similitudes avec l'incident récemment divulgué par Google concernant le vol de code de Gemini.",
+        "Selon des sources proches du dossier, les équipes de sécurité de l'entreprise ont détecté et bloqué les intrusions avant qu'elles ne puissent causer des dommages matériels ou compromettre des données propriétaires.",
+        "Aucune fuite de code source ou d'informations relatives aux clients n'a été constatée, confirmant la résilience accrue des acteurs majeurs de l'IA face aux menaces étatiques et criminelles."
       ],
-      "author": "The Hacker News",
+      "author": "Rédaction The Hacker News",
       "sourceName": "The Hacker News",
       "sourceShort": "THN",
       "sourceColor": "#4338CA",
       "pillar": "sciences-cyber",
       "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.7,
+      "score": 8.5,
       "isBreaking": false,
       "publishedAt": "2026-12-31T08:51:31Z",
       "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg"
+    },
+    {
+      "id": "pnews-b0f0f1532c1e",
+      "title": "Sécurité numérique : Google déploie la protection post-quantique sur Android",
+      "summary": "Pour parer aux menaces informatiques futures liées à l'informatique quantique, Google met à niveau la pile réseau d'Android avec une cryptographie hybride.",
+      "paragraphs": [
+        "Conscient de la menace à long terme que feront peser les ordinateurs quantiques sur les chiffrements actuels, Google a annoncé l'intégration de protections post-quantiques sur les appareils sous Android 12 et versions ultérieures.",
+        "Le géant de Mountain View déploie le mécanisme d'échange de clés hybride X25519MLKEM768, combinant la cryptographie classique X25519 et le standard ML-KEM-768 recommandé par le NIST.",
+        "Cette mise à niveau majeure du protocole TLS 1.3 garantit que les données des utilisateurs mobiles restent protégées contre de futures attaques de type « stocker maintenant, déchiffrer plus tard »."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T08:34:19Z",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg"
     },
     {
       "id": "pnews-25f6a5942fc5",
@@ -1069,198 +1258,235 @@
       "publishedAt": "2026-12-30T00:56:50Z",
       "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/deces-de-paul-jorion-anthropologue-et-economiste-belge-qui-avait-anticipe-la-crise-des-subprimes_6826450_3382.html",
       "imageUrl": "https://img.lemde.fr/2026/12/30/113/0/4256/2128/644/322/60/0/484cc79_upload-1-xrjobb1ubyvn-afp-20101208-par3649548-v2001-highres-interneteconomiefinance.jpg"
-    },
-    {
-      "id": "pnews-5b926aec32f8",
-      "title": "Le Brésil menace l'UE de représailles après l'interdiction de sa viande",
-      "summary": "Brasilia dénonce des barrières commerciales discriminatoires et prépare des mesures de réciprocité.",
-      "paragraphs": [
-        "L'Union européenne ayant fermé son marché aux exportations de viande et de miel en provenance du Brésil, le gouvernement brésilien monte au créneau pour contester vigoureusement cette décision.",
-        "Brasilia qualifie ces interdictions de mesures discriminatoires et injustifiées, annonçant son intention de mobiliser tous les leviers juridiques à sa disposition au niveau international.",
-        "Ce nouveau différend commercial illustre les crispations croissantes autour des normes phytosanitaires et environnementales exigées par Bruxelles pour l'accès au marché européen."
-      ],
-      "author": "Le Monde Économie",
-      "sourceName": "Le Monde Économie",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T00:36:25Z",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/30/308/0/3691/1845/644/322/60/0/b3d061d_upload-1-t5yvtf3o2frk-2026-01-07t120046z-1746562632-rc2ciia39i7c-rtrmadp-3-global-beef-brazil.JPG"
-    },
-    {
-      "id": "pnews-7928b3009395",
-      "title": "Frappes américaines à Cuba : vifs échanges et condamnation à l'ONU",
-      "summary": "Au lendemain des frappes menées par les États-Unis sur l'île, le Conseil de sécurité de l'ONU s'est réuni en urgence. Secrétaire général et puissances étrangères dénoncent une violation du droit international.",
-      "paragraphs": [
-        "Le Conseil de sécurité des Nations unies s'est réuni en urgence pour examiner la situation consécutive aux frappes aériennes ordonnées par Donald Trump contre Cuba. L'administration américaine défend fermement son action, affirmant que le programme de drones du régime représentait une menace imminente pour la sécurité nationale.",
-        "Ces justifications ont toutefois été vivement contestées sur la scène internationale. Le secrétaire général de l'ONU, António Guterres, a accusé les États-Unis d'avoir enfreint le droit international, tandis que la Chine et la Russie ont exprimé une ferme réclamation lors de cette session extraordinaire, accentuant les tensions géopolitiques.",
-        "La situation humanitaire critique à Cuba et l'angoisse de la diaspora, notamment en Floride, font craindre une escalade. Alors que La Havane en appelle aux instances internationales pour bloquer toute nouvelle agression, les répercussions diplomatiques de ce raid militaire s'annoncent durables."
-      ],
-      "author": "Rédaction BBC World",
-      "sourceName": "BBC World",
-      "sourceShort": "BBC",
-      "sourceColor": "#991B1B",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-29T20:40:58Z",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "id": "pnews-4a0304f6d128",
-      "title": "21Shares acte la fermeture de neuf ETF crypto aux États-Unis",
-      "summary": "Le gestionnaire d'actifs supprime plusieurs produits indiciels, dont des fonds basés sur Solana, Ethereum et Dogecoin.",
-      "paragraphs": [
-        "Le gestionnaire d'actifs 21Shares a annoncé la fermeture programmée de neuf fonds négociés en bourse (ETF) crypto sur le marché américain pour le mois de janvier. Cette décision intervient au terme d'une revue de routine de sa gamme de produits.",
-        "Parmi les véhicules d'investissement touchés figurent notamment des produits exposés au staking d'Ethereum et de Solana, ainsi qu'un fonds indiciel ciblant le Dogecoin. Le durcissement global des conditions réglementaires pèse lourdement sur la rentabilité de ces structures.",
-        "Cette rationalisation de l'offre illustre les difficultés rencontrées par certains acteurs pour pérenniser des produits de niche face à la volatilité persistante des marchés d'actifs numériques."
-      ],
-      "author": "Cointelegraph by Felix Ng",
-      "sourceName": "Cointelegraph",
-      "sourceShort": "CT",
-      "sourceColor": "#B8860B",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T23:02:40Z",
-      "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg"
-    },
-    {
-      "id": "pnews-293ec3267de6",
-      "title": "Décès de l'économiste Paul Jorion, précurseur de la crise des subprimes",
-      "summary": "L'analyste et essayiste, qui avait anticipé le krach financier de 2008, s'est éteint à l'âge de 79 ans.",
-      "paragraphs": [
-        "L'économiste et anthropologue Paul Jorion est mort des suites d'un cancer à Vannes, a annoncé son entourage. Connu pour avoir prédit la crise financière de 2008 bien avant qu'elle n'éclate, il incarnait une voix critique du capitalisme financiarisé.",
-        "Ancien trader devenu universitaire et essayiste prolifique, il n'avait cessé d'alerter sur les dérives systémiques des marchés et les limites des modèles mathématiques déconnectés de l'économie réelle.",
-        "Ses analyses pointues sur la spéculation et l'automatisation des échanges boursiers laissent un héritage intellectuel marquant pour la compréhension des crises contemporaines."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T22:41:07Z",
-      "url": "https://www.franceinfo.fr/economie/l-economiste-paul-jorion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/yr2WMh7vzThTncwHFRHWr8oMKxo/0x207:3872x2385/432x243/filters:format(jpg)/2026/12/29/6b3436d427651022244672.jpg"
-    },
-    {
-      "id": "pnews-56d0b0616f7a",
-      "title": "Ukraine : Zelensky alerte sur des frappes massives imminentes de la Russie",
-      "summary": "Moscou aurait massé près de 70 missiles avant l'entrée en vigueur de la trêve temporaire prévue pour le Nouvel An.",
-      "paragraphs": [
-        "À la veille d'un cessez-le-feu humanitaire négocié pour les festivités du Nouvel An, le président ukrainien Volodymyr Zelensky a mis en garde contre de potentielles attaques d'envergure menées par l'armée russe.",
-        "Selon les services de renseignement ukrainiens, près de 70 missiles auraient été préparés sur les différents sites de lancement russes afin de frapper les infrastructures critiques du pays avant la suspension des hostilités.",
-        "Cette situation maintient la population ukrainienne dans un état de vigilance extrême, alors que la trêve doit officiellement s'étendre du 31 décembre au 2 janvier."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T22:19:04Z",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/IsKvDKShFJzL77Z2qVStxrmsnVA/0x267:4648x2881/432x243/filters:format(jpg)/2026/12/29/6b342fd1bbf70192449811.jpg"
-    },
-    {
-      "id": "pnews-f8c877cc7fa4",
-      "title": "Meta : le directeur de l'IA critique vertement les capacités humaines",
-      "summary": "Des propos tenus en privé par Alexandr Wang relancent le débat sur la vision transhumaniste des dirigeants de la tech.",
-      "paragraphs": [
-        "Lors d'un événement privé devant des fondateurs de start-up, Alexandr Wang, le chef de l'intelligence artificielle de Meta, a tenu des propos provocateurs quant aux limites de l'intelligence humaine face à l'essor des systèmes autonomes.",
-        "Selon des enregistrements révélés par la presse, le dirigeant anticipe une société post-travail où les capacités cognitives des machines dépasseront irrémédiablement celles de leurs concepteurs.",
-        "Ces déclarations illustrent le fossé grandissant entre le discours public aseptisé des grands groupes technologiques et le pragmatisme parfois brutal affiché en interne concernant l'obsolescence programmée du travail humain."
-      ],
-      "author": "The Verge",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 7.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T22:44:41Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "pnews-953c8edeb72d",
-      "title": "La plateforme de prêt décentralisé Save ferme ses portes après un piratage",
-      "summary": "Frappé par une faille de sécurité d'un montant de 10 000 dollars, le protocole Solana met un terme à cinq années d'activité.",
-      "paragraphs": [
-        "Le protocole de prêt Save, basé sur la blockchain Solana, a acté la cessation définitive de ses activités suite à une brèche de sécurité ayant entraîné le vol de fonds sur trois de ses pools de liquidités.",
-        "Bien que le préjudice financier direct s'avère limité, les responsables ont invoqué des risques de sécurité accrus liés aux technologies émergentes et une pression réglementaire accrue pour justifier l'arrêt complet de la plateforme.",
-        "Cette fermeture illustre la fragilité structurelle de certains services de finance décentralisée face aux risques de piratage sophistiqués."
-      ],
-      "author": "Cointelegraph by Nate Kostar",
-      "sourceName": "Cointelegraph",
-      "sourceShort": "CT",
-      "sourceColor": "#B8860B",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T21:59:45Z",
-      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png"
-    },
-    {
-      "id": "pnews-d93ab8ba10c8",
-      "title": "Alerte critique : urgence sur les failles zéro-day de PaperCut",
-      "summary": "L'éditeur a publié des correctifs de sécurité d'urgence pour colmater sept vulnérabilités touchant ses serveurs. Plusieurs failles sont activement exploitées par des attaquants.",
-      "paragraphs": [
-        "PaperCut a émis des mises à jour de sécurité critiques pour ses solutions de gestion d'impression NG et MF. Le correctif adresse un total de sept vulnérabilités, dont certaines font déjà l'objet d'exploitations actives sous forme d'attaques zero-day ciblant directement les serveurs exposés sur Internet.",
-        "La criticité de ces failles réside dans la possibilité pour des acteurs malveillants de compromettre à distance des environnements d'entreprise sans nécessiter d'authentification préalable. Les équipes de sécurité recommandent une application immédiate des correctifs pour éviter tout risque d'intrusion ou de compromission de réseau.",
-        "Cet épisode souligne une nouvelle fois la vulnérabilité des logiciels utilitaires d'entreprise face aux vagues d'attaques automatisées, accentuant la pression sur les administrateurs système pour maintenir un niveau de veille et de mise à jour irréprochable."
-      ],
-      "author": "Bill Toulas",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T20:36:45Z",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/29/papercut.jpg"
-    },
-    {
-      "id": "pnews-397c394d7d41",
-      "title": "Cyberattaque du cadastre français : 35 millions de propriétaires menacés",
-      "summary": "Un pirate revendique le vol de millions d'enregistrements fonciers, exposant une vaste base de données personnelles.",
-      "paragraphs": [
-        "La base de données du cadastre français fait l'objet d'une fuite massive après une cyberattaque d'envergure, selon les révélations d'un site spécialisé dans l'alerte aux compromissions.",
-        "Le pirate à l'origine de l'opération affirme avoir dérobé près de 81 millions d'enregistrements, dont environ 35 millions d'identifiants directement associés à des personnes physiques.",
-        "Cette violation soulève de graves interrogations quant à la robustesse de la protection des données administratives des citoyens français face aux vagues répétées de piratage des services publics."
-      ],
-      "author": "Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T21:13:55Z",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/apres-la-cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-selon-un-site-specialise_8349053.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/pPJxZjfWoXLH0DJr8pTbYeOQR94/0x204:3921x2409/432x243/filters:format(jpg)/2026/12/29/6b3420f3d7ba7762363066.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2026-12-31-morning",
+      "date": "2026-12-31",
+      "slot": "morning",
+      "slotLabel": "Édition du Matin",
+      "generatedAt": "2026-12-31T14:49:32Z",
+      "generatedAtParis": "31/12/2026 15:49",
+      "headline": "Édition du Matin : Les défis géopolitiques, technologiques et économiques de ce 31 décembre 2026",
+      "highlights": [
+        "Tensions accrues à Cuba après les frappes américaines et libération du dissident Manuel Cuesta.",
+        "Transition post-quantique et cyberattaques : Google et Anthropic en première ligne.",
+        "Ralentissement de l'économie chinoise et contraintes budgétaires majeures en Europe et en France."
+      ],
+      "articles": [
+        {
+          "id": "pnews-c6effd7a310e",
+          "title": "Meta : le gouffre énergétique de son super-centre de données en Louisiane",
+          "summary": "Le projet pharaonique d'intelligence artificielle de Meta en Louisiane, estimé à 27 milliards de dollars, soulève des inquiétudes majeures en matière de consommation électrique et d'impact environnemental.",
+          "paragraphs": [
+            "Au début de l'année, le nouveau data center d'intelligence artificielle de Meta dans les zones rurales de la Louisiane a suscité de vives polémiques en raison de ses besoins énergétiques colossaux. Il était prévu qu'il consomme à lui seul jusqu'à trois fois plus d'électricité par an que la ville de New Orleans toute entière.",
+            "Face à cette demande fulgurante, le fournisseur d'électricité local Entergy avait initialement prévu la construction de trois nouvelles centrales au gaz pour alimenter ce projet technologique évalué à 27 milliards de dollars.",
+            "Cette situation illustre la crise énergétique latente provoquée par l'essor exponentiel de l'IA générative, obligeant les géants technologiques à repenser leurs partenariats énergétiques tout en négociant avec les régulateurs locaux."
+          ],
+          "author": "Justine Calma",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T12:00:00Z",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-f198a53ac9f7",
+          "title": "Kimi 3.2 Flash : la course aux modèles de langage légers s'accélère",
+          "summary": "L'écosystème de l'intelligence artificielle accueille un nouveau modèle hautement optimisé, ciblant les performances et l'efficacité opérationnelle à grande échelle.",
+          "paragraphs": [
+            "Le paysage des grands modèles de langage (LLM) continue d'évoluer à un rythme effréné avec l'émergence de architectures taillées pour l'efficacité, à l'image du nouveau Kimi 3.2 Flash et ses 332 milliards de paramètres.",
+            "Ces itérations visent à concrétiser les gains de productivité pour les entreprises tout en réduisant drastiquement le coût par requête, un enjeu crucial pour la monétisation des services d'IA.",
+            "Les experts soulignent la compétition féroce que se livrent les acteurs technologiques pour proposer des solutions à la fois ultra-rapides et capables de rivaliser avec les mastodontes du secteur."
+          ],
+          "author": "jamesblonde",
+          "sourceName": "Hacker News",
+          "sourceShort": "HN",
+          "sourceColor": "#E05A2B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 7.8,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T13:13:51Z",
+          "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+          "imageUrl": ""
+        },
+        {
+          "id": "pnews-b36737dd348e",
+          "title": "La croissance de la Chine ralentit à 4,6 % en 2026 sous le poids d'une demande atone",
+          "summary": "Pékin confirme une décélération de son économie, contrainte de s'appuyer massivement sur ses exportations face à la faiblesse de la consommation intérieure.",
+          "paragraphs": [
+            "Le président chinois Xi Jinping a annoncé que la croissance économique du pays devrait s'établir autour de 4,6 % pour l'année 2026. Un chiffre qui, bien que conforme aux objectifs officiels de Pékin, marque un net ralentissement par rapport aux décennies précédentes.",
+            "Cette baisse de régime est principalement imputable à une demande intérieure atone, les consommateurs locaux faisant preuve de prudence face aux incertitudes économiques et immobilières persistantes.",
+            "Pour maintenir son activité, la deuxième économie mondiale se voit ainsi contrainte de miser de manière accrue sur ses exportations, ce qui ravive les tensions commerciales avec ses partenaires occidentaux."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T13:11:12Z",
+          "url": "https://www.bfmtv.com/economie/international/freinee-par-une-demande-interieure-atone-la-croissance-de-la-chine-ralentit-a-4-6-en-2026-et-depend-davantage-des-exportations_AV-202612310338.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qmMqXqjz6cJywrmhp-3ZfGYnthQ=/0x6:2032x1149/800x0/images/Xi-Jinping-2409151.jpg"
+        },
+        {
+          "id": "pnews-c5e6a33f62db",
+          "title": "États-Unis : Donald Trump signe une loi interdisant l'importation de véhicules chinois",
+          "summary": "Washington durcit le ton en promulguant un texte interdisant pour au moins quinze ans la vente de voitures en provenance de plusieurs pays, dont la Chine.",
+          "paragraphs": [
+            "Le projet de loi, adopté par le Congrès le 17 décembre à la suite d'un scandale impliquant le secteur des semi-conducteurs, est entré en vigueur sous la houlette de Donald Trump.",
+            "Cette législation radicale vise à bloquer l'importation et la commercialisation de véhicules issus de nations ciblées, avec un accent particulier sur la Chine, pour une durée minimale de quinze ans.",
+            "Cette décision s'inscrit dans la continuité des politiques de protectionnisme industriel amorcées ces dernières années pour sanctuariser le marché automobile et technologique américain."
+          ],
+          "author": "Rédaction Le Monde Économie",
+          "sourceName": "Le Monde Économie",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.6,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T14:37:45Z",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/31/0/0/4000/2000/644/322/60/0/6f140c9_ftp-1-huj5v3mkc1ip-afp-e3pn9g3.jpg"
+        },
+        {
+          "id": "pnews-6e37c2f95d5e",
+          "title": "Cuba face aux tensions avec Washington après les récentes frappes américaines",
+          "summary": "Le président cubain Miguel Díaz-Canel affiche sa fermeté tandis que la population locale redoute une nouvelle escalade et ses répercussions économiques.",
+          "paragraphs": [
+            "Quelques jours après les frappes menées par les États-Unis sur l'île, le climat reste extrêmement tendu à La Havane. Le président Miguel Díaz-Canel a affirmé avec force que Cuba ne s'agenouillerait pas devant l'impérialisme américain.",
+            "Sur le terrain, les habitants subissent de plein fouet l'angoisse d'un isolement accru et de pénuries aggravées par ces démonstrations de force géopolitique.",
+            "Cette situation provoque également de vives réactions au sein de la diaspora, notamment à Miami, où les avis divergent entre satisfaction face à la pression exercée sur le régime et craintes pour l'avenir de leurs proches restés sur place."
+          ],
+          "author": "FRANCE24",
+          "sourceName": "France 24",
+          "sourceShort": "F24",
+          "sourceColor": "#0086C9",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.7,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T14:41:24Z",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-cuba-apr%C3%A8s-les-frappes-les-inqui%C3%A9tudes-des-habitants",
+          "imageUrl": "https://s.france24.com/media/display/7fa130a8-0526-11f2-b311-c96e65c7c051/w:1024/p:16x9/FR-20261231-150418-150615-CS.jpg"
+        },
+        {
+          "id": "pnews-a00a694b94ab",
+          "title": "Guerre en Ukraine : un enfant tué à Kharkiv malgré la trêve du Nouvel An",
+          "summary": "Alors qu'un cessez-le-feu de 48 heures était entré en vigueur, des frappes de drones russes ont touché Kharkiv, provoquant de nouvelles accusations mutuelles.",
+          "paragraphs": [
+            "La trêve de quarante-deux heures négociée sous l'égide des États-Unis pour les fêtes de fin d'année a été assombrie par la mort d'un enfant à Kharkiv, victime de frappes de drones attribuées aux forces russes.",
+            "De son côté, Moscou a fermement rejeté la responsabilité de cette rupture, accusant Kiev d'avoir violé le cessez-le-feu à plusieurs centaines de reprises par des tirs d'artillerie et des attaques de drones.",
+            "Cet incident tragique souligne la fragilité extrême des accords de paix temporaires et la persistance des hostilités sur le terrain malgré les efforts diplomatiques en cours."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.9,
+          "isBreaking": true,
+          "publishedAt": "2026-12-31T14:16:20Z",
+          "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/31/768/0/4953/2476/644/322/60/0/b3bdddb_ftp-1-ows3msihxawd-afp-e3qa79e.jpg"
+        },
+        {
+          "id": "pnews-39dfc994ffb1",
+          "title": "France : Emmanuel Macron face au départ de Sabrina Roubache et à la fin de son quinquennat",
+          "summary": "Alors que le chef de l'État prépare ses derniers vœux aux Français, la démission surprise d'une proche conseillère relance les spéculations sur un remaniement.",
+          "paragraphs": [
+            "À l'heure de prononcer ses vœux traditionnels, Emmanuel Macron doit gérer une transition politique délicate marquée par le départ surprise de Sabrina Roubache, figure fidèle de son premier cercle.",
+            "Cette démission intervenue en pleine période de rumeurs de remaniement vient percuter la volonté présidentielle de livrer un bilan ordonné de son action à l'approche de la campagne de 2027.",
+            "Les observateurs y voient un signal de l'accélération du calendrier politique, la majorité se préparant à une rude bataille pour la succession à l'élection présidentielle."
+          ],
+          "author": "Rédaction Franceinfo Politique",
+          "sourceName": "Franceinfo Politique",
+          "sourceShort": "FIP",
+          "sourceColor": "#B45309",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T14:19:44Z",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron-des-premiers-adieux-a-l-heure-des-derniers-v-ux_8351453.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/ezejc_wWyx_ksTWr0eSJVmqoQBs/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b3664201421b410458156.png"
+        },
+        {
+          "id": "pnews-48601c4038ef",
+          "title": "Santé publique en France : deux nouvelles maladies rares intégrées au dépistage néonatal en…",
+          "summary": "À compter de septembre 2027, le dépistage systématique à la naissance s'enrichira de tests pour le déficit en biotinidase et la galactosémie.",
+          "paragraphs": [
+            "Le dispositif français de dépistage néonatal s'apprête à franchir une nouvelle étape majeure dans la prise en charge précoce des pathologies graves.",
+            "À partir du 1er septembre 2027, la liste des maladies recherchées chez les nouveau-nés passera à 18 affections, grâce à l'inclusion officielle du déficit en biotinidase et de la galactosémie.",
+            "Cette mesure vise à garantir une détection et une prise en charge médicale immédiate, améliorant ainsi considérablement le pronostic de santé pour les enfants concernés."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 7.9,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T13:24:23Z",
+          "url": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/RbY2badPd_4vFe2lxApgEwZEwJc/0x555:5329x3553/432x243/filters:format(jpg)/2026/12/31/6b3652d525652319529441.jpg"
+        },
+        {
+          "id": "pnews-b0f0f1532c1e",
+          "title": "Sécurité numérique : Google déploie la protection post-quantique sur Android",
+          "summary": "Pour parer aux menaces informatiques futures liées à l'informatique quantique, Google met à niveau la pile réseau d'Android avec une cryptographie hybride.",
+          "paragraphs": [
+            "Conscient de la menace à long terme que feront peser les ordinateurs quantiques sur les chiffrements actuels, Google a annoncé l'intégration de protections post-quantiques sur les appareils sous Android 12 et versions ultérieures.",
+            "Le géant de Mountain View déploie le mécanisme d'échange de clés hybride X25519MLKEM768, combinant la cryptographie classique X25519 et le standard ML-KEM-768 recommandé par le NIST.",
+            "Cette mise à niveau majeure du protocole TLS 1.3 garantit que les données des utilisateurs mobiles restent protégées contre de futures attaques de type « stocker maintenant, déchiffrer plus tard »."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.4,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T08:34:19Z",
+          "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg"
+        },
+        {
+          "id": "pnews-e18599940cbb",
+          "title": "Cyberattaques : Anthropic cible à son tour par une offensive similaire à celle visant Google",
+          "summary": "La société d'intelligence artificielle Anthropic a réussi à repousser une tentative de cyberintrusion visant ses infrastructures sensibles.",
+          "paragraphs": [
+            "L'entreprise spécialisée en intelligence artificielle Anthropic a été la cible d'une tentative de cyberattaque de grande envergure, présentant de fortes similitudes avec l'incident récemment divulgué par Google concernant le vol de code de Gemini.",
+            "Selon des sources proches du dossier, les équipes de sécurité de l'entreprise ont détecté et bloqué les intrusions avant qu'elles ne puissent causer des dommages matériels ou compromettre des données propriétaires.",
+            "Aucune fuite de code source ou d'informations relatives aux clients n'a été constatée, confirmant la résilience accrue des acteurs majeurs de l'IA face aux menaces étatiques et criminelles."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2026-12-31T08:51:31Z",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-evening",
       "date": "2026-12-31",
