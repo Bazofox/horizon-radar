@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T23:55:00Z",
-  "updatedAtParis": "31/12/2026 00:55",
+  "generatedAt": "2026-12-31T01:15:46Z",
+  "updatedAtParis": "31/12/2026 02:15",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -10,25 +10,67 @@
   },
   "articles": [
     {
-      "id": "pnews-a27f4b4d71f0",
-      "title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS",
-      "summary": "Saisi à un niveau record, le Conseil constitutionnel a validé l'essentiel des textes financiers pour 2027, tout en censurant onze mesures, dont la « taxe lapin ».",
+      "id": "pnews-22494c23da08",
+      "title": "La NSA confirme des vulnérabilités critiques dans les chiffrements actuels",
+      "summary": "L'agence américaine met en garde contre les progrès de l'IA qui menacent les protocoles cryptographiques standards comme l'ECC et Diffie-Hellman.",
       "paragraphs": [
-        "Le Conseil constitutionnel s'est prononcé sur les projets de loi de finances (PLF) et de financement de la Sécurité sociale (PLFSS) pour 2027, au terme d'un examen marqué par un nombre record de onze saisines après l'adoption des textes via le 49.3.",
-        "Si l'architecture générale et les mesures les plus controversées, telles que le durcissement de la fiscalité sur les indemnités de licenciement, ont été validées par les Sages, plusieurs dispositions ont en revanche été retoquées.",
-        "Parmi les censures notables figure la fameuse « taxe lapin », qui prévoyait de sanctionner financièrement les patients pour les rendez-vous médicaux non honorés. Les textes pourront ainsi être promulgués avant la fin de l'année."
+        "La National Security Agency (NSA) a émis une alerte majeure concernant plusieurs algorithmes cryptographiques largement déployés à travers le monde, notamment l'utilisation des courbes elliptiques (ECC), l'algorithme DSA et le protocole d'échange de clés Diffie-Hellman.",
+        "Cette mise en garde fait suite à des avancées mathématiques majeures réalisées par des laboratoires de recherche en intelligence artificielle, démontrant la faisabilité d'attaques par rétro-ingénierie algorithmique à court terme.",
+        "Ces vulnérabilités menacent la sécurité des communications web, des connexions distantes sécurisées et des logiciels d'infrastructure, accélérant l'urgence de la transition vers la cryptographie post-quantique."
       ],
-      "author": "Rédaction Le Monde",
-      "sourceName": "Le Monde",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
+      "author": "Ionut Ilascu / BleepingComputer",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
       "score": 9.2,
       "isBreaking": true,
-      "publishedAt": "2026-12-30T18:20:48Z",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/17/979/0/8000/4000/644/322/60/0/16edb47_upload-1-5x4pcwvtdmej-jmug261216008.jpg"
+      "publishedAt": "2026-12-30T22:47:28Z",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/30/WeakCrypto01.jpg"
+    },
+    {
+      "id": "pnews-175ad6e9483c",
+      "title": "Protection des mineurs : un juge rejette le recours des géants de la tech",
+      "summary": "Google, Meta et TikTok échouent à bloquer la loi californienne visant à limiter les risques d'addiction aux réseaux sociaux chez les moins de 16 ans.",
+      "paragraphs": [
+        "Un juge fédéral américain a rejeté la requête en référé déposée par plusieurs mastodontes du numérique, dont Google, Meta et TikTok, qui cherchaient à suspendre l'application d'une loi stricte en Californie.",
+        "Cette législation impose des restrictions inédites sur la conception des algorithmes de recommandation et la monétisation des flux pour les utilisateurs âgés de moins de 16 ans, afin de lutter contre l'addiction numérique.",
+        "Cette décision constitue un tournant juridique majeur dans la régulation des plateformes aux États-Unis, ouvrant la voie à d'autres initiatives similaires au niveau fédéral."
+      ],
+      "author": "Rédaction CNBC World",
+      "sourceName": "CNBC World",
+      "sourceShort": "CNB",
+      "sourceColor": "#1B5E9E",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.1,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T00:40:17Z",
+      "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108476687-1793279712869-108476687-1793220441401-gettyimages-2286485901-ALPHABET_EARNS.jpg?v=1793279719&w=1920&h=1080"
+    },
+    {
+      "id": "pnews-64abe42cc1cb",
+      "title": "Californie : la célèbre parade du Rose Parade annulée à cause des intempéries",
+      "summary": "C'est la première fois en 137 ans d'histoire que ce défilé traditionnel du Nouvel An est reporté en raison de conditions météorologiques extrêmes.",
+      "paragraphs": [
+        "Les intempéries incessantes qui frappent actuellement la côte ouest américaine ont eu raison de l'une des traditions les plus ancrées du Nouvel An aux États-Unis.",
+        "Pour la toute première fois depuis sa création il y a 137 ans, la célèbre parade du Rose Parade, connue pour ses chars richement décorés de fleurs fraîches, a dû être officiellement reportée.",
+        "Les autorités locales ont privilégié la sécurité des millions de spectateurs et des participants face aux risques d'inondations et de vents violents qui persistent dans la région."
+      ],
+      "author": "Rédaction BBC World",
+      "sourceName": "BBC World",
+      "sourceShort": "BBC",
+      "sourceColor": "#991B1B",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T01:09:09Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
       "id": "pnews-4718f886baba",
@@ -71,6 +113,48 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg"
     },
     {
+      "id": "pnews-16436847cea3",
+      "title": "Antonio Guterres salue le travail de la Finul avant de quitter l'ONU",
+      "summary": "Le secrétaire général sortant a également exigé la libération immédiate des employés onusiens détenus par les Houthis au Yémen.",
+      "paragraphs": [
+        "À la veille de l'achèvement officiel du mandat de la Force intérimaire des Nations unies au Liban (Finul), le secrétaire général sortant Antonio Guterres a tenu à saluer le rôle crucial de la mission pour la stabilité régionale.",
+        "Profitant de ses derniers jours à la tête de l'organisation internationale, il a également adressé un avertissement ferme aux rebelles houthis au Yémen.",
+        "Il a ainsi exigé la libération sans conditions de l'ensemble des collaborateurs des Nations unies arbitrairement détenus dans les zones sous contrôle rebelle."
+      ],
+      "author": "FRANCE 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.0,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T23:38:21Z",
+      "url": "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
+      "imageUrl": "https://s.france24.com/media/display/bc779e40-04a9-11f2-aea7-595a5dbdf734/w:1024/p:16x9/2026-12-29T153227Z-475364196-RC2RHPAUCB2X-RTRMADP-3-CUBA-CRISIS-USA-UN.jpg"
+    },
+    {
+      "id": "pnews-a55525d07ebb",
+      "title": "Guerre en Ukraine : entrée en vigueur de la trêve de fin d'année",
+      "summary": "Une trêve de 48 heures négociée entre Moscou et Kiev a débuté, bien que précédée par des bombardements intenses de part et d'autre.",
+      "paragraphs": [
+        "Une trêve du Nouvel An entre les forces russes et ukrainiennes est entrée en vigueur, devant s'étendre jusqu'au soir du 1er janvier afin de marquer une pause dans les hostilités de fin d'année.",
+        "Les heures précédant le cessez-le-feu ont toutefois été le théâtre d'intenses frappes aériennes et d'artillerie, témoignant de la fragilité de cet accord temporaire de désescalade.",
+        "Les autorités des deux pays ont d'ores et déjà prévenu qu'elles exerceraient leur droit de réplique immédiate en cas de non-respect de la trêve par le camp adverse."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T22:19:08Z",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/1YHUYhNeTuPSohhl92YFlJh3vvM/0x572:5499x3666/432x243/filters:format(jpg)/2026/12/30/6b3582201aa61033711710.jpg"
+    },
+    {
       "id": "pnews-c93cb1d9a537",
       "title": "Trump signe une loi interdisant les paris sur la guerre et la mort aux États-Unis",
       "summary": "La législation américaine serre la vis sur les marchés de prédiction en ligne après des polémiques liées à des parieurs avertis.",
@@ -89,6 +173,27 @@
       "publishedAt": "2026-12-30T22:11:27Z",
       "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report",
       "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg"
+    },
+    {
+      "id": "pnews-3ce7a25722ce",
+      "title": "Entrée en vigueur de la loi anti-fraude sur les allocations chômage",
+      "summary": "Le texte adopté en juin dernier interdit désormais formellement le cumul de revenus illicites avec les prestations sociales.",
+      "paragraphs": [
+        "La nouvelle législation visant à renforcer la lutte contre la fraude aux prestations sociales est entrée en application, modifiant les règles d'attribution du chômage.",
+        "Désormais, les demandeurs d'emploi qui perçoivent des revenus issus d'activités illicites s'exposent à une réduction directe et proportionnelle du montant de leurs allocations.",
+        "Cette mesure entend durcir les contrôles croisés entre les services fiscaux, judiciaires et les organismes sociaux pour préserver l'intégrité du système d'indemnisation."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 6.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T22:36:51Z",
+      "url": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/Xsjji1gXYM8akon7QNQC0P0ypzM/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/30/6b3587596a83a962283460.jpg"
     },
     {
       "id": "pnews-5f26196d9248",
@@ -131,6 +236,69 @@
       "imageUrl": "https://s.france24.com/media/display/54544074-0491-11f2-920c-dda51d11c6f2/w:1024/p:16x9/FR-20261230-210323-210823-CS.jpg"
     },
     {
+      "id": "pnews-35f4699413d2",
+      "title": "Démission de Sabrina Roubache, ministre déléguée à l'Apprentissage",
+      "summary": "L'entourage d'Emmanuel Macron a confirmé le départ du gouvernement de la ministre déléguée, effectif dès jeudi.",
+      "paragraphs": [
+        "La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission au président de la République Emmanuel Macron, selon une information confirmée par l'exécutif.",
+        "Ce départ ministériel, dont l'efficacité administrative est fixée à jeudi, intervient dans un contexte de réajustements politiques au sein de l'équipe gouvernementale.",
+        "Aucun nom n'a pour l'instant été officiellement communiqué pour lui succéder à ce poste clé de la formation professionnelle et de l'insertion des jeunes."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T21:52:46Z",
+      "url": "https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/Hmy65C1Gbuk5Y6HqqWqETDuaOy0/0x260:5000x3072/432x243/filters:format(jpg)/2026/12/30/6b357d12163ee312808084.jpg"
+    },
+    {
+      "id": "pnews-a27f4b4d71f0",
+      "title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS",
+      "summary": "Saisi à un niveau record, le Conseil constitutionnel a validé l'essentiel des textes financiers pour 2027, tout en censurant onze mesures, dont la « taxe lapin ».",
+      "paragraphs": [
+        "Le Conseil constitutionnel s'est prononcé sur les projets de loi de finances (PLF) et de financement de la Sécurité sociale (PLFSS) pour 2027, au terme d'un examen marqué par un nombre record de onze saisines après l'adoption des textes via le 49.3.",
+        "Si l'architecture générale et les mesures les plus controversées, telles que le durcissement de la fiscalité sur les indemnités de licenciement, ont été validées par les Sages, plusieurs dispositions ont en revanche été retoquées.",
+        "Parmi les censures notables figure la fameuse « taxe lapin », qui prévoyait de sanctionner financièrement les patients pour les rendez-vous médicaux non honorés. Les textes pourront ainsi être promulgués avant la fin de l'année."
+      ],
+      "author": "Rédaction Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-30T18:20:48Z",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/17/979/0/8000/4000/644/322/60/0/16edb47_upload-1-5x4pcwvtdmej-jmug261216008.jpg"
+    },
+    {
+      "id": "pnews-08580c36d495",
+      "title": "Niger : exode massif de la minorité Mahamid avant l'échéance d'expulsion",
+      "summary": "Des dizaines de milliers de membres de cette communauté arabe fuient le pays face à la répression de la junte militaire.",
+      "paragraphs": [
+        "À l'approche de la date limite fixée au 31 décembre par les autorités militaires du Niger, un flux massif de réfugiés Mahamid a été enregistré aux frontières du pays.",
+        "Accusée sans fondement avéré par la junte au pouvoir de collusion avec les groupes jihadistes actifs dans la région, cette minorité arabe subit des persécutions et des expulsions violentes.",
+        "Cette crise humanitaire aggrave l'instabilité régionale, alors que les points de passage frontaliers se ferment progressivement sous le contrôle strict de l'armée."
+      ],
+      "author": "Kalidou SY",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T21:20:23Z",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
+      "imageUrl": "https://s.france24.com/media/display/192adddc-0496-11f2-ba84-59ec80bf33d0/w:1024/p:16x9/capture-ed304c3b-1.png"
+    },
+    {
       "id": "pnews-2d29e2d323d7",
       "title": "Fin de litige entre LVMH et l'héritier d'Hermès Nicolas Puech après une médiation",
       "summary": "Un accord amiable met un terme au bras de fer judiciaire opposant Nicolas Puech au groupe de luxe LVMH et à Bernard Arnault.",
@@ -149,6 +317,27 @@
       "publishedAt": "2026-12-30T19:50:51Z",
       "url": "https://www.bfmtv.com/economie/entreprises/l-heritier-d-hermes-s-estimait-depossede-de-14-milliards-d-euros-d-actions-lvmh-et-nicolas-puech-ont-conclu-un-accord-mettant-fin-a-leur-litige_AD-202612300504.html",
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4x3kZMlLR-IyvrHQtE4EZ177kQw=/0x40:768x472/800x0/images/Le-numero-un-mondial-du-luxe-LVMH-tient-jeudi-son-assemblee-generale-dans-un-contexte-delicat-apres-avoir-ete-detrone-par-son-rival-Hermes-en-tant-que-premiere-capitalisation-boursiere-du-CAC-40-2067545.jpg"
+    },
+    {
+      "id": "pnews-2e1254ac9c0d",
+      "title": "Appellations fromagères : la France dénonce une offensive des États-Unis",
+      "summary": "Paris alerte l'Union européenne après la promulgation d'une loi américaine autorisant l'usage de noms protégés comme le Gruyère ou le Munster.",
+      "paragraphs": [
+        "La ministre française de l'Agriculture, Annie Genevard, a vivement dénoncé une « offensive claire » des autorités américaines suite à la promulgation d'une loi permettant d'utiliser librement des appellations traditionnelles.",
+        "Le texte, adopté le 23 décembre, autorise l'utilisation commerciale de dizaines de noms de fromages français et italiens, ainsi que de bières allemandes, sur les marchés extérieurs à l'Union européenne.",
+        "Face à cette menace pour le patrimoine gastronomique européen, Paris appelle à une mobilisation générale et concertée de l'ensemble des partenaires communautaires pour riposter sur le plan commercial."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-30T19:29:27Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/agriculture/bientot-du-munster-ou-du-gruyere-made-in-usa-la-ministre-de-l-agriculture-denonce-une-offensive-claire-des-etats-unis-sur-les-appellations-alimentaires_AD-202612300489.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/I94xG0Uf83eTNut1QEie2yJ6iRs=/0x40:768x472/800x0/images/La-ministre-de-l-Agriculture-Annie-Genevard-le-12-novembre-2026-a-Paris-2382872.jpg"
     },
     {
       "id": "pnews-3d080a0d7aaf",
@@ -1069,195 +1258,6 @@
       "publishedAt": "2026-12-29T18:15:46Z",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang",
       "imageUrl": "https://s.france24.com/media/display/a7dfa4ca-03b2-11f2-89e4-c96e65c7c051/w:1024/p:16x9/COUV-CIV-HAITI.jpg"
-    },
-    {
-      "id": "pnews-e3aa1bdefeca",
-      "title": "Grand banditisme : Joseph Menconi abattu par balles à Cannes",
-      "summary": "Figure marquante du milieu corse et ancien membre de la Brise de mer dans les années 1990, le sexagénaire a été assassiné dans les Alpes-Maritimes.",
-      "paragraphs": [
-        "L'ancien parrain et figure du grand banditisme insulaire Joseph Menconi a été assassiné à Cannes dans des circonstances encore floues. Agé d'une soixantaine d'années, il avait traversé plusieurs décennies de faits divers et d'affaires criminelles d'envergure.",
-        "Il incarnait la génération charnière du célèbre groupe criminel corse de la Brise de mer avant son éclatement en multiples factions rivales au tournant des années 2000, un héritage marqué par les règlements de comptes et les braquages spectaculaires.",
-        "Une enquête pour homicide en bande organisée a été ouverte par le parquet, confiant les investigations aux services spécialisés de la police judiciaire afin de déterminer les commanditaires de cet assassinat ciblé."
-      ],
-      "author": "Rédaction Le Monde",
-      "sourceName": "Le Monde",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T17:55:48Z",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/29/joseph-menconi-figure-du-grand-banditisme-en-corse-a-ete-abattu-a-cannes_6826289_3224.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/29/313/0/1518/759/644/322/60/0/c442d4b_upload-1-ey7qtozh3iuu-afp-20030308-app2003030842481-v1-highres-corseprisonevasionmenconi.jpg"
-    },
-    {
-      "id": "pnews-70359546a098",
-      "title": "Aides au logement : un arbitrage difficile en vue pour des milliers d'étudiants",
-      "summary": "Dès septembre 2027, les étudiants de plus de 20 ans devront choisir entre leurs APL et le maintien de l'avantage fiscal pour leurs parents.",
-      "paragraphs": [
-        "Une réforme fiscale et sociale applicable à la rentrée 2027 devrait impacter environ 80 000 étudiants issus de foyers fiscalement aisés. Ceux-ci seront placés devant un choix cornélien : conserver leurs aides personnalisées au logement ou permettre à leurs parents de continuer à bénéficier d'une déduction fiscale.",
-        "Cette mesure vise à rationaliser les dépenses publiques en évitant le cumul d'avantages pour les tranches de revenus intermédiaires et supérieures, tout en ciblant en priorité l'aide sociale vers les étudiants les plus précaires.",
-        "Les associations étudiantes montent déjà au créneau, craignant que cette complexité administrative n'incite de jeunes adultes à renoncer à leurs droits ou ne fragilise leur autonomie financière au quotidien."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T18:04:07Z",
-      "url": "https://www.bfmtv.com/economie/economie-social/ils-devront-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-environ-80-000-etudiants-pourraient-perdre-leurs-apl-a-la-rentree-2027_AD-202612290435.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Lj4kHni_8GuY7Lw4FC1F40pK3eA=/0x66:1280x786/800x0/images/Il-faut-desormais-fournir-de-nouveaux-documents-pour-beneficier-des-APL-1980650.jpg"
-    },
-    {
-      "id": "pnews-e65de5536a74",
-      "title": "Prolongation de l'interdiction de survol de Cuba après les frappes américaines",
-      "summary": "Au lendemain des frappes menées contre La Havane, Washington maintient ses restrictions sur l'espace aérien cubain, invoquant des risques sécuritaires majeurs.",
-      "paragraphs": [
-        "Les autorités aéronautiques américaines ont prolongé l'interdiction de survol de Cuba pour leurs compagnies aériennes, au lendemain des frappes ciblées menées par Washington contre La Havane. Cette décision fait suite à l'évaluation des risques liés aux opérations militaires en cours dans la région caribéenne.",
-        "Plusieurs autorités internationales de l'aviation civile recommandent également la plus grande prudence et invitent les transporteurs à contourner l'espace aérien de l'île. Parallèlement, la situation diplomatique s'envenime, le Conseil de sécurité de l'ONU s'apprêtant à se saisir d'urgence de la question pour tenter d'apaiser les tensions.",
-        "Cette escalade militaire suscite de vives réactions à travers le monde, notamment en Europe où l'Allemagne et la France appellent à la retenue et au strict respect du droit international, tout en mesurant la fragilité de leurs relations diplomatiques avec l'allié américain."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.5,
-      "isBreaking": true,
-      "publishedAt": "2026-12-29T15:15:53Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/transports/les-etats-unis-prolongent-l-interdiction-de-survol-de-cuba-pour-leurs-compagnies-aeriennes_AD-202612290339.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9lDUgANIshBn9nZZTgayU1EjspI=/0x211:2048x1363/800x0/images/American-Airlines-Cuba-2408027.jpg"
-    },
-    {
-      "id": "pnews-dcc3ddb04d1c",
-      "title": "Lycées : un décret sur les conseils de discipline inquiète les syndicats",
-      "summary": "Le transfert de compétences vers les directeurs académiques pour initier des procédures disciplinaires provoque une levée de boucliers enseignante.",
-      "paragraphs": [
-        "Un nouveau décret modifiant le cadre réglementaire des conseils de discipline dans l'enseignement secondaire suscite de vives tensions entre le ministère de l'Éducation et les organisations syndicales. Le texte accorde aux directeurs académiques la prérogative d'engager des sanctions à la place des chefs d'établissement.",
-        "Pour les syndicats, et notamment le SE-Unsa, cette centralisation excessive retire aux proviseurs leur autonomie locale et leur connaissance fine des contextes d'établissement, centralisant le pouvoir décisionnel au niveau ministériel.",
-        "Le gouvernement défend quant à lui une volonté d'uniformiser et d'accélérer les réponses face aux manquements graves constatés dans les enceintes scolaires, promettant un dialogue constant avec la communauté éducative."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T17:29:47Z",
-      "url": "https://www.franceinfo.fr/societe/education/le-decret-qui-modifie-le-cadre-des-conseils-de-discipline-au-lycee-donne-tout-pouvoir-aux-representants-du-ministere-denonce-un-syndicat-enseignant_8348876.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/4Nr8eidd4soHK0etnF9-WZlMSz8/0x369:3543x2362/432x243/filters:format(jpg)/2026/12/29/6b33ede989b12402476854.jpg"
-    },
-    {
-      "id": "pnews-e96c5628762d",
-      "title": "Brésil : la plateforme Brasil Bitcoin suspend ses activités après un piratage",
-      "summary": "L'échangeur crypto brésilien a été contraint de geler ses opérations à la suite d'un vol estimé à près de 6,7 millions de dollars, peu après une certification de réserves.",
-      "paragraphs": [
-        "La plateforme d'échange de cryptomonnaies Brasil Bitcoin a annoncé la suspension unilatérale de ses opérations après avoir subi une cyberattaque suspecte ayant entraîné le dérobement de fonds évalués à environ 6,7 millions de dollars.",
-        "Ce coup dur intervient à peine trois semaines après que l'entreprise a publié, sous contrainte judiciaire, son tout premier rapport de preuve de réserves afin de rassurer ses utilisateurs sur sa solvabilité financière.",
-        "Ce nouveau scandale sécuritaire dans l'écosystème crypto sud-américain illustre la persistance des risques systémiques liés à la garde des actifs numériques et renforce les pressions réglementaires sur les acteurs du secteur."
-      ],
-      "author": "Cointelegraph by Nate Kostar",
-      "sourceName": "Cointelegraph",
-      "sourceShort": "CT",
-      "sourceColor": "#B8860B",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T17:41:49Z",
-      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1918QN9JCZBJSME8TZ13T1/hi-ransomware-money-being-cashed-out-through-centralized-exchanges-how-to-stop-this-2.png"
-    },
-    {
-      "id": "pnews-248e80a20b90",
-      "title": "Google confirme le vol du code source des modèles Gemini 4",
-      "summary": "Un pirate informatique a exploité des identifiants dérobés à un employé lors des fêtes de Noël pour s'emparer du code des modèles Gemini 4 Hydrogen et Carbon.",
-      "paragraphs": [
-        "La firme de Mountain View a reconnu avoir subi une intrusion informatique majeure ciblant un environnement de test cloud isolé. L'attaque, survenue les 24 et 25 décembre, a permis au hacker d'exfiltrer des copies du code source des modèles d'intelligence artificielle Gemini 4 Hydrogen et Carbon.",
-        "D'après les premiers éléments divulgués par l'entreprise, l'attaque a été rendue possible grâce à l'exploitation d'une faille de sécurité liée aux identifiants d'un employé, contournant ainsi les barrières de protection initiales de cet espace de développement spécifique.",
-        "Cet incident de cybersécurité relance les interrogations sur la robustesse des mesures de protection des actifs technologiques les plus sensibles des géants de la tech, à l'heure où les modèles de nouvelle génération constituent des enjeux industriels et géopolitiques colossaux."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T16:11:48Z",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE9QFtTmjKb5SuLFh7Q7spn_TsGsve0uD5MrPQfQNqhYyzHMxoQfCVGKJw8wm8v99RImL66TwSF2wvLsq1Ag4sKdQwO4bcC4SFz8GJ4tMxlDodX-K695o6XKPvcFXES97q6KGcY57tQoJigaKAplM8w9so7l4dr_-TWFweWD_hwA80S4m3mEbbUyUHdMq5/s1600/gemini-code.jpg"
-    },
-    {
-      "id": "pnews-739dd3f2351d",
-      "title": "Cyberattaques en série : le Wyoming déclare l'état d'urgence",
-      "summary": "Face à une vague d'intrusions informatiques ayant frappé les infrastructures gouvernementales ce mois-ci, les autorités locales ont pris des mesures d'exception.",
-      "paragraphs": [
-        "L'État américain du Wyoming a officiellement déclaré l'état d'urgence à la suite d'une série de cyberattaques d'envergure ayant ciblé de manière répétée ses systèmes administratifs et ses services publics au cours des dernières semaines.",
-        "Cette décision drastique permet au gouvernement local de mobiliser des ressources d'urgence et de faire appel à des compétences fédérales spécialisées pour auditer, nettoyer et renforcer la résilience de son infrastructure numérique menacée.",
-        "Cet incident met en lumière la vulnérabilité croissante des collectivités territoriales et des gouvernements locaux face aux groupes de pirates informatiques sophistiqués, posant un défi majeur de sécurité nationale aux États-Unis."
-      ],
-      "author": "Bill Toulas",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T16:32:43Z",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/29/wyoming.jpg"
-    },
-    {
-      "id": "pnews-83ed5b876430",
-      "title": "Frappes américaines sur Cuba : Washington justifie son action face aux tensions régionales",
-      "summary": "Des frappes américaines ont touché le port de La Havane, ordonnées par Donald Trump pour neutraliser des drones et armements menaçant les États-Unis. Un événement qui provoque de vives réactions diplomatiques et des manifestations mondiales.",
-      "paragraphs": [
-        "L'offensive menée par les États-Unis contre le port de La Havane marque un tournant brutal dans la politique extérieure américaine, recentrée sur la domination de son voisinage immédiat. Washington affirme avoir ciblé des équipements militaires représentant un danger direct pour sa sécurité nationale.",
-        "Cette action militaire a immédiatement suscité une onde de choc diplomatique. Alors que des rassemblements de protestation se multiplient de l'Europe à l'Amérique latine, le Conseil de sécurité de l'ONU se penche sur la crise, bien que l'ombre d'un veto américain plane sur ses décisions.",
-        "De son côté, le Kremlin a indiqué que le dialogue entre la Russie et les États-Unis se poursuivrait en dépit de cette escalade, illustrant la complexité des équilibres géopolitiques mondiaux nés de cette frappe inattendue."
-      ],
-      "author": "France 24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-29T13:08:15Z",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-une-vraie-menace-pour-les-%C3%A9tats-unis",
-      "imageUrl": "https://s.france24.com/media/display/3f3c0064-0379-11f2-a0df-dda51d11c6f2/w:1024/p:16x9/FR-20261229-110243-111034-CS.jpg"
-    },
-    {
-      "id": "pnews-7f944f5ff2eb",
-      "title": "La NASA dévoile une image spectaculaire de la pouponnière d'étoiles Orion A",
-      "summary": "Capturée par les observatoires spatiaux Chandra et XMM-Newton, la nébuleuse révèle l'activité intense de ses jeunes étoiles.",
-      "paragraphs": [
-        "L'agence spatiale américaine a publié un cliché haute résolution du nuage interstellaire Orion A, combinant les observations en rayons X du télescope Chandra et de l'Agence spatiale européenne.",
-        "Cette région de gaz et de poussières constitue un laboratoire naturel idéal pour étudier la formation stellaire et l'impact des vents puissants émis par les étoiles naissantes.",
-        "Ces données précieuses permettent aux astrophysiciens d'affiner leurs modèles sur la genèse des systèmes stellaires au sein de notre galaxie."
-      ],
-      "author": "HQ Web Team",
-      "sourceName": "NASA Breaking News",
-      "sourceShort": "NAS",
-      "sourceColor": "#1D4ED8",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T15:23:02Z",
-      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048"
     }
   ],
   "briefings": [
