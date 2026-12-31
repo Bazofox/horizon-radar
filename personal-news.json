@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T01:15:46Z",
-  "updatedAtParis": "31/12/2026 02:15",
+  "generatedAt": "2026-12-31T12:56:12Z",
+  "updatedAtParis": "31/12/2026 13:56",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,174 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-fea2c35370b9",
+      "title": "Tensions au Moyen-Orient : l'Iran se dit « prêt » face aux menaces de Donald Trump",
+      "summary": "Le chef de la diplomatie iranienne a affirmé que son pays était en état d'alerte maximale, alors que des informations font état de discussions à Washington sur de nouvelles frappes.",
+      "paragraphs": [
+        "Les tensions géopolitiques s'intensifient brusquement en cette fin d'année 2026. L'Iran a averti qu'il était « locked and loaded » (prêt à riposter) après des informations de presse, relayées notamment par le New York Times et Axios, affirmant que le président américain Donald Trump envisageait de nouvelles frappes d'envergure lors d'une réunion stratégique.",
+        "Cette escalade verbale a immédiatement provoqué des remous sur les marchés énergétiques, avec un bond de plus de 6 % des cours du pétrole brut. Téhéran met en garde contre toute tentative d'agression militaire, tandis que les diplomaties occidentales appellent à la retenue pour éviter un embrasement régional.",
+        "La situation demeure extrêmement volatile alors que les canaux de discussion traditionnels peinent à renouer le fil du dialogue. Les observateurs internationaux redoutent une détérioration rapide de la sécurité dans le Golfe au cours des prochaines semaines."
+      ],
+      "author": "BBC World / France 24",
+      "sourceName": "BBC World",
+      "sourceShort": "BBC",
+      "sourceColor": "#991B1B",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-31T12:33:17Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "pnews-6207ff96b4f6",
+      "title": "Cybermenace en France : Parcoursup inaccessible et revendication de vol de données",
+      "summary": "Le site institutionnel Parcoursup fait l'objet d'une interruption, tandis qu'un groupe de cybercriminels revendique l'exfiltration de données sensibles suite à l'attaque de l'Assemblée nationale.",
+      "paragraphs": [
+        "La série de cyberattaques qui frappe les institutions françaises se poursuit en cette fin d'année. Le site de Parcoursup est actuellement indisponible, provoquant l'inquiétude des lycéens et des familles à l'approche des procédures d'orientation. En parallèle, un groupe de pirates informatiques a revendiqué le vol de données hautement sensibles.",
+        "Des investigations menées conjointement ont permis d'identifier des identifiants d'administrateurs et des clés d'authentification dérobés, touchant plusieurs dizaines de gestionnaires de plateformes publiques. Cette situation s'inscrit dans un contexte de menaces persistantes qui poussent les autorités à durcir les mesures de protection des portails étatiques.",
+        "Face à cette recrudescence, le gouvernement privilégie la transparence tout en ordonnant des fermetures préventives d'infrastructures numériques pour endiguer la propagation des intrusions et sécuriser les réseaux critiques de la République."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T11:57:48Z",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/Pve9QbQ8KrTEpQDY3cAnfPBLQJI/1036x0:4000x1666/432x243/filters:format(jpg)/2026/12/31/6b36430c657dc767912144.jpg"
+    },
+    {
+      "id": "pnews-422d8bf0627e",
+      "title": "Niger : la communauté arabe Mahamid sommée de quitter le territoire",
+      "summary": "Le régime militaire au pouvoir au Niger a fixé au 31 décembre l'ultimatum d'expulsion de la communauté Mahamid, accusée de collusion avec les groupes jihadistes.",
+      "paragraphs": [
+        "La situation humanitaire et sécuritaire au Sahel franchit un nouveau cap critique. La communauté arabe Mahamid avait jusqu'à ce 31 décembre pour quitter le territoire nigérien, conformément à l'injonction prononcée par les autorités militaires en place.",
+        "Le pouvoir en place justifie cette décision drastique par des accusations de soutien présumé aux réseaux jihadistes qui ensanglantent la région. Cette mesure d'éloignement forcé soulève de profondes inquiétudes auprès des organisations internationales quant au respect des droits fondamentaux et aux risques d'exacerbation des tensions intercommunautaires.",
+        "Alors que l'ultimatum arrive à expiration, la région fait face à une reconfiguration géopolitique et sécuritaire majeure, marquée par le repli des influences occidentales et la mise en œuvre de politiques intérieures intransigeantes par les juntes sahéliennes."
+      ],
+      "author": "FRANCE 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.8,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T12:10:00Z",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-niger-les-mahamid-somm%C3%A9s-de-quitter-le-pays-avant-le-31-d%C3%A9cembre",
+      "imageUrl": "https://s.france24.com/media/display/4ebacd48-0510-11f2-a8e2-59ec80bf33d0/w:1024/p:16x9/Couv-NIGER-Les-Mahamid.jpg"
+    },
+    {
+      "id": "pnews-580440cfad0c",
+      "title": "Intempéries : la tempête Éric perturbe gravement les transports en France",
+      "summary": "Le passage de la tempête Éric entraîne de lourdes perturbations sur le réseau ferroviaire dans l'Ouest et le Nord-Ouest, avec des limitations de vitesse et des annulations de TER.",
+      "paragraphs": [
+        "Les conditions météorologiques se dégradent brutalement sur le territoire français. Annoncée par les services de prévision, la tempête Éric engendre dès ce vendredi des perturbations d'envergure sur les axes de transport routier et ferroviaire dans plusieurs régions.",
+        "La SNCF a annoncé des mesures de précaution drastiques, incluant des limitations de vitesse pour les rames TGV et des interruptions ciblées de lignes TER en Bretagne, en Normandie et dans les Pays-de-la-Loire. Ces dispositions visent à garantir la sécurité des voyageurs face aux rafales de vent violentes et aux risques de chutes d'arbres sur les voies.",
+        "Les usagers sont invités à reporter leurs déplacements non essentiels et à consulter régulièrement l'état du trafic en temps réel avant de se rendre en gare, alors que l'alerte météo demeure active sur une large façade ouest."
+      ],
+      "author": "BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T12:15:47Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/transports/vitesse-des-tgv-limitee-ter-interrompus-en-bretagne-normandie-et-pays-de-la-loire-les-transports-seront-perturbes-dans-plusieurs-regions-ce-vendredi-en-raison-de-la-tempete-eric_AD-202612310322.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/XbGVgKX97dTLIlV3AzcNv2jgLt4=/0x106:2048x1258/800x0/images/Des-trains-TER-dans-la-Loire-2369350.jpg"
+    },
+    {
+      "id": "pnews-a5cad237f25e",
+      "title": "Sécurité numérique : le portail des impôts fermé jusqu'au 4 janvier",
+      "summary": "Face à la recrudescence des cyberattaques visant l'État, l'administration fiscale maintient son site internet fermé à titre préventif jusqu'au début du mois de janvier.",
+      "paragraphs": [
+        "Dans la lignée des mesures d'urgence annoncées par l'exécutif pour sanctuariser le cyberespace français, le site officiel des impôts restera inaccessible au grand public jusqu'au 4 janvier inclus. Cette décision de fermeture préventive intervient en réponse directe à une vague d'attaques informatiques d'une intensité inédite.",
+        "Le gouvernement assume pleinement ces coupures temporaires, qualifiées de nécessaires pour parer aux intrusions et protéger l'intégrité des fichiers fiscaux des citoyens. Les autorités rappellent que ces interruptions concertées permettent d'éviter des compromissions de données bien plus dommageables à long terme.",
+        "Malgré la gêne occasionnée pour les usagers effectuant des démarches de fin d'année, la stratégie de défense active des opérateurs étatiques démontre la vulnérabilité accrue des services publics face à des cybercriminels de plus en plus sophistiqués et déterminés."
+      ],
+      "author": "Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T11:13:33Z",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/709/0/4252/2126/644/322/60/0/2caf4e9_upload-1-mr5y5uzifdma-maxbestof349231.jpg"
+    },
+    {
+      "id": "pnews-734c8aa3dd4a",
+      "title": "Hausse tarifaire : Google double les prix de son API Gemini Flash",
+      "summary": "Les développeurs utilisant les modèles Gemini Flash de Google devront faire face à une augmentation de 100 % de leurs coûts à compter du 1er janvier.",
+      "paragraphs": [
+        "C'est une mauvaise nouvelle financière pour l'écosystème des développeurs et des entreprises intégrant l'intelligence artificielle générative. Google a officialisé le doublement des tarifs de ses API pour les modèles Gemini 3.8 Flash et 3.6 Flash, applicables dès le premier jour de l'année 2027.",
+        "Concrètement, le coût des tokens en entrée passe de 0,75 $ à 1,50 $ par million, tandis que la sortie grimpe de 3,75 $ à 7,50 $ pour le même volume. Les services associés tels que la mise en cache, le traitement par lots et les modèles de synthèse vocale (TTS) subissent la même révision à la hausse.",
+        "Bien que cette modification tarifaire figurait de longue date dans les grilles prévisionnelles de l'entreprise, elle pèsera lourdement sur les budgets des structures qui reposent massivement sur ces infrastructures pour alimenter leurs agents conversationnels et applications métiers."
+      ],
+      "author": "Hacker News",
+      "sourceName": "Hacker News",
+      "sourceShort": "HN",
+      "sourceColor": "#E05A2B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T09:58:59Z",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "imageUrl": ""
+    },
+    {
+      "id": "pnews-e18599940cbb",
+      "title": "Cybersécurité : Anthropic ciblée par une cyberattaque similaire à celle visant Google",
+      "summary": "L'entreprise d'intelligence artificielle Anthropic a été la cible d'une tentative d'intrusion informatique, dans le sillage de l'attaque ayant touché Google.",
+      "paragraphs": [
+        "Le secteur stratégique de l'intelligence artificielle fait face à une recrudescence de menaces d'envergure. Après la compromission du code source de Google Gemini, c'est au tour d'Anthropic d'avoir été ciblée par une tentative d'attaque informatique sophistiquée, selon des sources proches du dossier.",
+        "Heureusement, les systèmes de défense de l'entreprise ont détecté et bloqué la manœuvre avant qu'aucun dommage matériel ne soit constaté. Aucun code source sensible ni donnée client n'ont été compromis, confirmant la robustesse des protocoles de sécurité mis en place par le géant de l'IA.",
+        "Cet incident met en lumière la pression croissante exercée par des acteurs malveillants sur les infrastructures des laboratoires d'IA les plus avancés de la planète, considérés comme des cibles de premier plan sur l'échiquier technologique mondial."
+      ],
+      "author": "The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.7,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T08:51:31Z",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg"
+    },
+    {
+      "id": "pnews-25f6a5942fc5",
+      "title": "Désinformation en ligne : une académie sri-lankaise de faux contenus ciblée",
+      "summary": "Des enquêtes révèlent l'existence d'une structure au Sri Lanka formant des centaines d'individus à inonder le Royaume-Uni de contenus haineux générés par IA.",
+      "paragraphs": [
+        "Le fléau de la désinformation industrielle franchit une nouvelle étape transnationale. Une investigation minutieuse a mis au jour les activités d'une pseudo-académie basée au Sri Lanka, spécialisée dans la formation de centaines de personnes à la production massive de contenus racistes et haineux générés par intelligence artificielle.",
+        "Ces campagnes ciblent prioritairement l'espace numérique britannique, cherchant à manipuler le débat public et à exacerber les fractures sociétales à grande échelle grâce à l'automatisation des publications sur les réseaux sociaux.",
+        "Cette affaire illustre la facilité avec laquelle des réseaux criminels ou opportunistes industrialisent la haine en ligne à moindres frais, posant un défi redoutable aux régulateurs des grandes plateformes et aux gouvernements occidentaux pour endiguer ces ingérences numériques."
+      ],
+      "author": "Hacker News",
+      "sourceName": "Hacker News",
+      "sourceShort": "HN",
+      "sourceColor": "#E05A2B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 7.4,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T09:16:33Z",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "imageUrl": ""
+    },
     {
       "id": "pnews-22494c23da08",
       "title": "La NSA confirme des vulnérabilités critiques dans les chiffrements actuels",
@@ -1090,174 +1258,6 @@
       "publishedAt": "2026-12-29T21:13:55Z",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/apres-la-cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-selon-un-site-specialise_8349053.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/pPJxZjfWoXLH0DJr8pTbYeOQR94/0x204:3921x2409/432x243/filters:format(jpg)/2026/12/29/6b3420f3d7ba7762363066.jpg"
-    },
-    {
-      "id": "pnews-9228559bb965",
-      "title": "Pour le PDG de XPeng, les robots humanoïdes surpasseront les voitures",
-      "summary": "Le constructeur automobile anticipe un basculement stratégique majeur : la division robotique pourrait générer plus de profits que la vente de véhicules d'ici trois à quatre ans.",
-      "paragraphs": [
-        "Dans une déclaration remarquée, le fondateur et PDG du constructeur automobile XPeng, Xiaopeng He, a affirmé que l'activité liée aux robots humanoïdes de l'entreprise pourrait dépasser les marges bénéficiaires de l'industrie automobile d'ici seulement trois ou quatre ans.",
-        "Cette projection illustre l'accélération des investissements technologiques asiatiques dans la robotique bipède intelligente, portée par les progrès fulgurants de l'intelligence artificielle générative et de la vision par ordinateur. Les constructeurs cherchent à diversifier leurs sources de revenus face à la saturation des marchés automobiles traditionnels.",
-        "Si la viabilité économique à grande échelle de ces robots reste à prouver, la convergence entre l'IA incarnée et la production industrielle de masse redéfinit les ambitions des géants technologiques mondiaux."
-      ],
-      "author": "Kate Park",
-      "sourceName": "TechCrunch AI",
-      "sourceShort": "TC",
-      "sourceColor": "#0A9E01",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T20:15:00Z",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
-    },
-    {
-      "id": "pnews-4f2788495c15",
-      "title": "Crise à Cuba : Washington affirme devant l'ONU refuser tout laxisme sécuritaire",
-      "summary": "Lors d'une réunion d'urgence du Conseil de sécurité, les États-Unis ont comparé la menace des drones cubains aux actions des Houthis.",
-      "paragraphs": [
-        "Le Conseil de sécurité des Nations unies s'est réuni en urgence pour débattre des récentes frappes menées par les forces américaines sur un chantier naval à La Havane. Le secrétaire général de l'ONU, António Guterres, a ouvert les débats en qualifiant l'intervention de violation du droit international.",
-        "En réponse, le représentant américain Mike Waltz a vigoureusement défendu l'action de son gouvernement, affirmant que les autorités cubaines constituaient des stocks de drones offensifs similaires à ceux utilisés par le groupe yéménite des Houthis en mer Rouge.",
-        "Cette escalade diplomatique suste de vives tensions géopolitiques, la Chine et la Russie condamnant fermement une frappe qu'elles jugent unilatérale et illégitime, tandis que la population locale et la diaspora cubano-américaine retiennent leur souffle face à l'incertitude."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T19:24:50Z",
-      "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-devant-l-onu-les-etats-unis-justifient-leur-attaque-en-affirmant-qu-ils-ne-laisseront-pas-l-ile-devenir-les-houthistes-des-caraibes_6826037_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/29/54/0/3273/1636/644/322/60/0/c2171ea_ftp-1-eic84mc5lej3-7382bc2bbac049a293fe406e4718d65d-1-50aa597d5eae4ab787db0b16d921253a.jpg"
-    },
-    {
-      "id": "pnews-1c7a4afe8138",
-      "title": "Cyberattaque sur Virtual Regatta : des données de joueurs dérobées",
-      "summary": "Le célèbre jeu vidéo de simulation de navigation a subi une intrusion entre dimanche et lundi. Des adresses e-mail, des pseudonymes et des pays d'origine ont été compromis.",
-      "paragraphs": [
-        "L'éditeur du jeu de simulation nautique Virtual Regatta a officialisé avoir été la cible d'une cyberattaque menée en début de semaine, entraînant l'exfiltration non autorisée de données personnelles appartenant à sa communauté de joueurs.",
-        "Parmi les informations compromises figurent les adresses électroniques, les pseudonymes ainsi que les indications de pays d'origine des utilisateurs. L'entreprise assure que les mots de passe et les données bancaires n'ont pas été touchés, tout en invitant sa communauté à la plus grande vigilance face aux risques de phishing.",
-        "Cet incident rappelle que le secteur du jeu vidéo, prisé pour ses bases de données de millions d'utilisateurs actifs, reste une cible privilégiée pour les cybercriminels cherchant à alimenter des campagnes de vol d'identités."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T20:30:33Z",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/ctT3v_L2mH3zJhe__JS7JwDFjhI/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/29/6b34172a2e961544274803.jpg"
-    },
-    {
-      "id": "pnews-1a8d9379ae0c",
-      "title": "Logement : Sébastien Lecornu souhaite une loi votée « avant l'hiver »",
-      "summary": "Face à l'impasse politique sur le texte de lutte contre la crise immobilière, le Premier ministre appelle à un sursaut pour placer le sujet au cœur de la campagne présidentielle.",
-      "paragraphs": [
-        "Alors qu'aucun compromis n'a pu être trouvé sur le projet de loi destiné à enrayer la crise profonde du logement en France, le Premier ministre Sébastien Lecornu a affiché sa volonté de voir le texte adopté avant la fin de l'hiver.",
-        "Le chef du gouvernement cherche à imposer cette thématique sociale et économique majeure au centre de l'agenda politique, alors que les difficultés d'accès au parc immobilier pèsent lourdement sur le pouvoir d'achat des ménages et la mobilité professionnelle.",
-        "Cette séquence s'annonce décisive pour l'exécutif, qui doit composer avec un Parlement fracturé pour réussir à faire voter des mesures concrètes avant l'ouverture des hostilités de la prochaine campagne présidentielle."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T20:23:30Z",
-      "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/-XnZxxY2rF9JYfrBdqcNAvm7n3k/0x486:9341x5740/432x243/filters:format(jpg)/2026/12/29/6b3413c2098d3742483032.jpg"
-    },
-    {
-      "id": "pnews-657c6c48e3c7",
-      "title": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
-      "summary": "Connu de la justice et considéré comme un cadre influent du milieu, Joseph Menconi a été assassiné au volant de sa voiture. Une enquête pour assassinat en bande organisée a été ouverte.",
-      "paragraphs": [
-        "Une figure historique du grand banditisme corse, Joseph Menconi, a été mortellement blessée par balles mardi à Cannes. L'attaque s'est produite en pleine rue alors qu'il se trouvait au volant de son véhicule, un règlement de comptes violent qui a également fait un blessé selon le parquet de Grasse.",
-        "L'homme traînait un passif judiciaire lourd, jalonné de condamnations et d'évasions spectaculaires qui avaient fait de lui l'un des noms les plus redoutés du milieu criminel insulaire et continental. Son assassinat relance la question des recompositions au sein du crime organisé.",
-        "La direction interdépartementale de la police nationale a été saisie de l'enquête pour déterminer les commanditaires et les exactes circonstances de ce guet-apens, qui illustre la persistance de la violence liée aux règlements de comptes en France."
-      ],
-      "author": "AFP",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T19:38:15Z",
-      "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
-      "imageUrl": "https://s.france24.com/media/display/281b682c-03c7-11f2-8ccd-b345180e84f4/w:1024/p:16x9/AFP-20030308-APP2003030842481-v1-HighRes-CorsePrisonEvasionMenconi-test.jpg"
-    },
-    {
-      "id": "pnews-5ad69a35157a",
-      "title": "L'économiste et anthropologue Paul Jorion est mort à l'âge de 80 ans",
-      "summary": "Connu pour avoir anticipé dès 2007 la crise financière mondiale, le penseur belge s'est éteint à Vannes. Il laisse derrière lui une œuvre critique majeure sur le capitalisme contemporain.",
-      "paragraphs": [
-        "L'anthropologue et économiste Paul Jorion est décédé mardi à Vannes à l'âge de 80 ans, des suites d'un cancer. Ancien trader et fin connaisseur des mécanismes de marché, il avait acquis une immense notoriété internationale pour avoir été l'un des très rares experts à prédire, dès 2007, l'effondrement du marché immobilier américain et la crise financière globale qui s'en est suivie.",
-        "Tout au long de sa carrière, Paul Jorion n'a cessé de pourfendre les dérives de la financiarisation de l'économie et de mettre en garde contre les risques systémiques liés à la spéculation débridée. Ses analyses incisives, mêlant sciences sociales et économie comportementale, ont marqué plusieurs générations de chercheurs et de citoyens.",
-        "Sa disparition marque la perte d'une voix singulière et critique du capitalisme moderne, qui n'avait de cesse d'interroger la responsabilité des acteurs économiques face aux impasses structurelles du système financier international."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T18:50:31Z",
-      "url": "https://www.bfmtv.com/economie/il-avait-ete-l-un-des-tres-rares-a-anticiper-la-crise-financiere-de-2008-l-anthropologue-et-economiste-paul-jorion-est-mort-a-l-age-de-80-ans_AD-202612290458.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6LSPBvfkx1NhnTTMAfqLuJWt3sA=/0x105:2048x1257/800x0/images/L-anthropologue-belge-Paul-Jorion-pose-devant-la-page-de-son-blog-a-son-domicile-de-Vannes-le-08-decembre-2010-photo-d-illustration-2408461.jpg"
-    },
-    {
-      "id": "pnews-5a1f05acc153",
-      "title": "Tarifs ferroviaires : la SNCF gèle Ouigo et limite la hausse des TGV Inoui en 2027",
-      "summary": "La direction de l'entreprise ferroviaire a annoncé le maintien des prix pour sa gamme low-cost et une progression modérée de 1,5 % en moyenne pour Inoui.",
-      "paragraphs": [
-        "À l'approche de la nouvelle année, la SNCF a dévoilé sa stratégie tarifaire pour 2027. Les voyageurs pourront compter sur un gel total des prix des billets pour les rames Ouigo, une mesure visant à préserver le pouvoir d'achat des usagers du train à bas coût.",
-        "En revanche, les billets de TGV Inoui subiront une augmentation moyenne de 1,5 %. Cette hausse, bien que contenue par rapport à l'inflation globale constatée ces derniers mois, suscite des réactions partagées parmi les associations de consommateurs.",
-        "Ces dernières continuent de pointer du doigt les effets pervers de la tarification dynamique, qui complexifie l'accès aux meilleurs tarifs pour les trajets de dernière minute ou durant les périodes de forte affluence."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T18:31:25Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/transports/les-billets-de-tgv-augmenteront-ils-en-2027-la-sncf-assure-qu-il-n-y-aura-pas-de-hausse-chez-ouigo-mais-prevoit-1-5-chez-inoui_AD-202612290453.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/XxCf7H4iVDtgnm0MSicsNdnJOc8=/0x104:2048x1256/800x0/images/Logo-de-la-SNCF-2352349.jpg"
-    },
-    {
-      "id": "pnews-1cbbeb32dce5",
-      "title": "Haïti : la Côte d'Ivoire déploie plus de 700 soldats pour la lutte anti-gang",
-      "summary": "Dans le cadre d'un engagement international renforcé, l'armée ivoirienne envoie un contingent d'envergure pour épauler la sécurité sur l'île.",
-      "paragraphs": [
-        "La Côte d'Ivoire s'apprête à mener sa plus importante opération militaire hors du continent africain en envoyant plus de 700 soldats en Haïti. Ce contingent participera aux efforts internationaux visant à neutraliser les emprises des gangs armés qui asphyxient le pays.",
-        "Cette initiative illustre la montée en puissance diplomatique et militaire d'Abidjan sur la scène multilatérale, répondant aux appels répétés de l'ONU pour stabiliser la situation sécuritaire et humanitaire haïtienne.",
-        "Le déploiement de ces forces spécialisées dans le maintien de l'ordre urbain doit se concrétiser dans les prochaines semaines, marquant un tournant dans la coopération Sud-Sud en matière de sécurité collective."
-      ],
-      "author": "FRANCE24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-29T18:15:46Z",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang",
-      "imageUrl": "https://s.france24.com/media/display/a7dfa4ca-03b2-11f2-89e4-c96e65c7c051/w:1024/p:16x9/COUV-CIV-HAITI.jpg"
     }
   ],
   "briefings": [
