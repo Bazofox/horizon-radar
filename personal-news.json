@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T20:59:01Z",
-  "updatedAtParis": "01/01/2027 21:59",
+  "generatedAt": "2027-01-01T23:59:10Z",
+  "updatedAtParis": "02/01/2027 00:59",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-febac1f16145",
+      "title": "Bombardements massifs des États-Unis et d'Israël en Iran pour « éradiquer » les Gardiens de…",
+      "summary": "Donald Trump a annoncé de vastes frappes militaires américaines en Iran, menées en coordination avec Israël, dans un contexte de tensions extrêmes au Proche-Orient.",
+      "paragraphs": [
+        "L'administration américaine a déclenché une série de bombardements d'une ampleur inédite contre des cibles iraniennes, qualifiée par Donald Trump d'opération destinée à « éradiquer » les Gardiens de la révolution. Israël a rapidement confirmé sa participation à cette action militaire conjointe, marquant une escalade majeure dans la région.",
+        "Face à l'imminence et à la violence de ces représailles, le Royaume-Uni a annoncé le retrait immédiat de son personnel diplomatique d'Iran par mesure de précaution. Londres a toutefois précisé que ses bases militaires n'avaient pas été utilisées pour mener ces frappes, cherchant à circonscrire l'implication britannique.",
+        "Cette offensive fait suite à des semaines de spéculations sur un durcissement de la posture américaine face au régime de Téhéran. Les répercussions géopolitiques et énergétiques de ces frappes massives menacent de déstabiliser durablement l'ensemble de la zone moyen-orientale en ce début d'année 2027."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.5,
+      "isBreaking": true,
+      "publishedAt": "2027-01-01T22:45:31Z",
+      "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html",
+      "imageUrl": "https://img.lemde.fr/2027/01/01/500/0/6000/3000/644/322/60/0/e61b6bf_ftp-1-jsytatsjtbpb-2027-01-01t234452z-1544281257-rc2zjpafx6sz-rtrmadp-3-iran-crisis-usa.JPG"
+    },
     {
       "id": "pnews-92f1faa7918e",
       "title": "Le Royaume-Uni retire son personnel diplomatique d'Iran",
@@ -29,6 +50,48 @@
       "publishedAt": "2027-01-01T20:33:00Z",
       "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
       "imageUrl": "https://img.lemde.fr/2027/01/01/171/0/6806/3403/644/322/60/0/1ebaa2b_ftp-1-ppsrqxvjnse4-8ab666035703497eb587195ec1c2e973-0-f08141e65d22490baba5de8d63fb0384.jpg"
+    },
+    {
+      "id": "pnews-2d453d7b6a08",
+      "title": "Tempête Eric : 550 000 foyers privés d'électricité et vigilance rouge dans le Sud-Ouest",
+      "summary": "La tempête Eric frappe durement l'Hexagone, provoquant d'importantes coupures de courant, des dégâts matériels et des blessés graves.",
+      "paragraphs": [
+        "La tempête Eric a balayé une large partie du territoire français, plaçant dix-sept départements en vigilance orange et la Gironde ainsi que les Landes en alerte rouge. Les vents violents et les intempéries ont d'ores et déjà privé près de 550 000 foyers d'électricité, mobilisant lourdement les équipes d'Enedis.",
+        "Le bilan humain fait état d'au moins deux blessés graves, dont un homme tombé d'un toit dans la Manche et une personne victime d'un accident routier provoqué par la chute d'un arbre. Le gouvernement a lancé un appel solennel à la plus grande prudence, alors que les risques d'avalanches s'accentuent sur le massif alpin.",
+        "Les transports et les infrastructures subissent de fortes perturbations, illustrant la vulnérabilité des réseaux face à ces phénomènes météorologiques extrêmes. Les autorités recommandent d'éviter tout déplacement non essentiel dans les zones les plus touchées."
+      ],
+      "author": "Rédaction Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.9,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T22:24:04Z",
+      "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
+      "imageUrl": "https://img.lemde.fr/2027/01/01/615/0/7438/3719/644/322/60/0/0036a82_ftp-1-iysp0w8a6crd-afp-e3t86cq.jpg"
+    },
+    {
+      "id": "pnews-51d23a277cd2",
+      "title": "Faille de sécurité majeure chez Plaud AI : des enregistrements privés exposés",
+      "summary": "La populaire marque d'appareils d'enregistrement vocal Plaud AI a subi une compromission de données exposant conversations et transcriptions.",
+      "paragraphs": [
+        "Les utilisateurs des enregistreurs vocaux Plaud AI font face à une violation majeure de leur vie privée après l'annonce d'un piratage informatique. Des hackers auraient réussi à accéder à des enregistrements audio complets, ainsi qu'aux transcriptions et résumés générés par intelligence artificielle.",
+        "Cet incident soulève de graves questions sur la sécurisation des données sensibles collectées par les outils d'assistance vocale autonomes. De nombreux professionnels qui utilisaient ces appareils pour des réunions confidentielles se retrouvent potentiellement exposés.",
+        "La firme n'a pas encore mesuré l'étendue exacte des exfiltrations de données, mais cet épisode ternit l'image de l'industrie de l'IA grand public en matière de protection de la vie privée, exigeant des audits de sécurité rigoureux."
+      ],
+      "author": "Sean Hollister",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.6,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T21:08:31Z",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "pnews-6ec2b967514d",
@@ -53,20 +116,20 @@
     },
     {
       "id": "pnews-84f66b5b656b",
-      "title": "Génération sans tabac : une loi historique entre en vigueur au Royaume-Uni",
-      "summary": "À compter de ce 1er janvier, les jeunes nés après 2008 ne pourront légalement plus jamais acheter de tabac sur le territoire britannique.",
+      "title": "Royaume-Uni : entrée en vigueur de la loi pionnière pour une génération sans tabac",
+      "summary": "Les Britanniques nés après 2008 ne pourront légalement plus jamais acheter de tabac, instaurant une mesure inédite en Europe.",
       "paragraphs": [
-        "C'est une mesure inédite en Europe : le Royaume-Uni met en application sa loi interdisant à vie l'achat de produits du tabac pour toute personne née à partir de 2008.",
-        "L'objectif affiché des autorités sanitaires est d'enrayer durablement l'addiction pour les futures générations et de réduire drastiquement le coût des maladies pulmonaires pour le système public de santé.",
-        "Cette législation pionnière est observée de très près par d'autres gouvernements européens, qui pourraient s'en inspirer pour accélérer la sortie du tabagisme de leurs populations."
+        "Une législation audacieuse et inédite sur le continent européen entre en vigueur au Royaume-Uni : l'interdiction définitive d'achat de tabac pour toute personne née à compter du 1er janvier 2008. L'âge légal reculera ainsi d'un an à chaque génération.",
+        "Voulue comme une mesure de santé publique radicale, cette loi vise à empêcher l'entrée dans le tabagisme des plus jeunes et à réduire à terme les coûts astronomiques supportés par le système de santé public (NHS). Les autorités espèrent ainsi éradiquer l'addiction pour les générations futures.",
+        "Cette initiative pionnière est scrutée de près par de nombreux gouvernements occidentaux qui envisagent de dupliquer ce modèle pour lutter contre les ravages du tabac, malgré les débats éthiques soulevés sur les libertés individuelles."
       ],
       "author": "FRANCE 24",
       "sourceName": "France 24",
       "sourceShort": "F24",
       "sourceColor": "#0086C9",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.9,
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.3,
       "isBreaking": false,
       "publishedAt": "2027-01-01T20:15:15Z",
       "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
@@ -115,27 +178,6 @@
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/epM1WTr_P1ASbCkGV9_5EUI3s4s=/0x34:768x466/800x0/images/Meta-sanctionne-en-France-a-hauteur-de-275-millions-d-euros-2402021.jpg"
     },
     {
-      "id": "pnews-62432869e79b",
-      "title": "Records historiques pour les exportations sud-coréennes grâce à l'IA",
-      "summary": "Portées par l'essor des champions technologiques, les exportations de la Corée du Sud ont atteint 141 milliards de dollars.",
-      "paragraphs": [
-        "L'économie sud-coréenne confirme sa position de superpuissance technologique en enregistrant une performance historique en décembre. Ses exportations ont plus que doublé en un an pour s'établir à 141 milliards de dollars.",
-        "Selon les données communiquées par le ministère du Commerce, cette dynamique spectaculaire est directement tirée par la demande mondiale pour les puces et les solutions liées à l'intelligence artificielle.",
-        "Grâce à cette croissance exponentielle, la Corée du Sud pourrait rapidement prétendre au rang de quatrième exportateur mondial, redéfinissant les équilibres économiques en Asie et sur la scène internationale."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.8,
-      "isBreaking": false,
-      "publishedAt": "2027-01-01T18:31:38Z",
-      "url": "https://www.bfmtv.com/economie/international/elles-ont-plus-que-double-en-un-an-pour-atteindre-141-milliards-de-dollars-portees-par-les-champions-de-l-ia-les-exportations-de-la-coree-du-sud-ont-signe-un-nouveau-record-en-decembre_AD-202701010320.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9K6E6rujxG04cMjxmHw-RhbnGmo=/49x2:1201x650/800x0/images/-160448.jpg"
-    },
-    {
       "id": "pnews-e1cdb0fd4de7",
       "title": "Kiev célèbre un Nouvel Entre gravité et résistance ukrainienne",
       "summary": "Entre bombardements russes et couvre-feu, les habitants de la capitale ukrainienne ont partagé un réveillon marqué par la résilience.",
@@ -155,6 +197,48 @@
       "publishedAt": "2027-01-01T19:00:13Z",
       "url": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html",
       "imageUrl": "https://img.lemde.fr/2027/01/01/1090/0/6239/3119/644/322/60/0/22513bb_upload-1-hqk4g94jixss-sitararajh-lemonde-45.jpg"
+    },
+    {
+      "id": "pnews-62432869e79b",
+      "title": "Les exportations de la Corée du Sud doublent à 141 milliards de dollars grâce au boom de l'IA",
+      "summary": "Portées par la demande mondiale en puces et technologies avancées, les exportations sud-coréennes ont atteint un niveau historique en décembre.",
+      "paragraphs": [
+        "La Corée du Sud consolide sa position de superpuissance technologique avec un nouveau record historique de ses exportations, qui ont atteint 141 milliards de dollars en l'espace d'un an. Cette croissance fulgurante est directement impulsée par la suprématie des industriels du pays dans le secteur de l'intelligence artificielle.",
+        "Selon le ministère du Commerce, ces performances exceptionnelles pourraient propulser la Corée du Sud au rang de quatrième exportateur mondial. Les fondeurs et fabricants de semi-conducteurs locaux captent une part gigantesque de la demande mondiale en matériel de calcul haute performance.",
+        "Cette dynamique économique confirme le rôle central des infrastructures matérielles dans la transition technologique actuelle, tirant vers le haut la balance commerciale du pays malgré un contexte macroéconomique mondial incertain."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.4,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T18:31:38Z",
+      "url": "https://www.bfmtv.com/economie/international/elles-ont-plus-que-double-en-un-an-pour-atteindre-141-milliards-de-dollars-portees-par-les-champions-de-l-ia-les-exportations-de-la-coree-du-sud-ont-signe-un-nouveau-record-en-decembre_AD-202701010320.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9K6E6rujxG04cMjxmHw-RhbnGmo=/49x2:1201x650/800x0/images/-160448.jpg"
+    },
+    {
+      "id": "pnews-c7a61ac74cd8",
+      "title": "Nuit de la Saint-Sylvestre en France : 821 véhicules brûlés et 552 interpellations recensés",
+      "summary": "Le ministère de l'Intérieur dresse un bilan contrasté du réveillon, marqué par une baisse des incendies de voitures mais une hausse des interpellations.",
+      "paragraphs": [
+        "Le ministère de l'Intérieur a communiqué le bilan sécuritaire de la nuit du Nouvel An, faisant état de 821 véhicules incendiés à travers l'Hexagone. Ce chiffre, bien qu'élevé, traduit une diminution notable par rapport aux 1 173 actes de vandalisme recensés l'année précédente.",
+        "En revanche, l'action des forces de l'ordre s'est intensifiée avec 552 interpellations menées au cours de la nuit. Le bilan fait également état de 50 agents des forces de l'ordre blessés lors de heurts ou d'interventions, soulignant la persistance de tensions dans certains quartiers.",
+        "Ces chiffres marquent un temps fort sécuritaire de ce début d'année, mobilisant l'ensemble des préfectures pour endiguer les traditionnels débordements de fin d'année et protéger les services de secours."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T18:26:53Z",
+      "url": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/r51z_OXv4lYdmki5t4_musGxIYE/0x0:8256x4644/432x243/filters:format(jpg)/2027/01/01/6b37f0ae235cc508304744.jpg"
     },
     {
       "id": "pnews-33084fe34cf5",
@@ -221,20 +305,20 @@
     },
     {
       "id": "pnews-5df0a736b342",
-      "title": "Faillite prononcée pour Hengda Real Estate, principale filiale d'Evergrande",
-      "summary": "La justice chinoise acte la faillite du géant de l'immobilier, dont les passifs dépassent largement les actifs restants.",
+      "title": "La principale filiale immobilière d'Evergrande déclarée en faillite par la justice chinoise",
+      "summary": "Hengda Real Estate Group, bras armé du géant Evergrande, ne peut plus honorer ses dettes en raison de passifs abyssaux.",
       "paragraphs": [
-        "C'est un nouveau chapitre dans la descente aux enfers de l'empire immobilier chinois Evergrande : sa principale filiale a été déclarée officiellement en faillite par les tribunaux.",
-        "Les autorités judiciaires ont acté que les actifs d'Hengda étaient désormais totalement insuffisants pour couvrir l'ensemble des dettes accumulées par le groupe.",
-        "Cette décision judiciaire confirme l'impasse financière persistante du secteur de la pierre en Chine et son impact persistant sur la confiance des investisseurs."
+        "La chute du géant de l'immobilier chinois Evergrande franchit un nouveau cap judiciaire avec la mise en faillite officielle de sa principale filiale, Hengda Real Estate Group. La justice a acté l'incapacité totale de l'entreprise à régler ses créances.",
+        "Le tribunal a souligné que les actifs restants de la société sont désormais totalement insuffisants pour couvrir la montagne de passifs accumulés. Cette décision entérine l'effondrement définitif d'un empire qui a symbolisé la surchauffe et la crise endémique du secteur immobilier en Chine.",
+        "Les répercussions de cette liquidation judiciaire continuent de peser sur la confiance des investisseurs et sur la stabilité financière globale du marché chinois, malgré les efforts de Pékin pour contenir le risque systémique."
       ],
-      "author": "BFM Business",
+      "author": "Rédaction BFM Business",
       "sourceName": "BFM Business",
       "sourceShort": "BFM",
       "sourceColor": "#1E4D8C",
       "pillar": "economie",
       "pillarLabel": "Économie & Marchés",
-      "score": 7.6,
+      "score": 8.2,
       "isBreaking": false,
       "publishedAt": "2027-01-01T16:37:15Z",
       "url": "https://www.bfmtv.com/economie/entreprises/une-nouvelle-etape-dans-la-chute-d-evergrande-incapable-de-regler-ses-dettes-la-principale-filiale-du-groupe-immobilier-chinois-declaree-en-faillite-par-la-justice_AD-202701010285.html",
@@ -325,27 +409,6 @@
       "imageUrl": "https://s.france24.com/media/display/35173d64-05e6-11f2-90a0-595a5dbdf734/w:1024/p:16x9/FR-20270101-141320-141455-CS.jpg"
     },
     {
-      "id": "pnews-c6fd94d5401c",
-      "title": "Entrée en vigueur des nouvelles lois sur la tech et l'IA en 2027",
-      "summary": "De nombreuses juridictions appliquent de nouvelles règles strictes pour limiter les risques liés aux réseaux sociaux et aux modèles d'IA.",
-      "paragraphs": [
-        "Le paysage numérique mondial entame l'année 2027 sous le signe d'une régulation accrue. De nouvelles législations entrent en vigueur dans plusieurs États pour encadrer plus sévèrement l'usage de l'intelligence artificielle et des plateformes sociales.",
-        "Parmi les mesures phares figurent l'interdiction des fils d'actualité algorithmiques pour les mineurs, des exigences renforcées de transparence pour les concepteurs de modèles frontières, ainsi que des restrictions sur les deepfakes non divulgués.",
-        "Ces dispositions visent à endiguer la crise de la santé mentale en ligne et à maîtriser la hausse des coûts énergétiques colossaux induits par les infrastructures de calcul intensif."
-      ],
-      "author": "Hayden Field",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.4,
-      "isBreaking": false,
-      "publishedAt": "2027-01-01T13:00:00Z",
-      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "id": "pnews-2c1080bc799b",
       "title": "L'Union européenne met fin à ses importations de gaz naturel liquéfié russe",
       "summary": "Un nouveau cap est franchi dans le plan RePowerEU avec l'arrêt effectif des livraisons de GNL russe au 1er janvier 2027.",
@@ -365,6 +428,27 @@
       "publishedAt": "2027-01-01T13:04:54Z",
       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/WiOg1pwSOF9ayMLnV2X1_v97iZE/0x285:5489x3373/432x243/filters:format(jpg)/2027/01/01/6b37a360a6edd543081136.jpg"
+    },
+    {
+      "id": "pnews-c6fd94d5401c",
+      "title": "Nouvelles régulations technologiques : l'IA et les réseaux sociaux sous haute surveillance e…",
+      "summary": "Plusieurs États appliquent de nouvelles lois strictes encadrant les deepfakes, les flux algorithmiques pour mineurs et la transparence des modèles d'IA.",
+      "paragraphs": [
+        "Le paysage numérique mondial entame l'année 2027 sous le signe d'un durcissement réglementaire sans précédent. De nombreuses juridictions voient entrer en vigueur des lois inédites visant à limiter les risques psychologiques liés aux réseaux sociaux et à encadrer l'essor fulgurant de l'intelligence artificielle.",
+        "Parmi les mesures phares figurent l'interdiction des flux algorithmiques addictifs pour les mineurs, des exigences de transparence accrues pour les entreprises éditrices de modèles d'IA frontières, ainsi que des sanctions sévères contre les deepfakes non divulgués.",
+        "Ces textes traduisent une volonté politique affirmée de reprendre le contrôle face aux géants technologiques, en imposant des garde-fous stricts pour protéger les utilisateurs contre la désinformation et la manipulation algorithmique."
+      ],
+      "author": "Hayden Field",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.1,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T13:00:00Z",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "pnews-b5654b80e921",
@@ -452,12 +536,12 @@
     },
     {
       "id": "pnews-0897eed15c39",
-      "title": "Anthropic admet avoir partagé des titres de chats Claude avec Sift",
-      "summary": "L'entreprise d'IA a reconnu une transmission non intentionnelle de données de conversations et de projets pendant plus de deux ans.",
+      "title": "Anthropic admet avoir transmis les titres de conversations Claude à une tierce partie pendan…",
+      "summary": "L'entreprise d'IA a reconnu avoir envoyé involontairement des données de projets et des titres de chats à une plateforme de prévention des fraudes.",
       "paragraphs": [
-        "Nouvelle secousse pour la gouvernance des données dans l'intelligence artificielle générative. Anthropic a publiquement admis avoir transmis par inadvertance des titres de chats, de projets et d'artefacts à la plateforme de prévention des fraudes Sift.",
-        "Cette fuite involontaire s'est prolongée pendant plus de deux ans à l'insu des utilisateurs. L'entreprise a concédé que son prestataire n'avait aucun besoin légitime de traiter l'ensemble de ces informations sensibles.",
-        "Cet incident relance les débats sur la stricte confidentialité des échanges menés avec les assistants conversationnels, obligeant les acteurs du secteur à renforcer d'urgence leurs audits de conformité et de sécurité."
+        "Anthropic se retrouve au cœur d'une polémique après avoir avoué avoir transmis, de manière involontaire, des titres de conversations, de projets et d'artefacts à la société Sift pendant plus de deux ans. Cette faille organisationnelle a été révélée peu de temps après des modifications apportées à l'application Claude Desktop.",
+        "La firme a reconnu que le prestataire n'avait aucun besoin légitime de traiter ces informations sensibles, jetant un trouble sur la rigueur de sa gouvernance des données. Les utilisateurs professionnels voient ainsi leurs habitudes de travail et leurs thématiques de recherche exposées hors de l'écosystème sécurisé d'Anthropic.",
+        "Cette bévue s'ajoute à une série de révélations sur les fuites de données dans la tech, forçant les entreprises du secteur à revoir d'urgence leurs intégrations logicielles tierces et leurs politiques de confidentialité."
       ],
       "author": "Rédaction The Hacker News",
       "sourceName": "The Hacker News",
@@ -473,12 +557,12 @@
     },
     {
       "id": "pnews-8b38d9f6c310",
-      "title": "CISA ordonne aux agences fédérales de corriger d'urgence une faille critique",
-      "summary": "La vulnérabilité baptisée Halo2Shell fait l'objet d'exploitations actives, contraignant Washington à imposer un correctif immédiat.",
+      "title": "CISA : urgence pour les agences fédérales américaines de patcher la faille critique Halo2Shell",
+      "summary": "L'agence de cybersécurité américaine exige le colmatage immédiat d'une vulnérabilité activement exploitée sur la plateforme HaloPSA.",
       "paragraphs": [
-        "L'agence américaine de cybersécurité (CISA) a émis une directive impérative enjoignant les agences fédérales de patcher sans délai une faille de sécurité critique identifiée dans la plateforme HaloPSA.",
-        "Référencée sous l'identifiant CVE-2026-160777 et surnommée « Halo2Shell », cette vulnérabilité affiche un score CVSS particulièrement élevé de 9,3 et est activement ciblée par des groupes de pirates informatiques.",
-        "Cette alerte souligne la persistance des menaces ciblant les logiciels de gestion informatique d'entreprise, nécessitant une réactivité maximale des équipes de sécurité pour éviter des compromissions en cascade."
+        "La Cybersecurity and Infrastructure Security Agency (CISA) a émis une directive impérative enjoignant les agences fédérales à corriger une faille critique référencée CVE-2026-160777, baptisée Halo2Shell. Affichant un score CVSS de 9.3, cette vulnérabilité fait déjà l'objet d'exploitations actives par des cybercriminels.",
+        "La brèche touche la plateforme HaloPSA, largement déployée dans les infrastructures critiques et administratives. Les équipes de sécurité disposent d'un délai très restreint pour appliquer les correctifs de sécurité fournis par l'éditeur afin d'éviter toute compromission en cascade.",
+        "Cette alerte rappelle la rapidité avec laquelle les groupes de pirates informatiques s'emparent des nouvelles failles logicielles pour pénétrer les réseaux institutionnels dès les premiers jours de l'année."
       ],
       "author": "Rédaction The Hacker News",
       "sourceName": "The Hacker News",
@@ -486,7 +570,7 @@
       "sourceColor": "#4338CA",
       "pillar": "sciences-cyber",
       "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.3,
+      "score": 8.5,
       "isBreaking": false,
       "publishedAt": "2027-01-01T05:47:13Z",
       "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
@@ -1184,93 +1268,235 @@
       "publishedAt": "2026-12-31T11:57:48Z",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/Pve9QbQ8KrTEpQDY3cAnfPBLQJI/1036x0:4000x1666/432x243/filters:format(jpg)/2026/12/31/6b36430c657dc767912144.jpg"
-    },
-    {
-      "id": "pnews-422d8bf0627e",
-      "title": "Niger : la communauté arabe Mahamid sommée de quitter le territoire",
-      "summary": "Le régime militaire au pouvoir au Niger a fixé au 31 décembre l'ultimatum d'expulsion de la communauté Mahamid, accusée de collusion avec les groupes jihadistes.",
-      "paragraphs": [
-        "La situation humanitaire et sécuritaire au Sahel franchit un nouveau cap critique. La communauté arabe Mahamid avait jusqu'à ce 31 décembre pour quitter le territoire nigérien, conformément à l'injonction prononcée par les autorités militaires en place.",
-        "Le pouvoir en place justifie cette décision drastique par des accusations de soutien présumé aux réseaux jihadistes qui ensanglantent la région. Cette mesure d'éloignement forcé soulève de profondes inquiétudes auprès des organisations internationales quant au respect des droits fondamentaux et aux risques d'exacerbation des tensions intercommunautaires.",
-        "Alors que l'ultimatum arrive à expiration, la région fait face à une reconfiguration géopolitique et sécuritaire majeure, marquée par le repli des influences occidentales et la mise en œuvre de politiques intérieures intransigeantes par les juntes sahéliennes."
-      ],
-      "author": "FRANCE 24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T12:10:00Z",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-niger-les-mahamid-somm%C3%A9s-de-quitter-le-pays-avant-le-31-d%C3%A9cembre",
-      "imageUrl": "https://s.france24.com/media/display/4ebacd48-0510-11f2-a8e2-59ec80bf33d0/w:1024/p:16x9/Couv-NIGER-Les-Mahamid.jpg"
-    },
-    {
-      "id": "pnews-c6effd7a310e",
-      "title": "L'énergie de l'IA : les projets pharaoniques de centres de données en question",
-      "summary": "Aux États-Unis, la consommation électrique colossale des infrastructures d'intelligence artificielle bouscule les réseaux locaux.",
-      "paragraphs": [
-        "Le développement exponentiel des centres de données dédiés à l'intelligence artificielle pose des défis énergétiques colossaux aux fournisseurs d'électricité locaux.",
-        "Certains projets d'envergure, prévus pour consommer l'équivalent de plusieurs agglomérations urbaines, nécessitent la construction rapide de nouvelles centrales à gaz pour combler les besoins.",
-        "Ce dilemme entre la transition bas carbone et la boulimie énergétique des géants technologiques alimente de vives tensions réglementaires et environnementales."
-      ],
-      "author": "Justine Calma",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T12:00:00Z",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "pnews-580440cfad0c",
-      "title": "Intempéries : la tempête Éric perturbe gravement les transports en France",
-      "summary": "Le passage de la tempête Éric entraîne de lourdes perturbations sur le réseau ferroviaire dans l'Ouest et le Nord-Ouest, avec des limitations de vitesse et des annulations de TER.",
-      "paragraphs": [
-        "Les conditions météorologiques se dégradent brutalement sur le territoire français. Annoncée par les services de prévision, la tempête Éric engendre dès ce vendredi des perturbations d'envergure sur les axes de transport routier et ferroviaire dans plusieurs régions.",
-        "La SNCF a annoncé des mesures de précaution drastiques, incluant des limitations de vitesse pour les rames TGV et des interruptions ciblées de lignes TER en Bretagne, en Normandie et dans les Pays-de-la-Loire. Ces dispositions visent à garantir la sécurité des voyageurs face aux rafales de vent violentes et aux risques de chutes d'arbres sur les voies.",
-        "Les usagers sont invités à reporter leurs déplacements non essentiels et à consulter régulièrement l'état du trafic en temps réel avant de se rendre en gare, alors que l'alerte météo demeure active sur une large façade ouest."
-      ],
-      "author": "BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T12:15:47Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/transports/vitesse-des-tgv-limitee-ter-interrompus-en-bretagne-normandie-et-pays-de-la-loire-les-transports-seront-perturbes-dans-plusieurs-regions-ce-vendredi-en-raison-de-la-tempete-eric_AD-202612310322.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/XbGVgKX97dTLIlV3AzcNv2jgLt4=/0x106:2048x1258/800x0/images/Des-trains-TER-dans-la-Loire-2369350.jpg"
-    },
-    {
-      "id": "pnews-a5cad237f25e",
-      "title": "Sécurité numérique : le portail des impôts fermé jusqu'au 4 janvier",
-      "summary": "Face à la recrudescence des cyberattaques visant l'État, l'administration fiscale maintient son site internet fermé à titre préventif jusqu'au début du mois de janvier.",
-      "paragraphs": [
-        "Dans la lignée des mesures d'urgence annoncées par l'exécutif pour sanctuariser le cyberespace français, le site officiel des impôts restera inaccessible au grand public jusqu'au 4 janvier inclus. Cette décision de fermeture préventive intervient en réponse directe à une vague d'attaques informatiques d'une intensité inédite.",
-        "Le gouvernement assume pleinement ces coupures temporaires, qualifiées de nécessaires pour parer aux intrusions et protéger l'intégrité des fichiers fiscaux des citoyens. Les autorités rappellent que ces interruptions concertées permettent d'éviter des compromissions de données bien plus dommageables à long terme.",
-        "Malgré la gêne occasionnée pour les usagers effectuant des démarches de fin d'année, la stratégie de défense active des opérateurs étatiques démontre la vulnérabilité accrue des services publics face à des cybercriminels de plus en plus sophistiqués et déterminés."
-      ],
-      "author": "Le Monde Économie",
-      "sourceName": "Le Monde Économie",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T11:13:33Z",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/31/709/0/4252/2126/644/322/60/0/2caf4e9_upload-1-mr5y5uzifdma-maxbestof349231.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2027-01-02-evening",
+      "date": "2027-01-02",
+      "slot": "evening",
+      "slotLabel": "Bilan du Soir",
+      "generatedAt": "2027-01-01T23:59:10Z",
+      "generatedAtParis": "02/01/2027 00:59",
+      "headline": "Frappes massives des États-Unis en Iran, tempête Eric sur la France et vagues de failles informatiques",
+      "highlights": [
+        "Offensive américaine d'envergure en Iran et rappel du personnel diplomatique britannique",
+        "Tempête Eric : plus d'un demi-million de foyers privés d'électricité en France",
+        "Violations de données en série chez Plaud et Anthropic, et alerte critique de la CISA"
+      ],
+      "articles": [
+        {
+          "id": "pnews-febac1f16145",
+          "title": "Bombardements massifs des États-Unis et d'Israël en Iran pour « éradiquer » les Gardiens de…",
+          "summary": "Donald Trump a annoncé de vastes frappes militaires américaines en Iran, menées en coordination avec Israël, dans un contexte de tensions extrêmes au Proche-Orient.",
+          "paragraphs": [
+            "L'administration américaine a déclenché une série de bombardements d'une ampleur inédite contre des cibles iraniennes, qualifiée par Donald Trump d'opération destinée à « éradiquer » les Gardiens de la révolution. Israël a rapidement confirmé sa participation à cette action militaire conjointe, marquant une escalade majeure dans la région.",
+            "Face à l'imminence et à la violence de ces représailles, le Royaume-Uni a annoncé le retrait immédiat de son personnel diplomatique d'Iran par mesure de précaution. Londres a toutefois précisé que ses bases militaires n'avaient pas été utilisées pour mener ces frappes, cherchant à circonscrire l'implication britannique.",
+            "Cette offensive fait suite à des semaines de spéculations sur un durcissement de la posture américaine face au régime de Téhéran. Les répercussions géopolitiques et énergétiques de ces frappes massives menacent de déstabiliser durablement l'ensemble de la zone moyen-orientale en ce début d'année 2027."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 9.5,
+          "isBreaking": true,
+          "publishedAt": "2027-01-01T22:45:31Z",
+          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html",
+          "imageUrl": "https://img.lemde.fr/2027/01/01/500/0/6000/3000/644/322/60/0/e61b6bf_ftp-1-jsytatsjtbpb-2027-01-01t234452z-1544281257-rc2zjpafx6sz-rtrmadp-3-iran-crisis-usa.JPG"
+        },
+        {
+          "id": "pnews-2d453d7b6a08",
+          "title": "Tempête Eric : 550 000 foyers privés d'électricité et vigilance rouge dans le Sud-Ouest",
+          "summary": "La tempête Eric frappe durement l'Hexagone, provoquant d'importantes coupures de courant, des dégâts matériels et des blessés graves.",
+          "paragraphs": [
+            "La tempête Eric a balayé une large partie du territoire français, plaçant dix-sept départements en vigilance orange et la Gironde ainsi que les Landes en alerte rouge. Les vents violents et les intempéries ont d'ores et déjà privé près de 550 000 foyers d'électricité, mobilisant lourdement les équipes d'Enedis.",
+            "Le bilan humain fait état d'au moins deux blessés graves, dont un homme tombé d'un toit dans la Manche et une personne victime d'un accident routier provoqué par la chute d'un arbre. Le gouvernement a lancé un appel solennel à la plus grande prudence, alors que les risques d'avalanches s'accentuent sur le massif alpin.",
+            "Les transports et les infrastructures subissent de fortes perturbations, illustrant la vulnérabilité des réseaux face à ces phénomènes météorologiques extrêmes. Les autorités recommandent d'éviter tout déplacement non essentiel dans les zones les plus touchées."
+          ],
+          "author": "Rédaction Le Monde",
+          "sourceName": "Le Monde",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.9,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T22:24:04Z",
+          "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
+          "imageUrl": "https://img.lemde.fr/2027/01/01/615/0/7438/3719/644/322/60/0/0036a82_ftp-1-iysp0w8a6crd-afp-e3t86cq.jpg"
+        },
+        {
+          "id": "pnews-51d23a277cd2",
+          "title": "Faille de sécurité majeure chez Plaud AI : des enregistrements privés exposés",
+          "summary": "La populaire marque d'appareils d'enregistrement vocal Plaud AI a subi une compromission de données exposant conversations et transcriptions.",
+          "paragraphs": [
+            "Les utilisateurs des enregistreurs vocaux Plaud AI font face à une violation majeure de leur vie privée après l'annonce d'un piratage informatique. Des hackers auraient réussi à accéder à des enregistrements audio complets, ainsi qu'aux transcriptions et résumés générés par intelligence artificielle.",
+            "Cet incident soulève de graves questions sur la sécurisation des données sensibles collectées par les outils d'assistance vocale autonomes. De nombreux professionnels qui utilisaient ces appareils pour des réunions confidentielles se retrouvent potentiellement exposés.",
+            "La firme n'a pas encore mesuré l'étendue exacte des exfiltrations de données, mais cet épisode ternit l'image de l'industrie de l'IA grand public en matière de protection de la vie privée, exigeant des audits de sécurité rigoureux."
+          ],
+          "author": "Sean Hollister",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.6,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T21:08:31Z",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-62432869e79b",
+          "title": "Les exportations de la Corée du Sud doublent à 141 milliards de dollars grâce au boom de l'IA",
+          "summary": "Portées par la demande mondiale en puces et technologies avancées, les exportations sud-coréennes ont atteint un niveau historique en décembre.",
+          "paragraphs": [
+            "La Corée du Sud consolide sa position de superpuissance technologique avec un nouveau record historique de ses exportations, qui ont atteint 141 milliards de dollars en l'espace d'un an. Cette croissance fulgurante est directement impulsée par la suprématie des industriels du pays dans le secteur de l'intelligence artificielle.",
+            "Selon le ministère du Commerce, ces performances exceptionnelles pourraient propulser la Corée du Sud au rang de quatrième exportateur mondial. Les fondeurs et fabricants de semi-conducteurs locaux captent une part gigantesque de la demande mondiale en matériel de calcul haute performance.",
+            "Cette dynamique économique confirme le rôle central des infrastructures matérielles dans la transition technologique actuelle, tirant vers le haut la balance commerciale du pays malgré un contexte macroéconomique mondial incertain."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.4,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T18:31:38Z",
+          "url": "https://www.bfmtv.com/economie/international/elles-ont-plus-que-double-en-un-an-pour-atteindre-141-milliards-de-dollars-portees-par-les-champions-de-l-ia-les-exportations-de-la-coree-du-sud-ont-signe-un-nouveau-record-en-decembre_AD-202701010320.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9K6E6rujxG04cMjxmHw-RhbnGmo=/49x2:1201x650/800x0/images/-160448.jpg"
+        },
+        {
+          "id": "pnews-0897eed15c39",
+          "title": "Anthropic admet avoir transmis les titres de conversations Claude à une tierce partie pendan…",
+          "summary": "L'entreprise d'IA a reconnu avoir envoyé involontairement des données de projets et des titres de chats à une plateforme de prévention des fraudes.",
+          "paragraphs": [
+            "Anthropic se retrouve au cœur d'une polémique après avoir avoué avoir transmis, de manière involontaire, des titres de conversations, de projets et d'artefacts à la société Sift pendant plus de deux ans. Cette faille organisationnelle a été révélée peu de temps après des modifications apportées à l'application Claude Desktop.",
+            "La firme a reconnu que le prestataire n'avait aucun besoin légitime de traiter ces informations sensibles, jetant un trouble sur la rigueur de sa gouvernance des données. Les utilisateurs professionnels voient ainsi leurs habitudes de travail et leurs thématiques de recherche exposées hors de l'écosystème sécurisé d'Anthropic.",
+            "Cette bévue s'ajoute à une série de révélations sur les fuites de données dans la tech, forçant les entreprises du secteur à revoir d'urgence leurs intégrations logicielles tierces et leurs politiques de confidentialité."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.7,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T10:32:44Z",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg"
+        },
+        {
+          "id": "pnews-5df0a736b342",
+          "title": "La principale filiale immobilière d'Evergrande déclarée en faillite par la justice chinoise",
+          "summary": "Hengda Real Estate Group, bras armé du géant Evergrande, ne peut plus honorer ses dettes en raison de passifs abyssaux.",
+          "paragraphs": [
+            "La chute du géant de l'immobilier chinois Evergrande franchit un nouveau cap judiciaire avec la mise en faillite officielle de sa principale filiale, Hengda Real Estate Group. La justice a acté l'incapacité totale de l'entreprise à régler ses créances.",
+            "Le tribunal a souligné que les actifs restants de la société sont désormais totalement insuffisants pour couvrir la montagne de passifs accumulés. Cette décision entérine l'effondrement définitif d'un empire qui a symbolisé la surchauffe et la crise endémique du secteur immobilier en Chine.",
+            "Les répercussions de cette liquidation judiciaire continuent de peser sur la confiance des investisseurs et sur la stabilité financière globale du marché chinois, malgré les efforts de Pékin pour contenir le risque systémique."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T16:37:15Z",
+          "url": "https://www.bfmtv.com/economie/entreprises/une-nouvelle-etape-dans-la-chute-d-evergrande-incapable-de-regler-ses-dettes-la-principale-filiale-du-groupe-immobilier-chinois-declaree-en-faillite-par-la-justice_AD-202701010285.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3KOm71PLy4NX0bZ0-sj4he5ACdA=/0x105:2048x1257/800x0/images/Evergrande-2127908.jpg"
+        },
+        {
+          "id": "pnews-8b38d9f6c310",
+          "title": "CISA : urgence pour les agences fédérales américaines de patcher la faille critique Halo2Shell",
+          "summary": "L'agence de cybersécurité américaine exige le colmatage immédiat d'une vulnérabilité activement exploitée sur la plateforme HaloPSA.",
+          "paragraphs": [
+            "La Cybersecurity and Infrastructure Security Agency (CISA) a émis une directive impérative enjoignant les agences fédérales à corriger une faille critique référencée CVE-2026-160777, baptisée Halo2Shell. Affichant un score CVSS de 9.3, cette vulnérabilité fait déjà l'objet d'exploitations actives par des cybercriminels.",
+            "La brèche touche la plateforme HaloPSA, largement déployée dans les infrastructures critiques et administratives. Les équipes de sécurité disposent d'un délai très restreint pour appliquer les correctifs de sécurité fournis par l'éditeur afin d'éviter toute compromission en cascade.",
+            "Cette alerte rappelle la rapidité avec laquelle les groupes de pirates informatiques s'emparent des nouvelles failles logicielles pour pénétrer les réseaux institutionnels dès les premiers jours de l'année."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T05:47:13Z",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg"
+        },
+        {
+          "id": "pnews-c7a61ac74cd8",
+          "title": "Nuit de la Saint-Sylvestre en France : 821 véhicules brûlés et 552 interpellations recensés",
+          "summary": "Le ministère de l'Intérieur dresse un bilan contrasté du réveillon, marqué par une baisse des incendies de voitures mais une hausse des interpellations.",
+          "paragraphs": [
+            "Le ministère de l'Intérieur a communiqué le bilan sécuritaire de la nuit du Nouvel An, faisant état de 821 véhicules incendiés à travers l'Hexagone. Ce chiffre, bien qu'élevé, traduit une diminution notable par rapport aux 1 173 actes de vandalisme recensés l'année précédente.",
+            "En revanche, l'action des forces de l'ordre s'est intensifiée avec 552 interpellations menées au cours de la nuit. Le bilan fait également état de 50 agents des forces de l'ordre blessés lors de heurts ou d'interventions, soulignant la persistance de tensions dans certains quartiers.",
+            "Ces chiffres marquent un temps fort sécuritaire de ce début d'année, mobilisant l'ensemble des préfectures pour endiguer les traditionnels débordements de fin d'année et protéger les services de secours."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T18:26:53Z",
+          "url": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/r51z_OXv4lYdmki5t4_musGxIYE/0x0:8256x4644/432x243/filters:format(jpg)/2027/01/01/6b37f0ae235cc508304744.jpg"
+        },
+        {
+          "id": "pnews-84f66b5b656b",
+          "title": "Royaume-Uni : entrée en vigueur de la loi pionnière pour une génération sans tabac",
+          "summary": "Les Britanniques nés après 2008 ne pourront légalement plus jamais acheter de tabac, instaurant une mesure inédite en Europe.",
+          "paragraphs": [
+            "Une législation audacieuse et inédite sur le continent européen entre en vigueur au Royaume-Uni : l'interdiction définitive d'achat de tabac pour toute personne née à compter du 1er janvier 2008. L'âge légal reculera ainsi d'un an à chaque génération.",
+            "Voulue comme une mesure de santé publique radicale, cette loi vise à empêcher l'entrée dans le tabagisme des plus jeunes et à réduire à terme les coûts astronomiques supportés par le système de santé public (NHS). Les autorités espèrent ainsi éradiquer l'addiction pour les générations futures.",
+            "Cette initiative pionnière est scrutée de près par de nombreux gouvernements occidentaux qui envisagent de dupliquer ce modèle pour lutter contre les ravages du tabac, malgré les débats éthiques soulevés sur les libertés individuelles."
+          ],
+          "author": "FRANCE 24",
+          "sourceName": "France 24",
+          "sourceShort": "F24",
+          "sourceColor": "#0086C9",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T20:15:15Z",
+          "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+          "imageUrl": "https://s.france24.com/media/display/7c0933e8-058d-11f2-a361-595a5dbdf734/w:1024/p:16x9/9093c53f8e255f53bb864c1218854b005f0a820a.jpg"
+        },
+        {
+          "id": "pnews-c6fd94d5401c",
+          "title": "Nouvelles régulations technologiques : l'IA et les réseaux sociaux sous haute surveillance e…",
+          "summary": "Plusieurs États appliquent de nouvelles lois strictes encadrant les deepfakes, les flux algorithmiques pour mineurs et la transparence des modèles d'IA.",
+          "paragraphs": [
+            "Le paysage numérique mondial entame l'année 2027 sous le signe d'un durcissement réglementaire sans précédent. De nombreuses juridictions voient entrer en vigueur des lois inédites visant à limiter les risques psychologiques liés aux réseaux sociaux et à encadrer l'essor fulgurant de l'intelligence artificielle.",
+            "Parmi les mesures phares figurent l'interdiction des flux algorithmiques addictifs pour les mineurs, des exigences de transparence accrues pour les entreprises éditrices de modèles d'IA frontières, ainsi que des sanctions sévères contre les deepfakes non divulgués.",
+            "Ces textes traduisent une volonté politique affirmée de reprendre le contrôle face aux géants technologiques, en imposant des garde-fous stricts pour protéger les utilisateurs contre la désinformation et la manipulation algorithmique."
+          ],
+          "author": "Hayden Field",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.1,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T13:00:00Z",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-midday",
       "date": "2027-01-01",
