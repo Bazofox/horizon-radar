@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T01:35:57Z",
-  "updatedAtParis": "01/01/2027 02:35",
+  "generatedAt": "2027-01-01T13:28:23Z",
+  "updatedAtParis": "01/01/2027 14:28",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,174 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-f6b2a9aeb588",
+      "title": "Tempête Eric : les Landes et la Gironde en vigilance rouge pluie-inondation",
+      "summary": "Un épisode pluvieux exceptionnel frappe l'Ouest de la France, entraînant des coupures de courant et des perturbations massives des transports.",
+      "paragraphs": [
+        "La tempête Eric balaie vigoureusement le territoire français en ce premier jour de l'année 2027, poussant Météo-France à placer les départements des Landes et de la Gironde en vigilance rouge pour des risques de pluie-inondation à partir de 18 heures.",
+        "Cet épisode est d'ores et déjà qualifié d'exceptionnel, comparable aux intempéries historiques de mai 2020. En parallèle, plus de 50 000 foyers se trouvent privés d'électricité, principalement dans le Nord-Ouest, la Bretagne et les Pays de la Loire, mobilisant les équipes d'Enedis.",
+        "Le secteur des transports est également lourdement touché : la circulation ferroviaire est totalement suspendue en Normandie et en Bretagne, et plusieurs lignes de RER et Transiliens sont à l'arrêt en Île-de-France face à la violence des intempéries."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.2,
+      "isBreaking": true,
+      "publishedAt": "2027-01-01T13:09:31Z",
+      "url": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/b0z-2HRkxbIx8tzjjf3C2UV4Kl4/0x456:5461x3528/432x243/filters:format(jpg)/2027/01/01/6b3789b9eed64189072271.jpg"
+    },
+    {
+      "id": "pnews-7a8ab4c25fcb",
+      "title": "Royaume-Uni : entrée en vigueur d'une loi historique pour une génération sans tabac",
+      "summary": "Le Royaume-Uni instaure l'interdiction à vie de la vente de cigarettes aux personnes nées après 2008, une première européenne majeure.",
+      "paragraphs": [
+        "Une législation pionnière entre en vigueur ce vendredi au Royaume-Uni, visant à créer progressivement la toute première génération sans tabac d'Europe. Le texte interdit de manière définitive et à vie la vente de produits du tabac aux personnes nées à partir de 2009, même lorsqu'elles auront atteint leur majorité.",
+        "Cette mesure radicale s'inscrit dans le prolongement des politiques de santé publique britanniques les plus strictes de ces dernières décennies, avec pour objectif affiché de réduire à quasi-zéro la prévalence du tabagisme chez les futurs adultes.",
+        "Alors que plusieurs pays européens observent de près cette initiative audacieuse, les autorités britanniques espèrent ainsi alléger durablement la pression sur le système de santé publique (NHS) tout en brisant le cycle de l'addiction dès le plus jeunes âges."
+      ],
+      "author": "FRANCE 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T13:27:18Z",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+      "imageUrl": "https://s.france24.com/media/display/35173d64-05e6-11f2-90a0-595a5dbdf734/w:1024/p:16x9/FR-20270101-141320-141455-CS.jpg"
+    },
+    {
+      "id": "pnews-2c1080bc799b",
+      "title": "L'Union européenne met fin à ses importations de gaz naturel liquéfié russe",
+      "summary": "Un nouveau cap est franchi dans le plan RePowerEU avec l'arrêt effectif des livraisons de GNL russe au 1er janvier 2027.",
+      "paragraphs": [
+        "L'Union européenne tourne une nouvelle page de son approvisionnement énergétique en stoppant officiellement ce vendredi ses importations de gaz naturel liquéfié (GNL) en provenance de Russie, conformément au calendrier du plan RePowerEU.",
+        "Cet embargo marque une étape supplémentaire et critique dans la volonté des Vingt-Sept de se sevrer totalement des hydrocarbures russes, dans un contexte géopolitique et énergétique mondial particulièrement tendu.",
+        "Cette transition oblige les marchés européens à réajuster leurs sources d'approvisionnement, risquant d'accentuer la concurrence internationale pour les cargaisons alternatives et de peser sur les prix mondiaux de l'énergie en ce début d'année."
+      ],
+      "author": "Rédaction Le Monde Économie",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T13:04:54Z",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/WiOg1pwSOF9ayMLnV2X1_v97iZE/0x285:5489x3373/432x243/filters:format(jpg)/2027/01/01/6b37a360a6edd543081136.jpg"
+    },
+    {
+      "id": "pnews-b5654b80e921",
+      "title": "Haïti : un premier contingent de 300 militaires ivoiriens en renfort",
+      "summary": "Les forces internationales déployées contre les gangs armés s'étoffent avec l'arrivée de soldats ivoiriens sous l'égide de l'ONU.",
+      "paragraphs": [
+        "Un contingent initial de plus de 300 militaires ivoiriens a foulé le sol haïtien pour intégrer la Force de répression des gangs soutenue par les Nations unies, marquant une étape importante dans la coopération internationale sécuritaire.",
+        "Cette intervention multilatérale vise à prêter main-forte aux forces de l'ordre locales pour reprendre le contrôle de zones urbaines stratégiques longtemps abandonnées à l'emprise violente des groupes armés.",
+        "Les experts saluent cet élargissement de la coalition, tout en soulignant l'immensité du défi humanitaire, politique et sécuritaire qui attend les autorités de transition pour stabiliser durablement le pays."
+      ],
+      "author": "FRANCE 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.4,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T13:12:54Z",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
+      "imageUrl": "https://s.france24.com/media/display/2f033b2a-05e2-11f2-b547-c96e65c7c051/w:1024/p:16x9/FR-20270101-131108-131600-CS.jpg"
+    },
+    {
+      "id": "pnews-c6fd94d5401c",
+      "title": "Régulation technologique : entrée en vigueur d'une série de lois strictes",
+      "summary": "Plusieurs législations visent désormais les géants de la tech, encadrant l'IA, les réseaux sociaux et la protection des mineurs.",
+      "paragraphs": [
+        "Ce 1er janvier marque le basculement juridique pour de nombreux utilisateurs du numérique, avec l'entrée en vigueur de nouvelles réglementations ciblant explicitement les modèles d'intelligence artificielle frontaliers et les plateformes sociales.",
+        "Parmi les dispositions phares figurent des interdictions strictes concernant les flux algorithmiques addictifs pour les mineurs, ainsi que des obligations renforcées de transparence pour les générateurs de contenus synthétiques et de deepfakes.",
+        "Ces dispositions traduisent la volonté croissante des autorités politiques de juguler les risques liés à la santé mentale en ligne et de freiner l'opacité technologique des entreprises du secteur."
+      ],
+      "author": "Hayden Field",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 7.6,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T13:00:00Z",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "pnews-82f658de233c",
+      "title": "Cyberattaques en série : des banques italiennes bloquent leurs applications",
+      "summary": "Plusieurs établissements bancaires en Italie suspendent préventivement leurs services en ligne pour contrer une offensive informatique.",
+      "paragraphs": [
+        "Face à une recrudescence de menaces et de cyberattaques, des dizaines de banques italiennes ont pris la décision radicale de suspendre temporairement l'accès à leurs applications mobiles et services numériques.",
+        "Cette mesure de précaution prive de facto près de cinq millions d'utilisateurs de leurs outils de banque en ligne habituels, le temps pour les équipes de sécurité de sanctuariser les infrastructures informatiques ciblées.",
+        "Cet événement met une nouvelle fois en lumière la vulnérabilité des infrastructures financières critiques face à des campagnes de cybermenaces de grande ampleur ciblant l'Europe du Sud."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.7,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T12:46:29Z",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-des-dizaines-de-banques-italiennes-bloquent-leurs-applications_8352416.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/WuUmg1HN_Ix3PlKhFvEbH5y5r_c/0x421:4500x2953/432x243/filters:format(jpg)/2027/01/01/6b379ffd22ed8435207164.jpg"
+    },
+    {
+      "id": "pnews-36c9fa96150d",
+      "title": "Bitcoin : le marché entame 2027 sous la barre des 50 000 dollars",
+      "summary": "La cryptomonnaie reine clôture une année difficile en recul prononcé, sur fond de mises en garde d'analystes face aux risques persistants.",
+      "paragraphs": [
+        "Le bitcoin a entamé l'année 2027 en dessous du seuil psychologique des 50 000 dollars, prolongeant la tendance baissière qui avait marqué la fin de l'année précédente et s'étant soldée par une correction annuelle marquée.",
+        "Les investisseurs font face à un climat macroéconomique incertain, marqué par la volatilité des marchés d'actifs numériques et la persistance de risques structurels pointés du doigt par plusieurs économistes.",
+        "Malgré ces turbulences de court terme, les acteurs institutionnels continuent d'observer de près l'évolution réglementaire et l'adoption technologique des cryptomonnaies à l'aube de cette nouvelle année."
+      ],
+      "author": "Cointelegraph by William Suberg",
+      "sourceName": "Cointelegraph",
+      "sourceShort": "CT",
+      "sourceColor": "#B8860B",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.2,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T12:20:41Z",
+      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8J3XA51AT8HFV906FP5ER9/bear-crypto-market1-2-960x640.webp"
+    },
+    {
+      "id": "pnews-0897eed15c39",
+      "title": "Sécurité des données : Anthropic admet avoir partagé des titres Claude avec Sift",
+      "summary": "L'entreprise concède avoir transmis par inadvertance des intitulés de projets et de chats à une plateforme de détection des fraudes.",
+      "paragraphs": [
+        "Nouvelle secousse en matière de gouvernance des données pour l'intelligence artificielle : Anthropic a reconnu avoir involontairement transmis des titres de conversations, de projets et d'artefacts à la plateforme de prévention des fraudes Sift.",
+        "D'après les éléments communiqués par la firme, cette transmission de métadonnées s'est prolongée pendant plus de deux ans à l'insu des utilisateurs, jetant un trouble sur la stricte étanchéité des données personnelles gérées par les assistants conversationnels.",
+        "Cet incident intervient peu de temps après le retrait d'un module de traçage de l'application de bureau Claude, illustrant les difficultés croissantes des laboratoires d'IA à auditer rigoureusement leurs intégrations tierces et logicielles."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T10:32:44Z",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg"
+    },
     {
       "id": "pnews-4d52228c3f97",
       "title": "Vœux d'Emmanuel Macron : un dernier discours axé sur l'unité et le bilan",
@@ -52,27 +220,6 @@
       "imageUrl": ""
     },
     {
-      "id": "pnews-11193879d502",
-      "title": "Cyberattaque par IA : La Virginie décrète l'état d'urgence",
-      "summary": "Face à la recrudescence d'assauts informatiques sophistiqués alimentés par l'intelligence artificielle contre ses infrastructures, l'État de Virginie a pris des mesures d'exception.",
-      "paragraphs": [
-        "La gouverneure de Virginie, Abigail Spanberger, a officiellement déclaré l'état d'urgence pour faire face à une vague sans précédent de cyberattaques ciblant les agences gouvernementales et les infrastructures critiques de l'État.",
-        "Ces incidents, d'une complexité inédite, se distinguent par l'utilisation active de l'intelligence artificielle pour contourner les défenses traditionnelles, illustrant la nouvelle réalité de la cyberguerre à l'ère des agents autonomes.",
-        "Cette décision d'urgence met en lumière la vulnérabilité croissante des institutions étatiques face à des menaces technologiques de plus en plus sophistiquées, poussant l'ensemble des autorités fédérales à renforcer drastiquement leurs protocoles de sécurité numérique."
-      ],
-      "author": "Lawrence Abrams",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.0,
-      "isBreaking": true,
-      "publishedAt": "2026-12-31T20:56:54Z",
-      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg"
-    },
-    {
       "id": "pnews-f98e7f950aef",
       "title": "Guerre commerciale : Washington relève ses taxes sur l'automobile canadienne",
       "summary": "La décision américaine menace de perturber profondément le secteur automobile nord-américain, le deuxième plus important au monde.",
@@ -113,6 +260,27 @@
       "publishedAt": "2026-12-31T23:22:08Z",
       "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108579789-1798756159409-gettyimages-2208844252-CANADA-NIAGARA_FALLS-US-AUTO_IMPORTS-COUNTERMEASURES.jpeg?v=1798756290&w=1920&h=1080"
+    },
+    {
+      "id": "pnews-11193879d502",
+      "title": "Cyberattaque par IA : La Virginie décrète l'état d'urgence",
+      "summary": "Face à la recrudescence d'assauts informatiques sophistiqués alimentés par l'intelligence artificielle contre ses infrastructures, l'État de Virginie a pris des mesures d'exception.",
+      "paragraphs": [
+        "La gouverneure de Virginie, Abigail Spanberger, a officiellement déclaré l'état d'urgence pour faire face à une vague sans précédent de cyberattaques ciblant les agences gouvernementales et les infrastructures critiques de l'État.",
+        "Ces incidents, d'une complexité inédite, se distinguent par l'utilisation active de l'intelligence artificielle pour contourner les défenses traditionnelles, illustrant la nouvelle réalité de la cyberguerre à l'ère des agents autonomes.",
+        "Cette décision d'urgence met en lumière la vulnérabilité croissante des institutions étatiques face à des menaces technologiques de plus en plus sophistiquées, poussant l'ensemble des autorités fédérales à renforcer drastiquement leurs protocoles de sécurité numérique."
+      ],
+      "author": "Lawrence Abrams",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.0,
+      "isBreaking": true,
+      "publishedAt": "2026-12-31T20:56:54Z",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg"
     },
     {
       "id": "pnews-4c6ab9431c9c",
@@ -1095,173 +1263,6 @@
       "publishedAt": "2026-12-30T20:54:23Z",
       "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
       "imageUrl": "https://s.france24.com/media/display/54544074-0491-11f2-920c-dda51d11c6f2/w:1024/p:16x9/FR-20261230-210323-210823-CS.jpg"
-    },
-    {
-      "id": "pnews-35f4699413d2",
-      "title": "Démission de Sabrina Roubache, ministre déléguée à l'Apprentissage",
-      "summary": "L'entourage d'Emmanuel Macron a confirmé le départ du gouvernement de la ministre déléguée, effectif dès jeudi.",
-      "paragraphs": [
-        "La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission au président de la République Emmanuel Macron, selon une information confirmée par l'exécutif.",
-        "Ce départ ministériel, dont l'efficacité administrative est fixée à jeudi, intervient dans un contexte de réajustements politiques au sein de l'équipe gouvernementale.",
-        "Aucun nom n'a pour l'instant été officiellement communiqué pour lui succéder à ce poste clé de la formation professionnelle et de l'insertion des jeunes."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T21:52:46Z",
-      "url": "https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/Hmy65C1Gbuk5Y6HqqWqETDuaOy0/0x260:5000x3072/432x243/filters:format(jpg)/2026/12/30/6b357d12163ee312808084.jpg"
-    },
-    {
-      "id": "pnews-a27f4b4d71f0",
-      "title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS",
-      "summary": "Saisi à un niveau record, le Conseil constitutionnel a validé l'essentiel des textes financiers pour 2027, tout en censurant onze mesures, dont la « taxe lapin ».",
-      "paragraphs": [
-        "Le Conseil constitutionnel s'est prononcé sur les projets de loi de finances (PLF) et de financement de la Sécurité sociale (PLFSS) pour 2027, au terme d'un examen marqué par un nombre record de onze saisines après l'adoption des textes via le 49.3.",
-        "Si l'architecture générale et les mesures les plus controversées, telles que le durcissement de la fiscalité sur les indemnités de licenciement, ont été validées par les Sages, plusieurs dispositions ont en revanche été retoquées.",
-        "Parmi les censures notables figure la fameuse « taxe lapin », qui prévoyait de sanctionner financièrement les patients pour les rendez-vous médicaux non honorés. Les textes pourront ainsi être promulgués avant la fin de l'année."
-      ],
-      "author": "Rédaction Le Monde",
-      "sourceName": "Le Monde",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-30T18:20:48Z",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/17/979/0/8000/4000/644/322/60/0/16edb47_upload-1-5x4pcwvtdmej-jmug261216008.jpg"
-    },
-    {
-      "id": "pnews-08580c36d495",
-      "title": "Niger : exode massif de la minorité Mahamid avant l'échéance d'expulsion",
-      "summary": "Des dizaines de milliers de membres de cette communauté arabe fuient le pays face à la répression de la junte militaire.",
-      "paragraphs": [
-        "À l'approche de la date limite fixée au 31 décembre par les autorités militaires du Niger, un flux massif de réfugiés Mahamid a été enregistré aux frontières du pays.",
-        "Accusée sans fondement avéré par la junte au pouvoir de collusion avec les groupes jihadistes actifs dans la région, cette minorité arabe subit des persécutions et des expulsions violentes.",
-        "Cette crise humanitaire aggrave l'instabilité régionale, alors que les points de passage frontaliers se ferment progressivement sous le contrôle strict de l'armée."
-      ],
-      "author": "Kalidou SY",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T21:20:23Z",
-      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
-      "imageUrl": "https://s.france24.com/media/display/192adddc-0496-11f2-ba84-59ec80bf33d0/w:1024/p:16x9/capture-ed304c3b-1.png"
-    },
-    {
-      "id": "pnews-2d29e2d323d7",
-      "title": "Fin de litige entre LVMH et l'héritier d'Hermès Nicolas Puech après une médiation",
-      "summary": "Un accord amiable met un terme au bras de fer judiciaire opposant Nicolas Puech au groupe de luxe LVMH et à Bernard Arnault.",
-      "paragraphs": [
-        "Après des mois de procédures et des accusations portant sur une spoliation estimée à 14 milliards d'euros d'actions, les parties ont trouvé un terrain d'entente à l'issue d'une médiation rigoureuse. Nicolas Puech reprochait initialement à son ancien gestionnaire de fortune d'avoir orchestré la perte de ses titres au profit du géant du luxe.",
-        "Cet accord met un terme définitif à l'un des feuilletons financiers les plus retentissants de ces dernières années dans le secteur du patrimoine et du luxe français, apaisant les tensions entre les différents acteurs impliqués."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T19:50:51Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/l-heritier-d-hermes-s-estimait-depossede-de-14-milliards-d-euros-d-actions-lvmh-et-nicolas-puech-ont-conclu-un-accord-mettant-fin-a-leur-litige_AD-202612300504.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4x3kZMlLR-IyvrHQtE4EZ177kQw=/0x40:768x472/800x0/images/Le-numero-un-mondial-du-luxe-LVMH-tient-jeudi-son-assemblee-generale-dans-un-contexte-delicat-apres-avoir-ete-detrone-par-son-rival-Hermes-en-tant-que-premiere-capitalisation-boursiere-du-CAC-40-2067545.jpg"
-    },
-    {
-      "id": "pnews-2e1254ac9c0d",
-      "title": "Appellations fromagères : la France dénonce une offensive des États-Unis",
-      "summary": "Paris alerte l'Union européenne après la promulgation d'une loi américaine autorisant l'usage de noms protégés comme le Gruyère ou le Munster.",
-      "paragraphs": [
-        "La ministre française de l'Agriculture, Annie Genevard, a vivement dénoncé une « offensive claire » des autorités américaines suite à la promulgation d'une loi permettant d'utiliser librement des appellations traditionnelles.",
-        "Le texte, adopté le 23 décembre, autorise l'utilisation commerciale de dizaines de noms de fromages français et italiens, ainsi que de bières allemandes, sur les marchés extérieurs à l'Union européenne.",
-        "Face à cette menace pour le patrimoine gastronomique européen, Paris appelle à une mobilisation générale et concertée de l'ensemble des partenaires communautaires pour riposter sur le plan commercial."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T19:29:27Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/agriculture/bientot-du-munster-ou-du-gruyere-made-in-usa-la-ministre-de-l-agriculture-denonce-une-offensive-claire-des-etats-unis-sur-les-appellations-alimentaires_AD-202612300489.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/I94xG0Uf83eTNut1QEie2yJ6iRs=/0x40:768x472/800x0/images/La-ministre-de-l-Agriculture-Annie-Genevard-le-12-novembre-2026-a-Paris-2382872.jpg"
-    },
-    {
-      "id": "pnews-3d080a0d7aaf",
-      "title": "L'IA détecte des données falsifiées dans des centaines d'études scientifiques",
-      "summary": "Des outils d'intelligence artificielle mettent au jour des anomalies massives dans la recherche mondiale, éclaboussant d'éminents universitaires.",
-      "paragraphs": [
-        "L'utilisation d'outils d'intelligence artificielle par des start-up spécialisées dans l'analyse intègre de la recherche a permis de passer au crible des milliers de publications scientifiques, révélant un taux inquiétant de données falsifiées ou erronées.",
-        "Plusieurs travaux menés par des chercheurs de premier plan, incluant des figures scientifiques de renom comme le prix Nobel de chimie David Baker, se retrouvent directement pointés du doigt par ces révélations.",
-        "Cette découverte jette un trouble profond sur la fiabilité de la littérature académique contemporaine et relance le débat sur la nécessité d'auditer rigoureusement l'intégrité des publications avant leur validation."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T18:37:34Z",
-      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-identifie-des-donnees-falsifiees-dans-des-centaines-de-publications-scientifiques-et-jette-le-doute-sur-le-monde-de-la-recherche_8349734.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/GYZPNaFAbzCHHjtw6NSAbkU-bsY/0x638:5839x3922/432x243/filters:format(jpg)/2026/12/30/6b3547955efbb371514663.jpg"
-    },
-    {
-      "id": "pnews-87f77453c4a7",
-      "title": "Méditerranée : un nombre record de 4 400 migrants morts ou disparus en 2026",
-      "summary": "Le HCR dresse un bilan alarmant de la mortalité sur les routes migratoires maritimes, qui atteint un pic historique sur la dernière décennie.",
-      "paragraphs": [
-        "Le Haut-Commissariat des Nations unies pour les réfugiés (HCR) a publié un bilan dramatique pour l'année 2026, décomptant au moins 4 400 morts ou disparus lors de traversées maritimes périlleuses.",
-        "La situation s'est particulièrement détériorée sur la voie de la Méditerranée orientale, où le nombre de victimes a presque doublé sur les onze premiers mois de l'année par rapport à l'exercice précédent.",
-        "Ces chiffres traduisent la pire crise migratoire en mer depuis plus de dix ans, appelant à une prise de conscience internationale urgente sur la sécurisation des parcours."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T18:18:42Z",
-      "url": "https://www.lemonde.fr/international/article/2026/12/30/au-moins-4-400-morts-ou-disparus-sur-les-voies-migratoires-maritimes-en-2026-selon-le-hcr_6826633_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/29/164/0/3095/1547/644/322/60/0/730ec34_ftp-1-vq4wuhkvd21q-afp-e3kz7nr.jpg"
-    },
-    {
-      "id": "pnews-d82574059879",
-      "title": "À Gaza, la poursuite des hostilités malgré l'arrivée au pouvoir de Gadi Eisenkot",
-      "summary": "Malgré l'investiture du nouveau gouvernement israélien, les opérations militaires et le lourd bilan humain se poursuivent dans l'enclave palestinienne.",
-      "paragraphs": [
-        "Près de trois semaines après l'investiture de Gadi Eisenkot à la tête du gouvernement israélien en succédant à Benyamin Nétanyahou, la situation humanitaire et sécuritaire dans la bande de Gaza demeure dramatique.",
-        "Les frappes et les combats se poursuivent quotidiennement, portant le nombre total de victimes palestiniennes à un niveau sans précédent depuis le déclenchement du conflit en octobre 2023.",
-        "Parallèlement, les autorités israéliennes ont confirmé le maintien strict de leur politique d'interdiction d'accès pour la presse étrangère, perpétuant un blocus médiatique total sur la zone."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T18:00:12Z",
-      "url": "https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/26/720/0/8640/4320/644/322/60/0/069a564_ftp-1-lrdhthi34tvq-adf70fd8491d431491fcc8333c1ffdb5-1-8379f78d98514ec49c9336affb2b99a1.jpg"
     }
   ],
   "briefings": [
