@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T23:50:44Z",
-  "updatedAtParis": "01/01/2027 00:50",
+  "generatedAt": "2027-01-01T01:35:57Z",
+  "updatedAtParis": "01/01/2027 02:35",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -31,25 +31,46 @@
       "imageUrl": "https://img.lemde.fr/2026/12/31/107/0/6278/3139/644/322/60/0/88da5c0_ftp-1-smnlwsia6yru-afp-e3qw3r6.jpg"
     },
     {
-      "id": "pnews-587cb67023cb",
-      "title": "\"En dix ans, nous avons changé de monde\", déclare Emmanuel Macron pour ses derniers vœux",
-      "summary": "Pour son ultime allocution du Nouvel An en tant que chef de l'État, Emmanuel Macron a dressé le bilan de ses deux mandats marqués par de multiples crises.",
+      "id": "pnews-715acafa5810",
+      "title": "Flambée du pétrole et des rendements obligataires sur fond de craintes géopolitiques",
+      "summary": "Les marchés financiers s'affolent face aux rumeurs de frappes imminentes des États-Unis contre l'Iran, provoquant une envolée des prix du brut et du taux des obligations à 10 ans.",
       "paragraphs": [
-        "À l'occasion de ses derniers vœux présidentiels du 31 décembre 2026, Emmanuel Macron a souligné les bouleversements profonds traversés par la France et la planète au cours de la dernière décennie.",
-        "Rappelant la résilience des Français face aux épreuves successives, il a appelé, à cent jours de l'élection présidentielle, à se tourner résolument vers l'avenir.",
-        "Alors qu'il ne peut constitutionnellement pas se représenter, le président sortant a exhorté les citoyens à privilégier la concorde nationale face aux fractures politiques."
+        "Les marchés mondiaux ont réagi brutalement aux informations évoquant de nouvelles frappes américaines potentielles contre l'Iran. La perspective d'une conflagration au Moyen-Orient a immédiatement provoqué un mouvement d'aversion au risque chez les investisseurs.",
+        "Le rendement du Trésor américain à 10 ans a ainsi bondi pour atteindre 5,2 % en clôture de fin d'année, un niveau inédit depuis 2001, tandis que les cours du pétrole ont nettement progressé, alimentant les craintes d'un retour de l'inflation.",
+        "Cette nervosité accrue des marchés obligataires et énergétiques fait planer la menace d'un début d'année boursier particulièrement agité, contraignant les investisseurs à réévaluer rapidement leur exposition aux risques géopolitiques."
       ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 9.2,
+      "author": "Rédaction Financial Times",
+      "sourceName": "Financial Times",
+      "sourceShort": "FT",
+      "sourceColor": "#B36A42",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.5,
       "isBreaking": true,
-      "publishedAt": "2026-12-31T19:22:19Z",
-      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
+      "publishedAt": "2026-12-31T23:03:47Z",
+      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "imageUrl": ""
+    },
+    {
+      "id": "pnews-11193879d502",
+      "title": "Cyberattaque par IA : La Virginie décrète l'état d'urgence",
+      "summary": "Face à la recrudescence d'assauts informatiques sophistiqués alimentés par l'intelligence artificielle contre ses infrastructures, l'État de Virginie a pris des mesures d'exception.",
+      "paragraphs": [
+        "La gouverneure de Virginie, Abigail Spanberger, a officiellement déclaré l'état d'urgence pour faire face à une vague sans précédent de cyberattaques ciblant les agences gouvernementales et les infrastructures critiques de l'État.",
+        "Ces incidents, d'une complexité inédite, se distinguent par l'utilisation active de l'intelligence artificielle pour contourner les défenses traditionnelles, illustrant la nouvelle réalité de la cyberguerre à l'ère des agents autonomes.",
+        "Cette décision d'urgence met en lumière la vulnérabilité croissante des institutions étatiques face à des menaces technologiques de plus en plus sophistiquées, poussant l'ensemble des autorités fédérales à renforcer drastiquement leurs protocoles de sécurité numérique."
+      ],
+      "author": "Lawrence Abrams",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.0,
+      "isBreaking": true,
+      "publishedAt": "2026-12-31T20:56:54Z",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg"
     },
     {
       "id": "pnews-f98e7f950aef",
@@ -73,6 +94,27 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
     },
     {
+      "id": "pnews-f4c8e1b271c3",
+      "title": "Tensions commerciales : Washington relève les taxes sur l'automobile canadienne",
+      "summary": "L'administration américaine a annoncé une augmentation drastique des droits de douane à 35 % sur les véhicules en provenance du Canada, invoquant des impératifs de sécurité nationale.",
+      "paragraphs": [
+        "Le président américain a officialisé un nouveau tour de vis protectionniste en portant à 35 % les taxes douanières sur le secteur automobile canadien. Cette décision unilatérale marque une escalade significative dans les relations commerciales entre les deux pays voisins.",
+        "Selon la Maison-Blanche, cette mesure drastique a été adoptée en réaction à des décisions prises par Ottawa jugées menaçantes pour la sécurité nationale américaine. Un argument qui suscite l'incompréhension et l'inquiétude des industriels de part et d'autre de la frontière.",
+        "Cette décision intervient alors que le climat économique mondial est déjà sous tension, menaçant de désorganiser les chaînes d'approvisionnement intégrées de l'industrie automobile nord-américaine et présageant de nouvelles turbulences pour les marchés en ce début d'année."
+      ],
+      "author": "Rédaction CNBC World",
+      "sourceName": "CNBC World",
+      "sourceShort": "CNB",
+      "sourceColor": "#1B5E9E",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T23:22:08Z",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108579789-1798756159409-gettyimages-2208844252-CANADA-NIAGARA_FALLS-US-AUTO_IMPORTS-COUNTERMEASURES.jpeg?v=1798756290&w=1920&h=1080"
+    },
+    {
       "id": "pnews-4c6ab9431c9c",
       "title": "L'IA Opus 5.5 durcit subitement ses contrôles de licences et de conformité",
       "summary": "Le modèle de langage bloque l'exécution de code ou l'utilisation d'outils jugés non conformes aux restrictions géographiques.",
@@ -92,6 +134,48 @@
       "publishedAt": "2026-12-31T22:33:02Z",
       "url": "https://news.ycombinator.com/item?id=51139671",
       "imageUrl": ""
+    },
+    {
+      "id": "pnews-316a7a741feb",
+      "title": "RDC : Kinshasa et le groupe armé FRN signent une trêve d'un mois",
+      "summary": "Un accord de « pause humanitaire » a été conclu entre le gouvernement congolais et les rebelles du FRN pour suspendre les combats sur tous les fronts actifs.",
+      "paragraphs": [
+        "Un répit fragile s'est instauré en République démocratique du Congo avec l'entrée en vigueur d'un accord de trêve d'un mois entre Kinshasa et le groupe armé antigouvernemental FRN. L'accord prévoit l'arrêt immédiat des hostilités sur l'ensemble des théâtres d'opérations actifs.",
+        "Cette pause humanitaire, effective dès les dernières heures de l'année écoulée, doit permettre d'apporter un soulagement indispensable aux populations civiles prises au piège des combats et de faciliter l'acheminement de l'aide d'urgence.",
+        "La communauté internationale suit avec prudence l'application de ce cessez-le-feu, espérant qu'il pourra constituer le premier pas vers des négociations politiques durables dans cette région en proie à des décennies de violences chroniques."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.6,
+      "isBreaking": false,
+      "publishedAt": "2026-12-31T22:54:56Z",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/08/655/0/6000/3000/644/322/60/0/d9d22fd_ftp-1-76dmnfwhrezo-2026-12-08t191728z-181867074-rc2k3pateoha-rtrmadp-3-congo-security.JPG"
+    },
+    {
+      "id": "pnews-587cb67023cb",
+      "title": "\"En dix ans, nous avons changé de monde\", déclare Emmanuel Macron pour ses derniers vœux",
+      "summary": "Pour son ultime allocution du Nouvel An en tant que chef de l'État, Emmanuel Macron a dressé le bilan de ses deux mandats marqués par de multiples crises.",
+      "paragraphs": [
+        "À l'occasion de ses derniers vœux présidentiels du 31 décembre 2026, Emmanuel Macron a souligné les bouleversements profonds traversés par la France et la planète au cours de la dernière décennie.",
+        "Rappelant la résilience des Français face aux épreuves successives, il a appelé, à cent jours de l'élection présidentielle, à se tourner résolument vers l'avenir.",
+        "Alors qu'il ne peut constitutionnellement pas se représenter, le président sortant a exhorté les citoyens à privilégier la concorde nationale face aux fractures politiques."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2026-12-31T19:22:19Z",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
     },
     {
       "id": "pnews-3255d3a9aff2",
@@ -1178,88 +1262,6 @@
       "publishedAt": "2026-12-30T18:00:12Z",
       "url": "https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html",
       "imageUrl": "https://img.lemde.fr/2026/12/26/720/0/8640/4320/644/322/60/0/069a564_ftp-1-lrdhthi34tvq-adf70fd8491d431491fcc8333c1ffdb5-1-8379f78d98514ec49c9336affb2b99a1.jpg"
-    },
-    {
-      "id": "pnews-88041659ff8a",
-      "title": "Exploitation critique d'une faille Citrix NetScaler : des dizaines de sessions compromises",
-      "summary": "Une campagne de cyberattaques massive a frappé des milliers de serveurs Citrix NetScaler à travers le monde en exploitant une vulnérabilité critique.",
-      "paragraphs": [
-        "Des chercheurs en sécurité ont mis au jour une vague d'attaques automatisées ayant ciblé près de 10 000 points de terminaison non patchés répartis dans des dizaines de pays. La vulnérabilité, référencée CVE-2026-19490 avec un score CVSS de 9.3, permet un contournement d'authentification redoutable.",
-        "Les attaquants ont pu s'emparer de nombreuses sessions autorisées en un temps record, illustrant la vitesse foudroyante à laquelle les menaces automatisées profitent des failles de sécurité non corrigées par les administrateurs système."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.8,
-      "isBreaking": true,
-      "publishedAt": "2026-12-30T15:18:58Z",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg"
-    },
-    {
-      "id": "pnews-6180cd2230b6",
-      "title": "Viande et miel : le Brésil brandit des menaces de représailles contre l'Union européenne",
-      "summary": "Brasilia hausse le ton face à Bruxelles après le blocage persistant de ses exportations agroalimentaires sur le marché européen.",
-      "paragraphs": [
-        "Les tensions commerciales s'intensifient entre l'Union européenne et le Brésil suite aux restrictions imposées par Bruxelles sur les importations de viande et de miel brésiliens depuis le mois de septembre.",
-        "Le gouvernement brésilien dénonce des mesures disproportionnées et menace à son tour de mettre en œuvre des actions de rétorsion ciblées à l'encontre des produits européens.",
-        "Ce différend illustre la complexité croissante des négociations commerciales internationales, prises entre exigences sanitaires strictes et impératifs diplomatiques."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T17:38:04Z",
-      "url": "https://www.bfmtv.com/economie/replay-emissions/le-18h-eco/video-viande-le-bresil-menace-l-europe-de-represailles_VN-202612300445.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1VmxAhvE6iiX7vTBSg63bxrCKcY=/0x0:1280x720/800x0/images/Viande-le-Bresil-menace-l-Europe-de-represailles-2408838.jpg"
-    },
-    {
-      "id": "pnews-cbb9f8e25f6f",
-      "title": "Enquête du FBI sur une cyberattaque ciblant les codes des modèles Gemini de Google",
-      "summary": "Le Federal Bureau of Investigation (FBI) mène actuellement une enquête approfondie suite au vol de codes sources appartenant à de récents modèles d'intelligence artificielle Gemini.",
-      "paragraphs": [
-        "La compromission de données sensibles chez Google met en lumière les risques croissants pesant sur la propriété intellectuelle des géants technologiques. Selon les premiers éléments rapportés, l'attaque a permis de dérober des fragments de code cruciaux pour le développement des dernières versions des modèles Gemini.",
-        "Face à la gravité de la situation, l'entreprise collabore activement avec les autorités fédérales américaines pour identifier les auteurs et évaluer l'étendue exacte des préjudices subis. Cet incident relance le débat sur la robustesse des mesures de cybersécurité mises en place pour protéger les actifs stratégiques de l'IA générative."
-      ],
-      "author": "Jess Weatherbed",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T14:28:47Z",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "pnews-f7f0fd81e172",
-      "title": "Vague de cyberattaques : Lecornu promet d'accélérer la sécurisation de l'État",
-      "summary": "Face à l'industrialisation des cyberattaques dopée par l'intelligence artificielle, le Premier ministre Sébastien Lecornu annonce une accélération de la sécurisation des infrastructures informatiques publiques.",
-      "paragraphs": [
-        "Le Premier ministre a reconnu que les capacités de cyberdéfense françaises et internationales sont mises à rude épreuve par une industrialisation massive des attaques menées à l'aide de l'intelligence artificielle.",
-        "Cette prise de parole intervient alors que plusieurs institutions font face à des intrusions ciblées, soulignant la vulnérabilité persistante des réseaux de l'administration face à des menaces de plus en plus sophistiquées.",
-        "Le gouvernement entend donc rehausser en urgence le niveau d'exigence technique et opérationnel pour protéger les systèmes critiques de l'État contre ces offensives permanentes."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-30T12:35:08Z",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/yePBv-Oa8gFU-PqyLod6HwwdNbY/0x53:1024x629/432x243/filters:format(jpg)/2026/12/30/6b34f6ad652dc262873320.jpg"
     }
   ],
   "briefings": [
