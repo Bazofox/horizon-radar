@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T19:24:19Z",
-  "updatedAtParis": "01/01/2027 20:24",
+  "generatedAt": "2027-01-01T20:59:01Z",
+  "updatedAtParis": "01/01/2027 21:59",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-92f1faa7918e",
+      "title": "Le Royaume-Uni retire son personnel diplomatique d'Iran",
+      "summary": "Face à des tensions géopolitiques accrues et des rumeurs de frappes imminentes, Londres ordonne le rapatriement temporaire de ses diplomates.",
+      "paragraphs": [
+        "Le ministère britannique des Affaires étrangères a annoncé le retrait temporaire de son personnel diplomatique en poste en Iran, qualifiant cette décision de mesure de précaution indispensable.",
+        "Cette décision intervient alors que plusieurs médias rapportent que l'administration américaine de Donald Trump envisagerait de lancer une nouvelle série de frappes ciblées contre le pays.",
+        "Cette escalade verbale et diplomatique fait craindre une nouvelle déstabilisation de la région, alors que les canaux de discussion traditionnels se referment."
+      ],
+      "author": "Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.5,
+      "isBreaking": true,
+      "publishedAt": "2027-01-01T20:33:00Z",
+      "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
+      "imageUrl": "https://img.lemde.fr/2027/01/01/171/0/6806/3403/644/322/60/0/1ebaa2b_ftp-1-ppsrqxvjnse4-8ab666035703497eb587195ec1c2e973-0-f08141e65d22490baba5de8d63fb0384.jpg"
+    },
     {
       "id": "pnews-6ec2b967514d",
       "title": "Tempête Eric : plus de 550 000 foyers privés d’électricité en France",
@@ -31,6 +52,27 @@
       "imageUrl": "https://img.lemde.fr/2027/01/01/500/0/6000/3000/644/322/60/0/1458a4f_ftp-1-99frppumotpk-afp-e3t48y8.jpg"
     },
     {
+      "id": "pnews-84f66b5b656b",
+      "title": "Génération sans tabac : une loi historique entre en vigueur au Royaume-Uni",
+      "summary": "À compter de ce 1er janvier, les jeunes nés après 2008 ne pourront légalement plus jamais acheter de tabac sur le territoire britannique.",
+      "paragraphs": [
+        "C'est une mesure inédite en Europe : le Royaume-Uni met en application sa loi interdisant à vie l'achat de produits du tabac pour toute personne née à partir de 2008.",
+        "L'objectif affiché des autorités sanitaires est d'enrayer durablement l'addiction pour les futures générations et de réduire drastiquement le coût des maladies pulmonaires pour le système public de santé.",
+        "Cette législation pionnière est observée de très près par d'autres gouvernements européens, qui pourraient s'en inspirer pour accélérer la sortie du tabagisme de leurs populations."
+      ],
+      "author": "FRANCE 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T20:15:15Z",
+      "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+      "imageUrl": "https://s.france24.com/media/display/7c0933e8-058d-11f2-a361-595a5dbdf734/w:1024/p:16x9/9093c53f8e255f53bb864c1218854b005f0a820a.jpg"
+    },
+    {
       "id": "pnews-fc69536fe8dd",
       "title": "Controverse autour de l'entrée d'Israël au conseil d'Unicef",
       "summary": "Israël siège pour un an au conseil d'administration de l'agence onusienne, une décision fortement critiquée au regard du bilan humanitaire.",
@@ -50,6 +92,27 @@
       "publishedAt": "2027-01-01T19:07:53Z",
       "url": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
       "imageUrl": "https://img.lemde.fr/2027/01/01/450/0/5395/2697/644/322/60/0/0ea11e7_upload-1-nczcifdzp7yy-afp-20261013-d33y2dx-v2-highres-topshotpalestinianisraelconflictgaza.jpg"
+    },
+    {
+      "id": "pnews-e04479779e46",
+      "title": "Cambridge Analytica : Meta verse 150 millions de dollars pour solder les poursuites au Texas",
+      "summary": "Le géant des réseaux sociaux met fin aux poursuites judiciaires de l'État américain concernant l'exploitation non consentie de données personnelles.",
+      "paragraphs": [
+        "Meta a accepté de verser 150 millions de dollars pour solder définitivement l'enquête menée par le Texas suite au scandale retentissant de Cambridge Analytica.",
+        "Cette affaire avait mis en lumière la captation massive et l'utilisation à des fins politiques des données de dizaines de millions de profils Facebook à leur insu.",
+        "Bien que Meta ait déjà conclu des accords similaires avec 46 autres États américains par le passé, cette transaction vient clore un volet judiciaire majeur."
+      ],
+      "author": "BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T19:37:56Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/pour-solder-ses-accusations-dans-le-scandale-cambridge-analytica-meta-accepte-de-payer-150-millions-de-dollars-au-texas_AD-202701010335.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/epM1WTr_P1ASbCkGV9_5EUI3s4s=/0x34:768x466/800x0/images/Meta-sanctionne-en-France-a-hauteur-de-275-millions-d-euros-2402021.jpg"
     },
     {
       "id": "pnews-62432869e79b",
@@ -94,6 +157,27 @@
       "imageUrl": "https://img.lemde.fr/2027/01/01/1090/0/6239/3119/644/322/60/0/22513bb_upload-1-hqk4g94jixss-sitararajh-lemonde-45.jpg"
     },
     {
+      "id": "pnews-33084fe34cf5",
+      "title": "Le Cachemire indien frappé par les avalanches les plus meurtrières en vingt ans",
+      "summary": "Une tempête hivernale d'une rare violence a enseveli plusieurs villages isolés dans la vallée de Gurez, faisant au moins 72 victimes.",
+      "paragraphs": [
+        "La région himalayenne fait face à des intempéries historiques depuis le 25 décembre, constituant la pire tempête observée depuis plus d'un demi-siècle dans cette zone montagneuse.",
+        "Les opérations de secours se révèlent extrêmement difficiles pour atteindre les localités coupées du monde par des coulées de neige massives.",
+        "Ce drame climatique relance le débat sur la vulnérabilité des populations himalayennes face à des conditions météorologiques de plus en plus extrêmes."
+      ],
+      "author": "Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.8,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T18:19:16Z",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+      "imageUrl": "https://img.lemde.fr/2027/01/01/261/0/4160/2080/644/322/60/0/3f8e500_ftp-1-czs4d82qngdv-2027-01-01t170347z-861978146-rc2sjpax6x69-rtrmadp-3-asia-weather-india.JPG"
+    },
+    {
       "id": "pnews-cfcdfd0db795",
       "title": "Hausse de la TVA sur les abonnements TV : les tarifs de Ligue 1+ s'envolent",
       "summary": "L'adoption du budget 2027 acte le passage de la TVA de 10% à 20% sur les chaînes payantes, entraînant une révision immédiate des prix.",
@@ -115,6 +199,48 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/5BR8IdhEYLwGTEI7E6GGJxetd3k/0x122:3150x1893/432x243/filters:format(jpg)/2026/10/08/6ac773bce2354394821580.jpg"
     },
     {
+      "id": "pnews-953292800cf8",
+      "title": "Anthropic admet avoir transmis par erreur des données de chat à un tiers",
+      "summary": "L'entreprise d'intelligence artificielle a révélé que des titres de conversations et des données de localisation ont fuité vers une plateforme de fraude.",
+      "paragraphs": [
+        "Dans une mise à jour publiée vendredi, Anthropic a concédé avoir partagé « par inadvertance » des métadonnées de son assistant Claude avec la plateforme de prévention des fraudes Sift.",
+        "Ces transferts de données non intentionnels ont duré pendant plus de deux années, soulevant d'importantes questions quant à la confidentialité des informations confiées aux intelligences artificielles conversationnelles.",
+        "La firme a reconnu que ces données n'étaient en rien nécessaires au fonctionnement de Sift, illustrant les failles potentielles dans la gestion des flux d'informations des géants de la tech."
+      ],
+      "author": "Emma Roth / The Verge",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T16:56:47Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "pnews-5df0a736b342",
+      "title": "Faillite prononcée pour Hengda Real Estate, principale filiale d'Evergrande",
+      "summary": "La justice chinoise acte la faillite du géant de l'immobilier, dont les passifs dépassent largement les actifs restants.",
+      "paragraphs": [
+        "C'est un nouveau chapitre dans la descente aux enfers de l'empire immobilier chinois Evergrande : sa principale filiale a été déclarée officiellement en faillite par les tribunaux.",
+        "Les autorités judiciaires ont acté que les actifs d'Hengda étaient désormais totalement insuffisants pour couvrir l'ensemble des dettes accumulées par le groupe.",
+        "Cette décision judiciaire confirme l'impasse financière persistante du secteur de la pierre en Chine et son impact persistant sur la confiance des investisseurs."
+      ],
+      "author": "BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.6,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T16:37:15Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/une-nouvelle-etape-dans-la-chute-d-evergrande-incapable-de-regler-ses-dettes-la-principale-filiale-du-groupe-immobilier-chinois-declaree-en-faillite-par-la-justice_AD-202701010285.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3KOm71PLy4NX0bZ0-sj4he5ACdA=/0x105:2048x1257/800x0/images/Evergrande-2127908.jpg"
+    },
+    {
       "id": "pnews-f6b2a9aeb588",
       "title": "Tempête Eric : les Landes et la Gironde en vigilance rouge pluie-inondation",
       "summary": "Un épisode pluvieux exceptionnel frappe l'Ouest de la France, entraînant des coupures de courant et des perturbations massives des transports.",
@@ -134,6 +260,27 @@
       "publishedAt": "2027-01-01T13:09:31Z",
       "url": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/b0z-2HRkxbIx8tzjjf3C2UV4Kl4/0x456:5461x3528/432x243/filters:format(jpg)/2027/01/01/6b3789b9eed64189072271.jpg"
+    },
+    {
+      "id": "pnews-10876d876dc2",
+      "title": "Le Zimbabwe instaure un embargo risqué sur l'exportation de concentré de lithium",
+      "summary": "Le pays d'Afrique australe veut imposer la transformation locale de son minerai, au risque de bloquer une large partie de sa filière minière.",
+      "paragraphs": [
+        "Entré en vigueur ce 1er janvier, l'embargo zimbabwéen sur les exportations brutes de lithium vise à pousser les industriels à produire localement du sulfate de lithium, à plus haute valeur ajoutée.",
+        "Cependant, la plupart des acteurs présents sur place manquent encore cruellement des infrastructures nécessaires pour mener à bien cette transformation industrielle sur place.",
+        "Pour éviter une paralysie totale de l'économie minière locale, le gouvernement devrait se résoudre à délivrer des dérogations exceptionnelles assorties de taxes accrues."
+      ],
+      "author": "Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.1,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T15:58:04Z",
+      "url": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/629/0/5472/2736/644/322/60/0/1381489_upload-1-k0k8cxl2lnfc-2024-01-09t162547z-1469329467-rc2be5a8cbz9-rtrmadp-3-zimbabwe-mining-lithium.JPG"
     },
     {
       "id": "pnews-37da5fe4d15b",
@@ -1121,153 +1268,6 @@
       "publishedAt": "2026-12-31T11:13:33Z",
       "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
       "imageUrl": "https://img.lemde.fr/2026/12/31/709/0/4252/2126/644/322/60/0/2caf4e9_upload-1-mr5y5uzifdma-maxbestof349231.jpg"
-    },
-    {
-      "id": "pnews-734c8aa3dd4a",
-      "title": "Hausse tarifaire : Google double les prix de son API Gemini Flash",
-      "summary": "Les développeurs utilisant les modèles Gemini Flash de Google devront faire face à une augmentation de 100 % de leurs coûts à compter du 1er janvier.",
-      "paragraphs": [
-        "C'est une mauvaise nouvelle financière pour l'écosystème des développeurs et des entreprises intégrant l'intelligence artificielle générative. Google a officialisé le doublement des tarifs de ses API pour les modèles Gemini 3.8 Flash et 3.6 Flash, applicables dès le premier jour de l'année 2027.",
-        "Concrètement, le coût des tokens en entrée passe de 0,75 $ à 1,50 $ par million, tandis que la sortie grimpe de 3,75 $ à 7,50 $ pour le même volume. Les services associés tels que la mise en cache, le traitement par lots et les modèles de synthèse vocale (TTS) subissent la même révision à la hausse.",
-        "Bien que cette modification tarifaire figurait de longue date dans les grilles prévisionnelles de l'entreprise, elle pèsera lourdement sur les budgets des structures qui reposent massivement sur ces infrastructures pour alimenter leurs agents conversationnels et applications métiers."
-      ],
-      "author": "Hacker News",
-      "sourceName": "Hacker News",
-      "sourceShort": "HN",
-      "sourceColor": "#E05A2B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T09:58:59Z",
-      "url": "https://news.ycombinator.com/item?id=51130664",
-      "imageUrl": ""
-    },
-    {
-      "id": "pnews-e18599940cbb",
-      "title": "Anthropic ciblé par une cyberattaque similaire à celle visant Google Gemini",
-      "summary": "Le géant de l'intelligence artificielle a réussi à bloquer une tentative d'intrusion visant à dérober ses secrets industriels.",
-      "paragraphs": [
-        "L'entreprise d'intelligence artificielle Anthropic a récemment fait l'objet d'une tentative de cyberattaque d'envergure, conçue sur le modèle de l'incident ayant touché Google et son code source Gemini.",
-        "Les équipes de sécurité ont toutefois détecté et bloqué la menace à temps, empêchant tout vol de données sensibles ou de code source propriétaire.",
-        "Cet événement met en lumière l'exposition croissante des laboratoires de pointe face à des opérations de cyberespionnage de plus en plus sophistiquées."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T08:51:31Z",
-      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg"
-    },
-    {
-      "id": "pnews-25f6a5942fc5",
-      "title": "Désinformation en ligne : une académie sri-lankaise de faux contenus ciblée",
-      "summary": "Des enquêtes révèlent l'existence d'une structure au Sri Lanka formant des centaines d'individus à inonder le Royaume-Uni de contenus haineux générés par IA.",
-      "paragraphs": [
-        "Le fléau de la désinformation industrielle franchit une nouvelle étape transnationale. Une investigation minutieuse a mis au jour les activités d'une pseudo-académie basée au Sri Lanka, spécialisée dans la formation de centaines de personnes à la production massive de contenus racistes et haineux générés par intelligence artificielle.",
-        "Ces campagnes ciblent prioritairement l'espace numérique britannique, cherchant à manipuler le débat public et à exacerber les fractures sociétales à grande échelle grâce à l'automatisation des publications sur les réseaux sociaux.",
-        "Cette affaire illustre la facilité avec laquelle des réseaux criminels ou opportunistes industrialisent la haine en ligne à moindres frais, posant un défi redoutable aux régulateurs des grandes plateformes et aux gouvernements occidentaux pour endiguer ces ingérences numériques."
-      ],
-      "author": "Hacker News",
-      "sourceName": "Hacker News",
-      "sourceShort": "HN",
-      "sourceColor": "#E05A2B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 7.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T09:16:33Z",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "imageUrl": ""
-    },
-    {
-      "id": "pnews-b0f0f1532c1e",
-      "title": "Android intègre une protection TLS post-quantique pour contrer les futures menaces",
-      "summary": "Google déploie un échange de clés hybride pour sécuriser les communications réseau sur les appareils compatibles.",
-      "paragraphs": [
-        "Face à l'avènement programmé des ordinateurs quantiques capables de casser la cryptographie actuelle, Google met à niveau la pile réseau de son système d'exploitation mobile.",
-        "La firme de Mountain View déploie l'algorithme hybride post-quantique X25519MLKEM768 sur les appareils sous Android 12 et versions ultérieures.",
-        "Cette mise à jour protège dès à présent les flux HTTPS et les communications chiffrées contre le stockage malveillant de données en vue d'un décryptage ultérieur par des machines quantiques."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T08:34:19Z",
-      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg"
-    },
-    {
-      "id": "pnews-22494c23da08",
-      "title": "La NSA confirme des vulnérabilités critiques dans les chiffrements actuels",
-      "summary": "L'agence américaine met en garde contre les progrès de l'IA qui menacent les protocoles cryptographiques standards comme l'ECC et Diffie-Hellman.",
-      "paragraphs": [
-        "La National Security Agency (NSA) a émis une alerte majeure concernant plusieurs algorithmes cryptographiques largement déployés à travers le monde, notamment l'utilisation des courbes elliptiques (ECC), l'algorithme DSA et le protocole d'échange de clés Diffie-Hellman.",
-        "Cette mise en garde fait suite à des avancées mathématiques majeures réalisées par des laboratoires de recherche en intelligence artificielle, démontrant la faisabilité d'attaques par rétro-ingénierie algorithmique à court terme.",
-        "Ces vulnérabilités menacent la sécurité des communications web, des connexions distantes sécurisées et des logiciels d'infrastructure, accélérant l'urgence de la transition vers la cryptographie post-quantique."
-      ],
-      "author": "Ionut Ilascu / BleepingComputer",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-30T22:47:28Z",
-      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/30/WeakCrypto01.jpg"
-    },
-    {
-      "id": "pnews-175ad6e9483c",
-      "title": "Protection des mineurs : un juge rejette le recours des géants de la tech",
-      "summary": "Google, Meta et TikTok échouent à bloquer la loi californienne visant à limiter les risques d'addiction aux réseaux sociaux chez les moins de 16 ans.",
-      "paragraphs": [
-        "Un juge fédéral américain a rejeté la requête en référé déposée par plusieurs mastodontes du numérique, dont Google, Meta et TikTok, qui cherchaient à suspendre l'application d'une loi stricte en Californie.",
-        "Cette législation impose des restrictions inédites sur la conception des algorithmes de recommandation et la monétisation des flux pour les utilisateurs âgés de moins de 16 ans, afin de lutter contre l'addiction numérique.",
-        "Cette décision constitue un tournant juridique majeur dans la régulation des plateformes aux États-Unis, ouvrant la voie à d'autres initiatives similaires au niveau fédéral."
-      ],
-      "author": "Rédaction CNBC World",
-      "sourceName": "CNBC World",
-      "sourceShort": "CNB",
-      "sourceColor": "#1B5E9E",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T00:40:17Z",
-      "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108476687-1793279712869-108476687-1793220441401-gettyimages-2286485901-ALPHABET_EARNS.jpg?v=1793279719&w=1920&h=1080"
-    },
-    {
-      "id": "pnews-64abe42cc1cb",
-      "title": "Californie : la célèbre parade du Rose Parade annulée à cause des intempéries",
-      "summary": "C'est la première fois en 137 ans d'histoire que ce défilé traditionnel du Nouvel An est reporté en raison de conditions météorologiques extrêmes.",
-      "paragraphs": [
-        "Les intempéries incessantes qui frappent actuellement la côte ouest américaine ont eu raison de l'une des traditions les plus ancrées du Nouvel An aux États-Unis.",
-        "Pour la toute première fois depuis sa création il y a 137 ans, la célèbre parade du Rose Parade, connue pour ses chars richement décorés de fleurs fraîches, a dû être officiellement reportée.",
-        "Les autorités locales ont privilégié la sécurité des millions de spectateurs et des participants face aux risques d'inondations et de vents violents qui persistent dans la région."
-      ],
-      "author": "Rédaction BBC World",
-      "sourceName": "BBC World",
-      "sourceShort": "BBC",
-      "sourceColor": "#991B1B",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.4,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T01:09:09Z",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
     }
   ],
   "briefings": [
