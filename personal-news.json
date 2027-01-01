@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T13:28:23Z",
-  "updatedAtParis": "01/01/2027 14:28",
+  "generatedAt": "2027-01-01T19:24:19Z",
+  "updatedAtParis": "01/01/2027 20:24",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,111 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-6ec2b967514d",
+      "title": "Tempête Eric : plus de 550 000 foyers privés d’électricité en France",
+      "summary": "Une soixantaine de départements sont placés en vigilance orange, tandis que les Landes et la Gironde passent au rouge face aux vents violents.",
+      "paragraphs": [
+        "La tempête Eric frappe durement l'Hexagone en ce début d'année 2027, provoquant des dégâts matériels importants et d'importantes coupures de courant. Près de 550 000 foyers se retrouvent privés d'électricité selon les derniers bilans communiqués par les autorités.",
+        "Le gouvernement a immédiatement appelé à la plus grande prudence dans l'ensemble des départements touchés. Une soixantaine de territoires ont été placés en vigilance orange, et le niveau rouge a été activé pour les départements des Landes et de la Gironde.",
+        "Les conditions météorologiques extrêmes perturbent également les transports terrestres et augmentent considérablement les risques d'avalanches sur le massif alpin, nécessitant une mobilisation générale des services de secours et des gestionnaires de réseaux."
+      ],
+      "author": "Rédaction Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 9.2,
+      "isBreaking": true,
+      "publishedAt": "2027-01-01T17:51:16Z",
+      "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-gironde-et-les-landes-sont-passes-en-vigilance-rouge-pluie-inondation-des-craintes-autour-des-deplacements-des-vacanciers-en-montagne_6827295_3244.html",
+      "imageUrl": "https://img.lemde.fr/2027/01/01/500/0/6000/3000/644/322/60/0/1458a4f_ftp-1-99frppumotpk-afp-e3t48y8.jpg"
+    },
+    {
+      "id": "pnews-fc69536fe8dd",
+      "title": "Controverse autour de l'entrée d'Israël au conseil d'Unicef",
+      "summary": "Israël siège pour un an au conseil d'administration de l'agence onusienne, une décision fortement critiquée au regard du bilan humanitaire.",
+      "paragraphs": [
+        "L'entrée d'Israël au conseil d'administration de l'Unicef pour une durée d'un an, effective dès ce 1er janvier 2027, suscite de vives polémiques sur la scène diplomatique internationale.",
+        "Plusieurs organisations et observateurs rappellent le lourd tribut payé par les civils et les enfants à Gaza, pointant du doigt les opérations militaires menées depuis le déclenchement du conflit.",
+        "Cette nomination au sein de l'agence de protection de l'enfance de l'ONU met en lumière les tensions persistantes au sein des institutions multilatérales quant à la gestion des crises humanitaires."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T19:07:53Z",
+      "url": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
+      "imageUrl": "https://img.lemde.fr/2027/01/01/450/0/5395/2697/644/322/60/0/0ea11e7_upload-1-nczcifdzp7yy-afp-20261013-d33y2dx-v2-highres-topshotpalestinianisraelconflictgaza.jpg"
+    },
+    {
+      "id": "pnews-62432869e79b",
+      "title": "Records historiques pour les exportations sud-coréennes grâce à l'IA",
+      "summary": "Portées par l'essor des champions technologiques, les exportations de la Corée du Sud ont atteint 141 milliards de dollars.",
+      "paragraphs": [
+        "L'économie sud-coréenne confirme sa position de superpuissance technologique en enregistrant une performance historique en décembre. Ses exportations ont plus que doublé en un an pour s'établir à 141 milliards de dollars.",
+        "Selon les données communiquées par le ministère du Commerce, cette dynamique spectaculaire est directement tirée par la demande mondiale pour les puces et les solutions liées à l'intelligence artificielle.",
+        "Grâce à cette croissance exponentielle, la Corée du Sud pourrait rapidement prétendre au rang de quatrième exportateur mondial, redéfinissant les équilibres économiques en Asie et sur la scène internationale."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.8,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T18:31:38Z",
+      "url": "https://www.bfmtv.com/economie/international/elles-ont-plus-que-double-en-un-an-pour-atteindre-141-milliards-de-dollars-portees-par-les-champions-de-l-ia-les-exportations-de-la-coree-du-sud-ont-signe-un-nouveau-record-en-decembre_AD-202701010320.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9K6E6rujxG04cMjxmHw-RhbnGmo=/49x2:1201x650/800x0/images/-160448.jpg"
+    },
+    {
+      "id": "pnews-e1cdb0fd4de7",
+      "title": "Kiev célèbre un Nouvel Entre gravité et résistance ukrainienne",
+      "summary": "Entre bombardements russes et couvre-feu, les habitants de la capitale ukrainienne ont partagé un réveillon marqué par la résilience.",
+      "paragraphs": [
+        "À Kiev, la transition vers l'année 2027 s'est opérée dans une atmosphère singulière, oscillant entre le recueillement dans les cimetières pour honorer les soldats tombés au front et la résistance festive dans les clubs technos.",
+        "La capitale ukrainienne, plongée régulièrement dans le noir par les récents bombardements massifs, tente de maintenir un semblant de vie quotidienne malgré près de cinq années de guerre destructrice.",
+        "Les habitants affichent une détermination farouche mais teintée d'une profonde fatigue, conscients des défis immenses qui les attendent face à une pression militaire russe qui ne faiblit pas."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.1,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T19:00:13Z",
+      "url": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html",
+      "imageUrl": "https://img.lemde.fr/2027/01/01/1090/0/6239/3119/644/322/60/0/22513bb_upload-1-hqk4g94jixss-sitararajh-lemonde-45.jpg"
+    },
+    {
+      "id": "pnews-cfcdfd0db795",
+      "title": "Hausse de la TVA sur les abonnements TV : les tarifs de Ligue 1+ s'envolent",
+      "summary": "L'adoption du budget 2027 acte le passage de la TVA de 10% à 20% sur les chaînes payantes, entraînant une révision immédiate des prix.",
+      "paragraphs": [
+        "Les abonnés aux chaînes de télévision payantes et aux plateformes de streaming sportif découvrent de nouveaux tarifs en ce premier jour de l'année. La hausse de la TVA de 10% à 20%, actée par le budget 2027 adopté fin décembre, est désormais répercutée.",
+        "Des services comme Ligue 1+ ou DAZN ont ainsi officialisé la révision à la hausse de leurs offres pour compenser ce doublement de la fiscalité sur les services audiovisuels payants.",
+        "Cette augmentation du coût des abonnements intervient dans un contexte de pouvoir d'achat sous tension, risquant de peser sur la consommation des foyers français en matière de divertissement."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T17:06:55Z",
+      "url": "https://www.franceinfo.fr/sports/apres-le-doublement-de-la-tva-sur-les-abonnements-aux-chaines-payantes-a-partir-du-1er-janvier-les-tarifs-de-ligue-1-et-dazn-revises-a-la-hausse_8352692.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/5BR8IdhEYLwGTEI7E6GGJxetd3k/0x122:3150x1893/432x243/filters:format(jpg)/2026/10/08/6ac773bce2354394821580.jpg"
+    },
     {
       "id": "pnews-f6b2a9aeb588",
       "title": "Tempête Eric : les Landes et la Gironde en vigilance rouge pluie-inondation",
@@ -31,6 +136,27 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/b0z-2HRkxbIx8tzjjf3C2UV4Kl4/0x456:5461x3528/432x243/filters:format(jpg)/2027/01/01/6b3789b9eed64189072271.jpg"
     },
     {
+      "id": "pnews-37da5fe4d15b",
+      "title": "Le secteur financier suisse face au chômage et à la menace de l'IA",
+      "summary": "Le chômage bancaire atteint un pic de trente ans en Suisse, pris en étau entre restructurations et automatisation technologique.",
+      "paragraphs": [
+        "La puissante place financière helvétique traverse une passe difficile en ce début d'année 2027. Le taux de chômage dans le secteur bancaire et financier a atteint son plus haut niveau depuis plus de trente ans.",
+        "Les professionnels subissent les contrecoups combinés des vastes plans de restructurations consécutifs à l'absorption de Crédit Suisse par UBS, ainsi que de l'accélération de l'intelligence artificielle.",
+        "La Suisse apparaît aujourd'hui comme l'un des pays les plus exposés à l'automatisation des tâches administratives et analytiques, remettant en question le modèle traditionnel de l'emploi bancaire."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T15:09:15Z",
+      "url": "https://www.bfmtv.com/economie/international/le-taux-de-chomage-dans-le-secteur-financier-est-au-plus-haut-depuis-plus-de-30-ans-apres-avoir-subi-le-naufrage-de-credit-suisse-les-banquiers-helvetiques-en-premiere-ligne-face-a-l-essor-de-l-intelligence-artificielle_AN-202701010262.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/sYngWqhs1hkrlWj5nvKxkW9qJTg=/0x53:1024x629/800x0/images/UBS-Credit-Suisse-1600536.jpg"
+    },
+    {
       "id": "pnews-7a8ab4c25fcb",
       "title": "Royaume-Uni : entrée en vigueur d'une loi historique pour une génération sans tabac",
       "summary": "Le Royaume-Uni instaure l'interdiction à vie de la vente de cigarettes aux personnes nées après 2008, une première européenne majeure.",
@@ -50,6 +176,27 @@
       "publishedAt": "2027-01-01T13:27:18Z",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
       "imageUrl": "https://s.france24.com/media/display/35173d64-05e6-11f2-90a0-595a5dbdf734/w:1024/p:16x9/FR-20270101-141320-141455-CS.jpg"
+    },
+    {
+      "id": "pnews-c6fd94d5401c",
+      "title": "Entrée en vigueur des nouvelles lois sur la tech et l'IA en 2027",
+      "summary": "De nombreuses juridictions appliquent de nouvelles règles strictes pour limiter les risques liés aux réseaux sociaux et aux modèles d'IA.",
+      "paragraphs": [
+        "Le paysage numérique mondial entame l'année 2027 sous le signe d'une régulation accrue. De nouvelles législations entrent en vigueur dans plusieurs États pour encadrer plus sévèrement l'usage de l'intelligence artificielle et des plateformes sociales.",
+        "Parmi les mesures phares figurent l'interdiction des fils d'actualité algorithmiques pour les mineurs, des exigences renforcées de transparence pour les concepteurs de modèles frontières, ainsi que des restrictions sur les deepfakes non divulgués.",
+        "Ces dispositions visent à endiguer la crise de la santé mentale en ligne et à maîtriser la hausse des coûts énergétiques colossaux induits par les infrastructures de calcul intensif."
+      ],
+      "author": "Hayden Field",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.4,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T13:00:00Z",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "pnews-2c1080bc799b",
@@ -94,27 +241,6 @@
       "imageUrl": "https://s.france24.com/media/display/2f033b2a-05e2-11f2-b547-c96e65c7c051/w:1024/p:16x9/FR-20270101-131108-131600-CS.jpg"
     },
     {
-      "id": "pnews-c6fd94d5401c",
-      "title": "Régulation technologique : entrée en vigueur d'une série de lois strictes",
-      "summary": "Plusieurs législations visent désormais les géants de la tech, encadrant l'IA, les réseaux sociaux et la protection des mineurs.",
-      "paragraphs": [
-        "Ce 1er janvier marque le basculement juridique pour de nombreux utilisateurs du numérique, avec l'entrée en vigueur de nouvelles réglementations ciblant explicitement les modèles d'intelligence artificielle frontaliers et les plateformes sociales.",
-        "Parmi les dispositions phares figurent des interdictions strictes concernant les flux algorithmiques addictifs pour les mineurs, ainsi que des obligations renforcées de transparence pour les générateurs de contenus synthétiques et de deepfakes.",
-        "Ces dispositions traduisent la volonté croissante des autorités politiques de juguler les risques liés à la santé mentale en ligne et de freiner l'opacité technologique des entreprises du secteur."
-      ],
-      "author": "Hayden Field",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 7.6,
-      "isBreaking": false,
-      "publishedAt": "2027-01-01T13:00:00Z",
-      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "id": "pnews-82f658de233c",
       "title": "Cyberattaques en série : des banques italiennes bloquent leurs applications",
       "summary": "Plusieurs établissements bancaires en Italie suspendent préventivement leurs services en ligne pour contrer une offensive informatique.",
@@ -134,6 +260,27 @@
       "publishedAt": "2027-01-01T12:46:29Z",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-des-dizaines-de-banques-italiennes-bloquent-leurs-applications_8352416.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/WuUmg1HN_Ix3PlKhFvEbH5y5r_c/0x421:4500x2953/432x243/filters:format(jpg)/2027/01/01/6b379ffd22ed8435207164.jpg"
+    },
+    {
+      "id": "pnews-b9e991443f39",
+      "title": "L'année charnière de l'IA physique et ses premiers signaux de ralentissement",
+      "summary": "L'intelligence artificielle incarnée et robotique transforme l'industrie et la défense tout en révélant de premiers défis d'infrastructure.",
+      "paragraphs": [
+        "L'année écoulée a consacré l'essor fulgurant de l'intelligence artificielle physique, combinant robotique avancée et modèles décisionnels pour transformer en profondeur les chaînes d'approvisionnement et le secteur de la défense.",
+        "Cependant, ce dynamisme s'accompagne désormais de signaux d'alerte quant à une possible décélération des investissements ou des goulets d'étranglement matériels.",
+        "Les analystes surveillent de près la capacité des industriels à pérenniser cette transition technologique sans heurter les limites énergétiques et logistiques globales."
+      ],
+      "author": "Jeremy Hsu",
+      "sourceName": "Ars Technica",
+      "sourceShort": "ARS",
+      "sourceColor": "#D94E1F",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 7.8,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T12:00:59Z",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg"
     },
     {
       "id": "pnews-36c9fa96150d",
@@ -158,12 +305,12 @@
     },
     {
       "id": "pnews-0897eed15c39",
-      "title": "Sécurité des données : Anthropic admet avoir partagé des titres Claude avec Sift",
-      "summary": "L'entreprise concède avoir transmis par inadvertance des intitulés de projets et de chats à une plateforme de détection des fraudes.",
+      "title": "Anthropic admet avoir partagé des titres de chats Claude avec Sift",
+      "summary": "L'entreprise d'IA a reconnu une transmission non intentionnelle de données de conversations et de projets pendant plus de deux ans.",
       "paragraphs": [
-        "Nouvelle secousse en matière de gouvernance des données pour l'intelligence artificielle : Anthropic a reconnu avoir involontairement transmis des titres de conversations, de projets et d'artefacts à la plateforme de prévention des fraudes Sift.",
-        "D'après les éléments communiqués par la firme, cette transmission de métadonnées s'est prolongée pendant plus de deux ans à l'insu des utilisateurs, jetant un trouble sur la stricte étanchéité des données personnelles gérées par les assistants conversationnels.",
-        "Cet incident intervient peu de temps après le retrait d'un module de traçage de l'application de bureau Claude, illustrant les difficultés croissantes des laboratoires d'IA à auditer rigoureusement leurs intégrations tierces et logicielles."
+        "Nouvelle secousse pour la gouvernance des données dans l'intelligence artificielle générative. Anthropic a publiquement admis avoir transmis par inadvertance des titres de chats, de projets et d'artefacts à la plateforme de prévention des fraudes Sift.",
+        "Cette fuite involontaire s'est prolongée pendant plus de deux ans à l'insu des utilisateurs. L'entreprise a concédé que son prestataire n'avait aucun besoin légitime de traiter l'ensemble de ces informations sensibles.",
+        "Cet incident relance les débats sur la stricte confidentialité des échanges menés avec les assistants conversationnels, obligeant les acteurs du secteur à renforcer d'urgence leurs audits de conformité et de sécurité."
       ],
       "author": "Rédaction The Hacker News",
       "sourceName": "The Hacker News",
@@ -171,11 +318,32 @@
       "sourceColor": "#4338CA",
       "pillar": "sciences-cyber",
       "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 7.9,
+      "score": 8.7,
       "isBreaking": false,
       "publishedAt": "2027-01-01T10:32:44Z",
       "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg"
+    },
+    {
+      "id": "pnews-8b38d9f6c310",
+      "title": "CISA ordonne aux agences fédérales de corriger d'urgence une faille critique",
+      "summary": "La vulnérabilité baptisée Halo2Shell fait l'objet d'exploitations actives, contraignant Washington à imposer un correctif immédiat.",
+      "paragraphs": [
+        "L'agence américaine de cybersécurité (CISA) a émis une directive impérative enjoignant les agences fédérales de patcher sans délai une faille de sécurité critique identifiée dans la plateforme HaloPSA.",
+        "Référencée sous l'identifiant CVE-2026-160777 et surnommée « Halo2Shell », cette vulnérabilité affiche un score CVSS particulièrement élevé de 9,3 et est activement ciblée par des groupes de pirates informatiques.",
+        "Cette alerte souligne la persistance des menaces ciblant les logiciels de gestion informatique d'entreprise, nécessitant une réactivité maximale des équipes de sécurité pour éviter des compromissions en cascade."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T05:47:13Z",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg"
     },
     {
       "id": "pnews-4d52228c3f97",
@@ -1100,172 +1268,235 @@
       "publishedAt": "2026-12-31T01:09:09Z",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
-    },
-    {
-      "id": "pnews-4718f886baba",
-      "title": "Frappes américaines à Cuba : le président Miguel Diaz-Canel refuse de s'agenouiller",
-      "summary": "Le dirigeant cubain rejette les accusations de menace militaire formulées par Washington après les récentes frappes sur le port de La Havane.",
-      "paragraphs": [
-        "Au lendemain des raids aériens américains menés contre des sites industriels et militaires dans la zone portuaire de la capitale cubaine, la tension reste maximale entre les deux pays. Le président Miguel Diaz-Canel a publiquement affirmé que son pays ne céderait en rien face à ce qu'il qualifie d'impérialisme agressif.",
-        "Il a également assuré que les drones et installations cubaines n'avaient à aucun moment représenté le moindre danger pour les intérêts ou la sécurité des États-Unis, dénonçant une agression injustifiée."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T22:55:22Z",
-      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/pxXkZd3bL_e0Kx1bS2rSj_UpA8Q/0x179:4647x2793/432x243/filters:format(jpg)/2026/12/28/6b32d13ff1395737615783.jpg"
-    },
-    {
-      "id": "pnews-514b6569dbd4",
-      "title": "Guerre en Ukraine : le Kremlin envisage un nouveau cycle de négociations à Abou Dhabi",
-      "summary": "À la suite d'un entretien téléphonique entre Donald Trump et Vladimir Poutine, Moscou entrouvre la porte à de nouvelles discussions de paix.",
-      "paragraphs": [
-        "Le Kremlin a confirmé étudier la possibilité de participer à un cycle de négociations inédit sous médiation américaine, prévu dès le mois de janvier aux Émirats arabes unis, plus précisément à Abou Dhabi.",
-        "Cette annonce intervient alors qu'une trêve fragile du Nouvel An est entrée en vigueur sur le terrain, illustrant les pressions diplomatiques croissantes exercées par Washington pour parvenir à une désescalade du conflit ukrainien."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T22:54:56Z",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg"
-    },
-    {
-      "id": "pnews-16436847cea3",
-      "title": "Antonio Guterres salue le travail de la Finul avant de quitter l'ONU",
-      "summary": "Le secrétaire général sortant a également exigé la libération immédiate des employés onusiens détenus par les Houthis au Yémen.",
-      "paragraphs": [
-        "À la veille de l'achèvement officiel du mandat de la Force intérimaire des Nations unies au Liban (Finul), le secrétaire général sortant Antonio Guterres a tenu à saluer le rôle crucial de la mission pour la stabilité régionale.",
-        "Profitant de ses derniers jours à la tête de l'organisation internationale, il a également adressé un avertissement ferme aux rebelles houthis au Yémen.",
-        "Il a ainsi exigé la libération sans conditions de l'ensemble des collaborateurs des Nations unies arbitrairement détenus dans les zones sous contrôle rebelle."
-      ],
-      "author": "FRANCE 24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T23:38:21Z",
-      "url": "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
-      "imageUrl": "https://s.france24.com/media/display/bc779e40-04a9-11f2-aea7-595a5dbdf734/w:1024/p:16x9/2026-12-29T153227Z-475364196-RC2RHPAUCB2X-RTRMADP-3-CUBA-CRISIS-USA-UN.jpg"
-    },
-    {
-      "id": "pnews-a55525d07ebb",
-      "title": "Guerre en Ukraine : entrée en vigueur de la trêve de fin d'année",
-      "summary": "Une trêve de 48 heures négociée entre Moscou et Kiev a débuté, bien que précédée par des bombardements intenses de part et d'autre.",
-      "paragraphs": [
-        "Une trêve du Nouvel An entre les forces russes et ukrainiennes est entrée en vigueur, devant s'étendre jusqu'au soir du 1er janvier afin de marquer une pause dans les hostilités de fin d'année.",
-        "Les heures précédant le cessez-le-feu ont toutefois été le théâtre d'intenses frappes aériennes et d'artillerie, témoignant de la fragilité de cet accord temporaire de désescalade.",
-        "Les autorités des deux pays ont d'ores et déjà prévenu qu'elles exerceraient leur droit de réplique immédiate en cas de non-respect de la trêve par le camp adverse."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T22:19:08Z",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/1YHUYhNeTuPSohhl92YFlJh3vvM/0x572:5499x3666/432x243/filters:format(jpg)/2026/12/30/6b3582201aa61033711710.jpg"
-    },
-    {
-      "id": "pnews-c93cb1d9a537",
-      "title": "Trump signe une loi interdisant les paris sur la guerre et la mort aux États-Unis",
-      "summary": "La législation américaine serre la vis sur les marchés de prédiction en ligne après des polémiques liées à des parieurs avertis.",
-      "paragraphs": [
-        "Face aux vives critiques soulevées par des paris lucratifs enregistrés sur des plateformes comme Polymarket juste avant des frappes militaires américaines, une nouvelle loi a été promulguée pour interdire formellement les paris spéculatifs sur les conflits armés et les décès.",
-        "Cette mesure vise à contrer les risques croissants de délits d'initiés et à moraliser des marchés alternatifs dont la croissance rapide échappait jusqu'ici aux garde-fous réglementaires traditionnels de Wall Street."
-      ],
-      "author": "Cointelegraph by Isabelle Castro",
-      "sourceName": "Cointelegraph",
-      "sourceShort": "CT",
-      "sourceColor": "#B8860B",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T22:11:27Z",
-      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg"
-    },
-    {
-      "id": "pnews-3ce7a25722ce",
-      "title": "Entrée en vigueur de la loi anti-fraude sur les allocations chômage",
-      "summary": "Le texte adopté en juin dernier interdit désormais formellement le cumul de revenus illicites avec les prestations sociales.",
-      "paragraphs": [
-        "La nouvelle législation visant à renforcer la lutte contre la fraude aux prestations sociales est entrée en application, modifiant les règles d'attribution du chômage.",
-        "Désormais, les demandeurs d'emploi qui perçoivent des revenus issus d'activités illicites s'exposent à une réduction directe et proportionnelle du montant de leurs allocations.",
-        "Cette mesure entend durcir les contrôles croisés entre les services fiscaux, judiciaires et les organismes sociaux pour préserver l'intégrité du système d'indemnisation."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 6.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T22:36:51Z",
-      "url": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/Xsjji1gXYM8akon7QNQC0P0ypzM/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/30/6b3587596a83a962283460.jpg"
-    },
-    {
-      "id": "pnews-5f26196d9248",
-      "title": "Entrée en vigueur de la trêve du Nouvel An en Ukraine malgré des frappes de dernière minute",
-      "summary": "Un cessez-le-feu de 48 heures parrainé par les États-Unis a débuté sur la ligne de front, précédé par des tirs meurtriers dans l'oblast de Louhansk.",
-      "paragraphs": [
-        "La période de cessez-le-feu, censée apporter un répit temporaire aux populations civiles des zones de combat, a été précédée par des affrontements particulièrement violents. Les autorités prorusses locales ont notamment déploré des victimes civiles suite à des tirs d'artillerie ukrainiens.",
-        "Malgré ces violences de dernière minute, les deux belligérants ont officiellement validé cette deuxième trêve négociée pour les fêtes de fin d'année, tout en menaçant de riposter immédiatement en cas de violation avérée du pacte."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T21:26:54Z",
-      "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-des-morts-signales-juste-avant-dans-l-oblast-occupe-de-louhansk_6825724_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/30/616/0/8251/4125/644/322/60/0/a53e2a5_ftp-1-3rhcsgizjrel-3d2d9f927ad44944996bca0702edee39-1-c665afa80dd24a2a813239e781cd98a9.jpg"
-    },
-    {
-      "id": "pnews-3d97dbce5bdb",
-      "title": "Vague de cyberattaques sans précédent contre les institutions françaises",
-      "summary": "Après le ministère de l'Intérieur, les sites de l'Assemblée nationale et des élections législatives sont la cible de hackers.",
-      "paragraphs": [
-        "La France fait face à une recrudescence spectaculaire d'actes de malveillance informatique visant directement ses infrastructures étatiques et démocratiques. Le Premier ministre Sébastien Lecornu a qualifié cette campagne de vagues de cyberattaques d'une intensité inédite.",
-        "Face à la vulnérabilité apparente des portails institutionnels, les agences gouvernementales de cybersécurité renforcent en urgence les protocoles de défense pour contrer ces intrusions répétées et protéger la souveraineté numérique du pays."
-      ],
-      "author": "Cécile GALLUCCIO",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-30T20:54:23Z",
-      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
-      "imageUrl": "https://s.france24.com/media/display/54544074-0491-11f2-920c-dda51d11c6f2/w:1024/p:16x9/FR-20261230-210323-210823-CS.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2027-01-01-midday",
+      "date": "2027-01-01",
+      "slot": "midday",
+      "slotLabel": "Point de Midi",
+      "generatedAt": "2027-01-01T19:24:19Z",
+      "generatedAtParis": "01/01/2027 20:24",
+      "headline": "Édition Point de Midi : Tempêtes, records technologiques et sécurité numérique en 2027",
+      "highlights": [
+        "Tempête Eric : plus de 500 000 foyers privés d'électricité et vigilance renforcée en France.",
+        "IA & Tech : record historique pour les exportations de la Corée du Sud portées par l'intelligence artificielle.",
+        "Cybersécurité : Anthropic admet une fuite de données de ses utilisateurs vers une plateforme de prévention."
+      ],
+      "articles": [
+        {
+          "id": "pnews-6ec2b967514d",
+          "title": "Tempête Eric : plus de 550 000 foyers privés d’électricité en France",
+          "summary": "Une soixantaine de départements sont placés en vigilance orange, tandis que les Landes et la Gironde passent au rouge face aux vents violents.",
+          "paragraphs": [
+            "La tempête Eric frappe durement l'Hexagone en ce début d'année 2027, provoquant des dégâts matériels importants et d'importantes coupures de courant. Près de 550 000 foyers se retrouvent privés d'électricité selon les derniers bilans communiqués par les autorités.",
+            "Le gouvernement a immédiatement appelé à la plus grande prudence dans l'ensemble des départements touchés. Une soixantaine de territoires ont été placés en vigilance orange, et le niveau rouge a été activé pour les départements des Landes et de la Gironde.",
+            "Les conditions météorologiques extrêmes perturbent également les transports terrestres et augmentent considérablement les risques d'avalanches sur le massif alpin, nécessitant une mobilisation générale des services de secours et des gestionnaires de réseaux."
+          ],
+          "author": "Rédaction Le Monde",
+          "sourceName": "Le Monde",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 9.2,
+          "isBreaking": true,
+          "publishedAt": "2027-01-01T17:51:16Z",
+          "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-gironde-et-les-landes-sont-passes-en-vigilance-rouge-pluie-inondation-des-craintes-autour-des-deplacements-des-vacanciers-en-montagne_6827295_3244.html",
+          "imageUrl": "https://img.lemde.fr/2027/01/01/500/0/6000/3000/644/322/60/0/1458a4f_ftp-1-99frppumotpk-afp-e3t48y8.jpg"
+        },
+        {
+          "id": "pnews-62432869e79b",
+          "title": "Records historiques pour les exportations sud-coréennes grâce à l'IA",
+          "summary": "Portées par l'essor des champions technologiques, les exportations de la Corée du Sud ont atteint 141 milliards de dollars.",
+          "paragraphs": [
+            "L'économie sud-coréenne confirme sa position de superpuissance technologique en enregistrant une performance historique en décembre. Ses exportations ont plus que doublé en un an pour s'établir à 141 milliards de dollars.",
+            "Selon les données communiquées par le ministère du Commerce, cette dynamique spectaculaire est directement tirée par la demande mondiale pour les puces et les solutions liées à l'intelligence artificielle.",
+            "Grâce à cette croissance exponentielle, la Corée du Sud pourrait rapidement prétendre au rang de quatrième exportateur mondial, redéfinissant les équilibres économiques en Asie et sur la scène internationale."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.8,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T18:31:38Z",
+          "url": "https://www.bfmtv.com/economie/international/elles-ont-plus-que-double-en-un-an-pour-atteindre-141-milliards-de-dollars-portees-par-les-champions-de-l-ia-les-exportations-de-la-coree-du-sud-ont-signe-un-nouveau-record-en-decembre_AD-202701010320.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9K6E6rujxG04cMjxmHw-RhbnGmo=/49x2:1201x650/800x0/images/-160448.jpg"
+        },
+        {
+          "id": "pnews-0897eed15c39",
+          "title": "Anthropic admet avoir partagé des titres de chats Claude avec Sift",
+          "summary": "L'entreprise d'IA a reconnu une transmission non intentionnelle de données de conversations et de projets pendant plus de deux ans.",
+          "paragraphs": [
+            "Nouvelle secousse pour la gouvernance des données dans l'intelligence artificielle générative. Anthropic a publiquement admis avoir transmis par inadvertance des titres de chats, de projets et d'artefacts à la plateforme de prévention des fraudes Sift.",
+            "Cette fuite involontaire s'est prolongée pendant plus de deux ans à l'insu des utilisateurs. L'entreprise a concédé que son prestataire n'avait aucun besoin légitime de traiter l'ensemble de ces informations sensibles.",
+            "Cet incident relance les débats sur la stricte confidentialité des échanges menés avec les assistants conversationnels, obligeant les acteurs du secteur à renforcer d'urgence leurs audits de conformité et de sécurité."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.7,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T10:32:44Z",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg"
+        },
+        {
+          "id": "pnews-fc69536fe8dd",
+          "title": "Controverse autour de l'entrée d'Israël au conseil d'Unicef",
+          "summary": "Israël siège pour un an au conseil d'administration de l'agence onusienne, une décision fortement critiquée au regard du bilan humanitaire.",
+          "paragraphs": [
+            "L'entrée d'Israël au conseil d'administration de l'Unicef pour une durée d'un an, effective dès ce 1er janvier 2027, suscite de vives polémiques sur la scène diplomatique internationale.",
+            "Plusieurs organisations et observateurs rappellent le lourd tribut payé par les civils et les enfants à Gaza, pointant du doigt les opérations militaires menées depuis le déclenchement du conflit.",
+            "Cette nomination au sein de l'agence de protection de l'enfance de l'ONU met en lumière les tensions persistantes au sein des institutions multilatérales quant à la gestion des crises humanitaires."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T19:07:53Z",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
+          "imageUrl": "https://img.lemde.fr/2027/01/01/450/0/5395/2697/644/322/60/0/0ea11e7_upload-1-nczcifdzp7yy-afp-20261013-d33y2dx-v2-highres-topshotpalestinianisraelconflictgaza.jpg"
+        },
+        {
+          "id": "pnews-c6fd94d5401c",
+          "title": "Entrée en vigueur des nouvelles lois sur la tech et l'IA en 2027",
+          "summary": "De nombreuses juridictions appliquent de nouvelles règles strictes pour limiter les risques liés aux réseaux sociaux et aux modèles d'IA.",
+          "paragraphs": [
+            "Le paysage numérique mondial entame l'année 2027 sous le signe d'une régulation accrue. De nouvelles législations entrent en vigueur dans plusieurs États pour encadrer plus sévèrement l'usage de l'intelligence artificielle et des plateformes sociales.",
+            "Parmi les mesures phares figurent l'interdiction des fils d'actualité algorithmiques pour les mineurs, des exigences renforcées de transparence pour les concepteurs de modèles frontières, ainsi que des restrictions sur les deepfakes non divulgués.",
+            "Ces dispositions visent à endiguer la crise de la santé mentale en ligne et à maîtriser la hausse des coûts énergétiques colossaux induits par les infrastructures de calcul intensif."
+          ],
+          "author": "Hayden Field",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.4,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T13:00:00Z",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-cfcdfd0db795",
+          "title": "Hausse de la TVA sur les abonnements TV : les tarifs de Ligue 1+ s'envolent",
+          "summary": "L'adoption du budget 2027 acte le passage de la TVA de 10% à 20% sur les chaînes payantes, entraînant une révision immédiate des prix.",
+          "paragraphs": [
+            "Les abonnés aux chaînes de télévision payantes et aux plateformes de streaming sportif découvrent de nouveaux tarifs en ce premier jour de l'année. La hausse de la TVA de 10% à 20%, actée par le budget 2027 adopté fin décembre, est désormais répercutée.",
+            "Des services comme Ligue 1+ ou DAZN ont ainsi officialisé la révision à la hausse de leurs offres pour compenser ce doublement de la fiscalité sur les services audiovisuels payants.",
+            "Cette augmentation du coût des abonnements intervient dans un contexte de pouvoir d'achat sous tension, risquant de peser sur la consommation des foyers français en matière de divertissement."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T17:06:55Z",
+          "url": "https://www.franceinfo.fr/sports/apres-le-doublement-de-la-tva-sur-les-abonnements-aux-chaines-payantes-a-partir-du-1er-janvier-les-tarifs-de-ligue-1-et-dazn-revises-a-la-hausse_8352692.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/5BR8IdhEYLwGTEI7E6GGJxetd3k/0x122:3150x1893/432x243/filters:format(jpg)/2026/10/08/6ac773bce2354394821580.jpg"
+        },
+        {
+          "id": "pnews-37da5fe4d15b",
+          "title": "Le secteur financier suisse face au chômage et à la menace de l'IA",
+          "summary": "Le chômage bancaire atteint un pic de trente ans en Suisse, pris en étau entre restructurations et automatisation technologique.",
+          "paragraphs": [
+            "La puissante place financière helvétique traverse une passe difficile en ce début d'année 2027. Le taux de chômage dans le secteur bancaire et financier a atteint son plus haut niveau depuis plus de trente ans.",
+            "Les professionnels subissent les contrecoups combinés des vastes plans de restructurations consécutifs à l'absorption de Crédit Suisse par UBS, ainsi que de l'accélération de l'intelligence artificielle.",
+            "La Suisse apparaît aujourd'hui comme l'un des pays les plus exposés à l'automatisation des tâches administratives et analytiques, remettant en question le modèle traditionnel de l'emploi bancaire."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 7.9,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T15:09:15Z",
+          "url": "https://www.bfmtv.com/economie/international/le-taux-de-chomage-dans-le-secteur-financier-est-au-plus-haut-depuis-plus-de-30-ans-apres-avoir-subi-le-naufrage-de-credit-suisse-les-banquiers-helvetiques-en-premiere-ligne-face-a-l-essor-de-l-intelligence-artificielle_AN-202701010262.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/sYngWqhs1hkrlWj5nvKxkW9qJTg=/0x53:1024x629/800x0/images/UBS-Credit-Suisse-1600536.jpg"
+        },
+        {
+          "id": "pnews-8b38d9f6c310",
+          "title": "CISA ordonne aux agences fédérales de corriger d'urgence une faille critique",
+          "summary": "La vulnérabilité baptisée Halo2Shell fait l'objet d'exploitations actives, contraignant Washington à imposer un correctif immédiat.",
+          "paragraphs": [
+            "L'agence américaine de cybersécurité (CISA) a émis une directive impérative enjoignant les agences fédérales de patcher sans délai une faille de sécurité critique identifiée dans la plateforme HaloPSA.",
+            "Référencée sous l'identifiant CVE-2026-160777 et surnommée « Halo2Shell », cette vulnérabilité affiche un score CVSS particulièrement élevé de 9,3 et est activement ciblée par des groupes de pirates informatiques.",
+            "Cette alerte souligne la persistance des menaces ciblant les logiciels de gestion informatique d'entreprise, nécessitant une réactivité maximale des équipes de sécurité pour éviter des compromissions en cascade."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T05:47:13Z",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg"
+        },
+        {
+          "id": "pnews-e1cdb0fd4de7",
+          "title": "Kiev célèbre un Nouvel Entre gravité et résistance ukrainienne",
+          "summary": "Entre bombardements russes et couvre-feu, les habitants de la capitale ukrainienne ont partagé un réveillon marqué par la résilience.",
+          "paragraphs": [
+            "À Kiev, la transition vers l'année 2027 s'est opérée dans une atmosphère singulière, oscillant entre le recueillement dans les cimetières pour honorer les soldats tombés au front et la résistance festive dans les clubs technos.",
+            "La capitale ukrainienne, plongée régulièrement dans le noir par les récents bombardements massifs, tente de maintenir un semblant de vie quotidienne malgré près de cinq années de guerre destructrice.",
+            "Les habitants affichent une détermination farouche mais teintée d'une profonde fatigue, conscients des défis immenses qui les attendent face à une pression militaire russe qui ne faiblit pas."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.1,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T19:00:13Z",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html",
+          "imageUrl": "https://img.lemde.fr/2027/01/01/1090/0/6239/3119/644/322/60/0/22513bb_upload-1-hqk4g94jixss-sitararajh-lemonde-45.jpg"
+        },
+        {
+          "id": "pnews-b9e991443f39",
+          "title": "L'année charnière de l'IA physique et ses premiers signaux de ralentissement",
+          "summary": "L'intelligence artificielle incarnée et robotique transforme l'industrie et la défense tout en révélant de premiers défis d'infrastructure.",
+          "paragraphs": [
+            "L'année écoulée a consacré l'essor fulgurant de l'intelligence artificielle physique, combinant robotique avancée et modèles décisionnels pour transformer en profondeur les chaînes d'approvisionnement et le secteur de la défense.",
+            "Cependant, ce dynamisme s'accompagne désormais de signaux d'alerte quant à une possible décélération des investissements ou des goulets d'étranglement matériels.",
+            "Les analystes surveillent de près la capacité des industriels à pérenniser cette transition technologique sans heurter les limites énergétiques et logistiques globales."
+          ],
+          "author": "Jeremy Hsu",
+          "sourceName": "Ars Technica",
+          "sourceShort": "ARS",
+          "sourceColor": "#D94E1F",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 7.8,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T12:00:59Z",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-evening",
       "date": "2027-01-01",
