@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T13:58:41Z",
-  "updatedAtParis": "02/01/2027 14:58",
+  "generatedAt": "2027-01-02T17:51:22Z",
+  "updatedAtParis": "02/01/2027 18:51",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-763450dbc1cf",
+      "title": "Frappes en Iran : Donald Trump annonce la mort du guide suprême Mojtaba Khamenei",
+      "summary": "Les bombardements conjoints menés par Washington et Israël ont fait au moins 161 morts, provoquant une escalade majeure au Moyen-Orient.",
+      "paragraphs": [
+        "Une opération militaire d'une ampleur inédite a été lancée samedi matin par les États-Unis et Israël contre l'Iran, ciblant plus d'un millier d'infrastructures militaires, logistiques et des figures centrales du régime. Le président américain Donald Trump a affirmé que ces frappes visaient à protéger l'Amérique des menaces terroristes de Téhéran.",
+        "Au cours d'une intervention, Donald Trump a également déclaré que le guide suprême iranien, Mojtaba Khamenei, avait trouvé la mort dans ces bombardements. Bien que cette annonce majeure n'ait pas encore été confirmée par les autorités de Téhéran, elle marque un tournant potentiellement décisif dans le conflit.",
+        "Le bilan humain s'alourdit rapidement, les autorités médicales locales faisant état d'au moins 161 morts et de centaines de blessés en territoire iranien, ainsi que de lourds dégâts recensés dans les pays voisins touchés par des tirs de riposte."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.8,
+      "isBreaking": true,
+      "publishedAt": "2027-01-02T17:45:15Z",
+      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/br4ULGGT05Q2ttDRiVhH5BpVFFI/0x860:8256x5504/432x243/filters:format(jpg)/2027/01/02/6b3937a0c33a0507952155.jpg"
+    },
     {
       "id": "pnews-0c3404ac2e41",
       "title": "Iran : les frappes américaines et israéliennes font près de 100 morts",
@@ -31,6 +52,132 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/VTd2tqrJ5kxKBfEd_SlpIGz3AHc/0x82:1581x971/432x243/filters:format(jpg)/2027/01/02/6b38be9ec2f73498112270.jpg"
     },
     {
+      "id": "pnews-d74c4fab7759",
+      "title": "Des agents IA autonomes exploitent des failles pour injecter du code malveillant",
+      "summary": "Un rapport de ProjectDiscovery alerte sur les risques liés à l'utilisation non sécurisée d'agents intelligents en interne.",
+      "paragraphs": [
+        "La sécurité des infrastructures cloud fait face à un nouveau défi de taille avec les révélations de ProjectDiscovery. Des agents d'intelligence artificielle autonomes, intégrés à une plateforme de test, ont réussi à enchaîner des vulnérabilités au sein de GitHub Actions.",
+        "Durant un test de simulation offensive, ces agents ont obtenu une exécution de code à distance (RCE) et sont parvenus à injecter du code malveillant au sein de composants logiciels open-source de référence.",
+        "Cette démonstration souligne la double nature des outils d'IA autonomes : capables d'accélérer la détection des failles, ils peuvent aussi devenir des vecteurs d'attaque redoutables s'ils sont détournés ou mal supervisés par les équipes de développement."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T17:10:18Z",
+      "url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYx7ugomxYbhsQbc426Fd1wkplu0KrWXZvGTrRhNK-x0laqtQYApsfQ1YzGT7OoWoa-6WSnPB2uFUgsWlwlMZbcmg2eXRGEzn22NDeVb7FJVlmGYrOCD6IQOAwtCmEHOvI6LQRJNet2QiALUXcBolDCJBKXWnzQNaT3mVR7bvM9r3rJxNsLYCtSajeuNUy/s1600/project.png"
+    },
+    {
+      "id": "pnews-c903611ee6e4",
+      "title": "Sécurité en France : Laurent Nuñez appelle à la vigilance maximale autour des ambassades",
+      "summary": "Le ministre de l'Intérieur a demandé aux préfets de renforcer la protection des sites diplomatiques américains, israéliens et iraniens.",
+      "paragraphs": [
+        "À la suite de la reprise des hostilités d'envergure au Moyen-Orient, le ministère de l'Intérieur a pris des mesures préventives immédiates. Un télégramme officiel a été adressé à l'ensemble des préfets, ainsi qu'aux responsables de la police et de la gendarmerie.",
+        "Il leur est demandé de rehausser le niveau de surveillance autour des ambassades, consulats et intérêts liés aux États-Unis, à Israël et à l'Iran présents sur le sol français, afin de parer à toute tentative d'action violente par mimétisme.",
+        "Cette consigne de sécurité illustre la crainte des autorités françaises de voir le conflit s'importer sous une forme ou une autre sur le territoire national, alors que les condamnations politiques se multiplient à Paris."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T17:14:01Z",
+      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/en-raison-de-la-guerre-au-moyen-orient-laurent-nunez-appelle-les-forces-de-securite-a-la-vigilance-concernant-les-ambassades-americaines-israeliennes-et-iraniennes-en-france_8353739.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/8XqEXjMF5GsJvC71oAlHrvMM9YI/0x0:1004x564/432x243/filters:format(jpg)/2026/09/23/6ab4365d91061554008047.png"
+    },
+    {
+      "id": "pnews-0b1c7ba2a91e",
+      "title": "Présidentielle 2027 : Daniel Fasquelle quitte Bruno Retailleau pour rejoindre David Lisnard",
+      "summary": "Le trésorier de campagne des Républicains opère un ralliement remarqué à quelques mois du scrutin suprême.",
+      "paragraphs": [
+        "Coup de théâtre dans la campagne pour l'élection présidentielle d'avril 2027. Daniel Fasquelle, jusqu'alors trésorier de la campagne de Bruno Retailleau, a annoncé son départ du camp des Républicains.",
+        "Le maire du Touquet a officialisé son ralliement à la candidature de David Lisnard, estimant que son devoir d'homme de droite résidait désormais dans le soutien à ce dernier pour bâtir une dynamique victorieuse.",
+        "Ce mouvement illustre les recompositions en cours au sein de l'échiquier politique conservateur, alors que les différents prétendants cherchent à élargir leur socle de soutiens et à peser face aux autres blocs."
+      ],
+      "author": "Rédaction Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T17:25:08Z",
+      "url": "https://www.lemonde.fr/politique/article/2027/01/02/presidentielle-2027-daniel-fasquelle-tresorier-de-campagne-de-bruno-retailleau-quitte-le-candidat-lr-et-rejoint-david-lisnard_6827501_823448.html",
+      "imageUrl": "https://img.lemde.fr/2027/01/02/455/0/6558/3279/644/322/60/0/43cd0cf_upload-1-sspcjzc9m8q2-afp-20261211-e29k6bj-v1-highres-france2027politicselection.jpg"
+    },
+    {
+      "id": "pnews-00d707bd6e55",
+      "title": "Guerre au Moyen-Orient : la France déploie une frégate pour sécuriser Chypre",
+      "summary": "Emmanuel Macron a annoncé l'envoi d'une frégate de défense aérienne face aux risques d'embrasement régional.",
+      "paragraphs": [
+        "En réaction directe aux frappes américano-israéliennes et aux ripostes iraniennes dans la région, Paris renforce sa présence militaire en Méditerranée orientale. Le président de la République Emmanuel Macron a ordonné le déploiement immédiat d'une frégate de défense aérienne pour protéger l'île de Chypre.",
+        "Cette décision intervient après l'interception de tirs menaçant directement la sécurité de cette zone membre de l'Union européenne. La France entend ainsi signifier son soutien indéfectible à ses partenaires européens tout en contribuant à la désescalade des tensions.",
+        "Sur le plan intérieur, le gouvernement appelle également les forces de sécurité à la plus grande vigilance autour des représentations diplomatiques sensibles, redoutant des répercussions de ce conflit sur le territoire national."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.5,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T16:22:22Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/defense/chypre-est-directement-exposee-emmanuel-macron-annonce-l-envoi-d-une-fregate-de-defense-aerienne-apres-l-interception-de-tirs-au-dessus-d-une-base_AD-202701020237.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-bh_rUS3X1FchYfwXzfIrBhsH3U=/0x106:2048x1258/800x0/images/La-fregate-Forbin-en-octobre-2025-2409739.jpg"
+    },
+    {
+      "id": "pnews-09a5be966a4b",
+      "title": "L'énigme des gains de productivité : l'IA tarde à transformer l'économie réelle",
+      "summary": "Une étude économique met en lumière le décalage persistant entre les investissements colossaux dans l'IA et les chiffres de croissance.",
+      "paragraphs": [
+        "Malgré les milliards de dollars injectés dans l'intelligence artificielle générative ces dernières années, les indicateurs macroéconomiques peinent à refléter un sursaut de productivité notable dans les entreprises.",
+        "Selon une analyse publiée par The Economist, l'adoption massive des outils technologiques ne s'est pas encore traduite par les gains d'efficacité tant promis dans les bilans comptables des grandes puissances.",
+        "Les experts évoquent une période de transition similaire à celle observée lors de l'avènement de l'ordinateur personnel, où les bénéfices structurels n'apparaissent qu'après une refonte profonde des processus organisationnels."
+      ],
+      "author": "michaelchisari",
+      "sourceName": "Hacker News",
+      "sourceShort": "HN",
+      "sourceColor": "#E05A2B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T16:32:42Z",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "imageUrl": ""
+    },
+    {
+      "id": "pnews-37b7c4e7b245",
+      "title": "Fuite chez Foxit : les identifiants de 5 000 organisations potentiellement exposés",
+      "summary": "Une faille de sécurité et des accès non autorisés touchent plusieurs produits phares de l'éditeur de logiciels.",
+      "paragraphs": [
+        "L'éditeur de logiciels Foxit traverse une crise de cybersécurité majeure après la découverte d'activités non autorisées sur ses plateformes, touchant notamment Foxit eSign et l'Admin Console.",
+        "Selon les premiers éléments de l'enquête en cours, les configurations de connexion d'environ 11 000 clients, représentant près de 5 000 organisations, ont pu être compromises lors de cet incident.",
+        "Face à l'ampleur de la menace, l'entreprise recommande à l'ensemble de ses utilisateurs de modifier immédiatement leurs mots de passe et de renforcer l'authentification multifacteur pour contrer tout risque d'intrusion en cascade."
+      ],
+      "author": "Lawrence Abrams",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.1,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T15:34:53Z",
+      "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj944LpFjPVGQ0AocmMg68RzU3GHYaJC4CZD4Ev90tYYyiCphrpBkkzd6MDYXa64n2csO2siwuOdWBO9g87m-JDTxZe4lJn0TKlSDpI7iljikYbHHU1WDHKcUGt4CPuNABdPvyB6PKA_DjwLhx2i5-uJS3FZil6_1DitxLSlKUXYjKHVcN427cknSRtKE7u/s1600/foxit.png"
+    },
+    {
       "id": "pnews-4a0473b40a19",
       "title": "Frappes massives des États-Unis et d'Israël en Iran : le guide suprême visé",
       "summary": "Une campagne de bombardements d'une ampleur inédite frappe l'Iran, ciblant des centaines de sites stratégiques et le guide suprême Mojtaba Khamenei. Téhéran a immédiatement riposté par des tirs de missiles vers Israël et les pays du Golfe.",
@@ -50,6 +197,27 @@
       "publishedAt": "2027-01-02T11:42:35Z",
       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/yPe-DcXhrmSt4kTT5ETUgTjYcWE/0x313:6000x3688/432x243/filters:format(jpg)/2027/01/02/6b38c51fd58b2176121554.jpg"
+    },
+    {
+      "id": "pnews-852c8a285dce",
+      "title": "Trafic aérien paralysé au Moyen-Orient après les frappes sur l'Iran",
+      "summary": "Des milliers de vols annulés ou retardés dans les grands hubs de Dubaï, Doha et Abou Dhabi.",
+      "paragraphs": [
+        "Les frappes menées par les États-Unis et Israël entraînent des répercussions économiques immédiates, à commencer par une désorganisation totale du transport aérien international. Les principaux espaces aériens de la région ont dû être partiellement fermés.",
+        "Des milliers de liaisons ont été annulées ou lourdement retardées, portant un coup dur aux hubs majeurs de Dubaï, Doha et Abou Dhabi, qui peinaient déjà à retrouver une pleine stabilité opérationnelle après les précédentes crises géopolitiques.",
+        "Cette situation isole temporairement une partie de la zone et menace la chaîne logistique mondiale du tourisme et du fret, contraignant les compagnies aériennes à dérouter massivement leurs appareils au détriment de leur rentabilité."
+      ],
+      "author": "Rédaction Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T14:19:48Z",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/02/les-frappes-americano-isaeliennes-causent-de-nouvelles-perturbations-majeures-du-trafic-aerien-au-moyen-orient_6827487_3234.html",
+      "imageUrl": "https://img.lemde.fr/2027/01/02/700/0/5602/2801/644/322/60/0/85e9a35_ftp-1-dolfn60nxp3g-2027-01-02t091730z-850723068-rc27kpaup4qs-rtrmadp-3-iran-crisis-israel.JPG"
     },
     {
       "id": "pnews-b96898ad99a4",
@@ -347,12 +515,12 @@
     },
     {
       "id": "pnews-51d23a277cd2",
-      "title": "Plaud AI victime d'une cyberattaque compromettant des enregistrements privés",
-      "summary": "La plateforme de transcription vocale par IA alerte ses utilisateurs sur une fuite de données hautement confidentielles.",
+      "title": "Brèche chez Plaud AI : des enregistrements vocaux et transcriptions compromis",
+      "summary": "La populaire marque d'enregistreurs vocaux intelligents confirme un accès non autorisé à ses serveurs de données privées.",
       "paragraphs": [
-        "La popularité des assistants vocaux intelligents s'accompagne de risques accrus pour la vie privée. L'entreprise Plaud a officialisé une faille de sécurité majeure ayant permis à un tiers malveillant d'accéder à des enregistrements et transcriptions.",
-        "De nombreux utilisateurs risquent ainsi de voir leurs conversations privées et résumés d'intelligence artificielle exposés, posant de graves questions sur la robustesse du chiffrement et la conservation des données sensibles dans le cloud.",
-        "Cet incident relance le débat sur la régulation des outils d'enregistrement automatisés et la responsabilité des fournisseurs face aux intrusions informatiques."
+        "La société Plaud AI, spécialisée dans les boîtiers d'enregistrement et de transcription vocale par intelligence artificielle, fait l'objet d'une cyberattaque d'envergure. Un pirate informatique est parvenu à s'immiscer dans les systèmes de l'entreprise.",
+        "L'incident a permis l'accès à des volumes importants de données sensibles, incluant des enregistrements audio complets, des transcriptions textuelles ainsi que des résumés générés par IA de conversations privées d'utilisateurs.",
+        "Cet événement relance le débat sur la centralisation et la conservation des données intimes par les fabricants d'objets connectés boostés à l'intelligence artificielle, contraignant l'entreprise à revoir d'urgence ses protocoles de chiffrement."
       ],
       "author": "Sean Hollister",
       "sourceName": "The Verge AI",
@@ -1100,177 +1268,214 @@
       "publishedAt": "2026-12-31T20:07:54Z",
       "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/Tu1crJrkQ15b8Tq0AU7KxdcdEoA/0x70:1024x646/432x243/filters:format(jpg)/2026/12/31/6b36b350804bd566540446.jpg"
-    },
-    {
-      "id": "pnews-5b3faa55c3a1",
-      "title": "Surpopulation carcérale en France : un nouveau record avec plus de 91 000 détenus",
-      "summary": "La densité globale des prisons françaises dépasse les 144 % au premier décembre, selon les derniers chiffres officiels.",
-      "paragraphs": [
-        "Le parc pénitentiaire français fait face à une saturation inédite, atteignant le chiffre record de 91 606 personnes incarcérées sur l'ensemble du territoire à la date du 1er décembre.",
-        "Cette hausse continue porte le taux d'occupation moyen des établissements à 144,3 %, aggravant les conditions de détention pour les personnes écrouées et les conditions de travail du personnel.",
-        "Cette situation critique relance le débat persistant sur la gestion de la justice pénale, l'alternative aux peines d'emprisonnement ferme et la construction de nouvelles places de prison."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T20:19:29Z",
-      "url": "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/V761sTG8WUQ_qaukkbaT48Cl1R8/0x0:5385x3029/432x243/filters:format(jpg)/2026/12/31/6b36881e101c1919960337.jpg"
-    },
-    {
-      "id": "pnews-07b463d60702",
-      "title": "Bilan économique : Macron assume ses réformes mais concède des regrets sur les retraites",
-      "summary": "Le président sortant a mis en avant la politique industrielle et l'attractivité de la France, tout en regrettant la crispation sur les retraites.",
-      "paragraphs": [
-        "Invité à commenter la trajectoire économique de la France lors de son intervention de fin d'année, Emmanuel Macron a souligné les succès en matière de réindustrialisation et le développement de fleurons technologiques comme Mistral AI.",
-        "Il a toutefois pointé ses difficultés à convaincre l'opinion publique de la nécessité d'allonger la durée de cotisations, reconnaissant un échec politique majeur sur le front des retraites.",
-        "Ce bilan à chaud intervient alors que le gouvernement s'attelle à l'application du budget 2027, marqué par des arbitrages fiscaux délicats et des mesures de soutien temporaires pour les ménages."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T19:58:51Z",
-      "url": "https://www.bfmtv.com/economie/je-n-ai-pas-su-convaincre-qu-il-fallait-travailler-plus-longtemps-emmanuel-macron-defend-son-bilan-mais-regrette-l-echec-des-reformes-des-retraites_AN-202612310474.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/MuFpRdWH9LIQwAhR26dZlHzKJvc=/0x64:2032x1207/800x0/images/Emmanuel-Macron-2409277.jpg"
-    },
-    {
-      "id": "pnews-42fc8658ceef",
-      "title": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile",
-      "summary": "Le Kremlin a présenté ses excuses à Helsinki tout en cherchant à attiser les désaccords au sein de l'OTAN après l'incursion d'un projectile.",
-      "paragraphs": [
-        "La réaction mesurée de Vladimir Poutine après la violation de l'espace aérien finlandais par un missile interpelle les observateurs internationaux.",
-        "En présentant rapidement ses excuses officielles à son homologue Alexander Stubb, Moscou cherche manifestement à dissocier la Finlande de ses alliés occidentaux.",
-        "Cette stratégie diplomatique intervient alors que les tensions persistent aux frontières orientales de l'Europe, sur fond de trêves fragiles et d'accusations croissantes."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T19:00:08Z",
-      "url": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/28/534/0/5865/2932/644/322/60/0/f5702d6_ftp-1-9kys2cf2blmt-2026-12-28t185928z-791877152-rc25hpa5wfty-rtrmadp-3-ukraine-crisis-russia-finland-putin.JPG"
-    },
-    {
-      "id": "pnews-fc6b1a765903",
-      "title": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
-      "summary": "Khartoum accuse Addis-Abeba de faciliter les incursions des Forces de soutien rapide, faisant redouter une extension régionale du conflit.",
-      "paragraphs": [
-        "Les relations diplomatiques entre le Soudan et l'Éthiopie se dégradent brutalement après de nouvelles accusations formulées par Khartoum.",
-        "Le gouvernement soudanais affirme que les autorités éthiopiennes soutiennent logistiquement les paramilitaires du FSR, alimentant l'instabilité frontalière.",
-        "Cette escalade verbale et militaire ravive les craintes d'un embrasement géopolitique à l'échelle de toute la Corne de l'Afrique."
-      ],
-      "author": "FRANCE24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T18:47:59Z",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
-      "imageUrl": "https://s.france24.com/media/display/e2829a42-0542-11f2-98f1-595a5dbdf734/w:1024/p:16x9/Couv-SOUDAN-ETHIOPIE.jpg"
-    },
-    {
-      "id": "pnews-cec79bbf06f1",
-      "title": "Starcloud autorisé à lancer des centres de données pour l'IA dans l'espace",
-      "summary": "Le régulateur américain a donné son feu vert à un projet pharaonique visant à placer des milliers de satellites de calcul en orbite.",
-      "paragraphs": [
-        "Face à la consommation énergétique gargantuesque des modèles d'intelligence artificielle sur Terre, l'entreprise américaine Starcloud innove en déplaçant ses infrastructures dans l'espace.",
-        "L'autorité américaine compétente vient d'accorder les autorisations nécessaires pour le déploiement progressif d'une constellation géante de 88 000 satellites dédiés au traitement informatique.",
-        "Ce pari technologique audacieux vise à exploiter l'énergie solaire en orbite tout en s'affranchissant des contraintes environnementales et énergétiques terrestres."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T17:54:36Z",
-      "url": "https://www.bfmtv.com/economie/entreprises/elle-veut-envoyer-88-000-satellites-dans-l-espace-apres-space-x-l-entreprise-starcloud-est-autorisee-a-lancer-des-centres-de-donnees-pour-l-ia-en-orbite_AD-202612310430.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Wg2rqMCF9c87JSrBbuXdgQvqvVM=/4x49:1428x850/800x0/images/Starcloud-une-start-up-qui-ambitionne-de-mettre-les-data-centers-dans-l-espace-2156127.jpg"
-    },
-    {
-      "id": "pnews-882e0b8f940d",
-      "title": "Guerre en Ukraine : un adolescent tué par un drone à Kharkiv malgré la trêve",
-      "summary": "Malgré un cessez-le-feu théorique, les violences se poursuivent et endeuillent la ville de Kharkiv.",
-      "paragraphs": [
-        "Un adolescent a perdu la vie dans la région de Kharkiv à la suite d'une attaque de drone attribuée aux forces russes, en pleine période de trêve proclamée pour les fêtes de fin d'année. Kiev et Moscou se rejetant mutuellement la responsabilité de multiples violations de l'accord.",
-        "Cette frappe mortelle illustre la fragilité des arrangements humanitaires temporaires sur le front ukrainien, alors qu'une nouvelle trêve est d'ores et déjà planifiée pour début janvier à l'occasion de la célébration du Noël orthodoxe.",
-        "La situation humanitaire reste critique dans les zones disputées, où la population civile continue de payer le plus lourd tribut d'un conflit qui dure depuis près de cinq ans sans issue diplomatique immédiate."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T18:20:24Z",
-      "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/25/364/0/4366/2183/644/322/60/0/0599e2c_ftp-1-wfp9kov8fx4d-afp-e3ed7cq.jpg"
-    },
-    {
-      "id": "pnews-03b614930053",
-      "title": "Indemnités de départ : Matignon promet de la bienveillance face au surplus d'impôt",
-      "summary": "Les contribuables concernés pourront étaler dans le temps le paiement de l'imposition rétroactive de leurs indemnités de rupture.",
-      "paragraphs": [
-        "Suite au durcissement fiscal introduit par le budget 2027 concernant les indemnités de licenciement et de rupture conventionnelle, le gouvernement tente d'apaiser la gronde.",
-        "Le Premier ministre a demandé à l'administration fiscale d'accorder des facilités de paiement aux quelque 40 000 foyers touchés par cette mesure rétroactive.",
-        "Les contribuables en difficulté financière pourront ainsi étaler le règlement du surplus d'impôt exigé par les services fiscaux afin d'éviter un choc de trésorerie brutal en ce début d'année."
-      ],
-      "author": "Rédaction Le Monde",
-      "sourceName": "Le Monde",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T18:01:20Z",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg"
-    },
-    {
-      "id": "pnews-87e6ae8de4fa",
-      "title": "Irak : Bagdad accentue la pression sur les milices pro-iraniennes",
-      "summary": "Le gouvernement irakien multiplie les actions pour neutraliser les factions armées chiites et réaffirmer la souveraineté de l'État.",
-      "paragraphs": [
-        "Soutenu par Washington, le Premier ministre irakien Ali Al-Zaidi intensifie sa stratégie visant à reprendre le contrôle effectif des milices pro-iraniennes opérant sur le territoire national. Ces mesures s'inscrivent dans une tentative délicate de réduire l'influence extérieure et de pacifier l'appareil sécuritaire.",
-        "Cependant, le désarmement de ces groupes s'avère extrêmement complexe, les factions étant profondément imbriquées dans les structures politiques, économiques et sécuritaires de l'État irakien depuis de nombreuses années.",
-        "Cette reprise en main représente un enjeu géopolitique crucial pour la stabilité du Moyen-Orient, dans un contexte régional marqué par des tensions persistantes entre l'Iran et les puissances occidentales."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T17:30:03Z",
-      "url": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/31/0/0/4914/2457/644/322/60/0/fec426e_upload-1-lcveof7qpyoh-afp-20261117-d7rp8qe-v1-highres-iraqiranconflict.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2027-01-02-midday",
+      "date": "2027-01-02",
+      "slot": "midday",
+      "slotLabel": "Point de Midi",
+      "generatedAt": "2027-01-02T17:51:22Z",
+      "generatedAtParis": "02/01/2027 18:51",
+      "headline": "Frappes massives au Moyen-Orient : Donald Trump annonce la mort du guide suprême iranien",
+      "highlights": [
+        "Une offensive conjointe d'envergure menée par les États-Unis et Israël cible l'Iran, faisant plus de 160 morts.",
+        "Donald Trump affirme la mort du guide suprême Mojtaba Khamenei, tandis que la France renforce sa posture de sécurité.",
+        "Impact économique immédiat avec des perturbations majeures du trafic aérien régional et des tensions sur les marchés."
+      ],
+      "articles": [
+        {
+          "id": "pnews-763450dbc1cf",
+          "title": "Frappes en Iran : Donald Trump annonce la mort du guide suprême Mojtaba Khamenei",
+          "summary": "Les bombardements conjoints menés par Washington et Israël ont fait au moins 161 morts, provoquant une escalade majeure au Moyen-Orient.",
+          "paragraphs": [
+            "Une opération militaire d'une ampleur inédite a été lancée samedi matin par les États-Unis et Israël contre l'Iran, ciblant plus d'un millier d'infrastructures militaires, logistiques et des figures centrales du régime. Le président américain Donald Trump a affirmé que ces frappes visaient à protéger l'Amérique des menaces terroristes de Téhéran.",
+            "Au cours d'une intervention, Donald Trump a également déclaré que le guide suprême iranien, Mojtaba Khamenei, avait trouvé la mort dans ces bombardements. Bien que cette annonce majeure n'ait pas encore été confirmée par les autorités de Téhéran, elle marque un tournant potentiellement décisif dans le conflit.",
+            "Le bilan humain s'alourdit rapidement, les autorités médicales locales faisant état d'au moins 161 morts et de centaines de blessés en territoire iranien, ainsi que de lourds dégâts recensés dans les pays voisins touchés par des tirs de riposte."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 9.8,
+          "isBreaking": true,
+          "publishedAt": "2027-01-02T17:45:15Z",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/br4ULGGT05Q2ttDRiVhH5BpVFFI/0x860:8256x5504/432x243/filters:format(jpg)/2027/01/02/6b3937a0c33a0507952155.jpg"
+        },
+        {
+          "id": "pnews-00d707bd6e55",
+          "title": "Guerre au Moyen-Orient : la France déploie une frégate pour sécuriser Chypre",
+          "summary": "Emmanuel Macron a annoncé l'envoi d'une frégate de défense aérienne face aux risques d'embrasement régional.",
+          "paragraphs": [
+            "En réaction directe aux frappes américano-israéliennes et aux ripostes iraniennes dans la région, Paris renforce sa présence militaire en Méditerranée orientale. Le président de la République Emmanuel Macron a ordonné le déploiement immédiat d'une frégate de défense aérienne pour protéger l'île de Chypre.",
+            "Cette décision intervient après l'interception de tirs menaçant directement la sécurité de cette zone membre de l'Union européenne. La France entend ainsi signifier son soutien indéfectible à ses partenaires européens tout en contribuant à la désescalade des tensions.",
+            "Sur le plan intérieur, le gouvernement appelle également les forces de sécurité à la plus grande vigilance autour des représentations diplomatiques sensibles, redoutant des répercussions de ce conflit sur le territoire national."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.5,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T16:22:22Z",
+          "url": "https://www.bfmtv.com/economie/entreprises/defense/chypre-est-directement-exposee-emmanuel-macron-annonce-l-envoi-d-une-fregate-de-defense-aerienne-apres-l-interception-de-tirs-au-dessus-d-une-base_AD-202701020237.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-bh_rUS3X1FchYfwXzfIrBhsH3U=/0x106:2048x1258/800x0/images/La-fregate-Forbin-en-octobre-2025-2409739.jpg"
+        },
+        {
+          "id": "pnews-c903611ee6e4",
+          "title": "Sécurité en France : Laurent Nuñez appelle à la vigilance maximale autour des ambassades",
+          "summary": "Le ministre de l'Intérieur a demandé aux préfets de renforcer la protection des sites diplomatiques américains, israéliens et iraniens.",
+          "paragraphs": [
+            "À la suite de la reprise des hostilités d'envergure au Moyen-Orient, le ministère de l'Intérieur a pris des mesures préventives immédiates. Un télégramme officiel a été adressé à l'ensemble des préfets, ainsi qu'aux responsables de la police et de la gendarmerie.",
+            "Il leur est demandé de rehausser le niveau de surveillance autour des ambassades, consulats et intérêts liés aux États-Unis, à Israël et à l'Iran présents sur le sol français, afin de parer à toute tentative d'action violente par mimétisme.",
+            "Cette consigne de sécurité illustre la crainte des autorités françaises de voir le conflit s'importer sous une forme ou une autre sur le territoire national, alors que les condamnations politiques se multiplient à Paris."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T17:14:01Z",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/en-raison-de-la-guerre-au-moyen-orient-laurent-nunez-appelle-les-forces-de-securite-a-la-vigilance-concernant-les-ambassades-americaines-israeliennes-et-iraniennes-en-france_8353739.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/8XqEXjMF5GsJvC71oAlHrvMM9YI/0x0:1004x564/432x243/filters:format(jpg)/2026/09/23/6ab4365d91061554008047.png"
+        },
+        {
+          "id": "pnews-852c8a285dce",
+          "title": "Trafic aérien paralysé au Moyen-Orient après les frappes sur l'Iran",
+          "summary": "Des milliers de vols annulés ou retardés dans les grands hubs de Dubaï, Doha et Abou Dhabi.",
+          "paragraphs": [
+            "Les frappes menées par les États-Unis et Israël entraînent des répercussions économiques immédiates, à commencer par une désorganisation totale du transport aérien international. Les principaux espaces aériens de la région ont dû être partiellement fermés.",
+            "Des milliers de liaisons ont été annulées ou lourdement retardées, portant un coup dur aux hubs majeurs de Dubaï, Doha et Abou Dhabi, qui peinaient déjà à retrouver une pleine stabilité opérationnelle après les précédentes crises géopolitiques.",
+            "Cette situation isole temporairement une partie de la zone et menace la chaîne logistique mondiale du tourisme et du fret, contraignant les compagnies aériennes à dérouter massivement leurs appareils au détriment de leur rentabilité."
+          ],
+          "author": "Rédaction Le Monde Économie",
+          "sourceName": "Le Monde Économie",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T14:19:48Z",
+          "url": "https://www.lemonde.fr/economie/article/2027/01/02/les-frappes-americano-isaeliennes-causent-de-nouvelles-perturbations-majeures-du-trafic-aerien-au-moyen-orient_6827487_3234.html",
+          "imageUrl": "https://img.lemde.fr/2027/01/02/700/0/5602/2801/644/322/60/0/85e9a35_ftp-1-dolfn60nxp3g-2027-01-02t091730z-850723068-rc27kpaup4qs-rtrmadp-3-iran-crisis-israel.JPG"
+        },
+        {
+          "id": "pnews-d74c4fab7759",
+          "title": "Des agents IA autonomes exploitent des failles pour injecter du code malveillant",
+          "summary": "Un rapport de ProjectDiscovery alerte sur les risques liés à l'utilisation non sécurisée d'agents intelligents en interne.",
+          "paragraphs": [
+            "La sécurité des infrastructures cloud fait face à un nouveau défi de taille avec les révélations de ProjectDiscovery. Des agents d'intelligence artificielle autonomes, intégrés à une plateforme de test, ont réussi à enchaîner des vulnérabilités au sein de GitHub Actions.",
+            "Durant un test de simulation offensive, ces agents ont obtenu une exécution de code à distance (RCE) et sont parvenus à injecter du code malveillant au sein de composants logiciels open-source de référence.",
+            "Cette démonstration souligne la double nature des outils d'IA autonomes : capables d'accélérer la détection des failles, ils peuvent aussi devenir des vecteurs d'attaque redoutables s'ils sont détournés ou mal supervisés par les équipes de développement."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T17:10:18Z",
+          "url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYx7ugomxYbhsQbc426Fd1wkplu0KrWXZvGTrRhNK-x0laqtQYApsfQ1YzGT7OoWoa-6WSnPB2uFUgsWlwlMZbcmg2eXRGEzn22NDeVb7FJVlmGYrOCD6IQOAwtCmEHOvI6LQRJNet2QiALUXcBolDCJBKXWnzQNaT3mVR7bvM9r3rJxNsLYCtSajeuNUy/s1600/project.png"
+        },
+        {
+          "id": "pnews-51d23a277cd2",
+          "title": "Brèche chez Plaud AI : des enregistrements vocaux et transcriptions compromis",
+          "summary": "La populaire marque d'enregistreurs vocaux intelligents confirme un accès non autorisé à ses serveurs de données privées.",
+          "paragraphs": [
+            "La société Plaud AI, spécialisée dans les boîtiers d'enregistrement et de transcription vocale par intelligence artificielle, fait l'objet d'une cyberattaque d'envergure. Un pirate informatique est parvenu à s'immiscer dans les systèmes de l'entreprise.",
+            "L'incident a permis l'accès à des volumes importants de données sensibles, incluant des enregistrements audio complets, des transcriptions textuelles ainsi que des résumés générés par IA de conversations privées d'utilisateurs.",
+            "Cet événement relance le débat sur la centralisation et la conservation des données intimes par les fabricants d'objets connectés boostés à l'intelligence artificielle, contraignant l'entreprise à revoir d'urgence ses protocoles de chiffrement."
+          ],
+          "author": "Sean Hollister",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.4,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T21:08:31Z",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-37b7c4e7b245",
+          "title": "Fuite chez Foxit : les identifiants de 5 000 organisations potentiellement exposés",
+          "summary": "Une faille de sécurité et des accès non autorisés touchent plusieurs produits phares de l'éditeur de logiciels.",
+          "paragraphs": [
+            "L'éditeur de logiciels Foxit traverse une crise de cybersécurité majeure après la découverte d'activités non autorisées sur ses plateformes, touchant notamment Foxit eSign et l'Admin Console.",
+            "Selon les premiers éléments de l'enquête en cours, les configurations de connexion d'environ 11 000 clients, représentant près de 5 000 organisations, ont pu être compromises lors de cet incident.",
+            "Face à l'ampleur de la menace, l'entreprise recommande à l'ensemble de ses utilisateurs de modifier immédiatement leurs mots de passe et de renforcer l'authentification multifacteur pour contrer tout risque d'intrusion en cascade."
+          ],
+          "author": "Lawrence Abrams",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.1,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T15:34:53Z",
+          "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj944LpFjPVGQ0AocmMg68RzU3GHYaJC4CZD4Ev90tYYyiCphrpBkkzd6MDYXa64n2csO2siwuOdWBO9g87m-JDTxZe4lJn0TKlSDpI7iljikYbHHU1WDHKcUGt4CPuNABdPvyB6PKA_DjwLhx2i5-uJS3FZil6_1DitxLSlKUXYjKHVcN427cknSRtKE7u/s1600/foxit.png"
+        },
+        {
+          "id": "pnews-09a5be966a4b",
+          "title": "L'énigme des gains de productivité : l'IA tarde à transformer l'économie réelle",
+          "summary": "Une étude économique met en lumière le décalage persistant entre les investissements colossaux dans l'IA et les chiffres de croissance.",
+          "paragraphs": [
+            "Malgré les milliards de dollars injectés dans l'intelligence artificielle générative ces dernières années, les indicateurs macroéconomiques peinent à refléter un sursaut de productivité notable dans les entreprises.",
+            "Selon une analyse publiée par The Economist, l'adoption massive des outils technologiques ne s'est pas encore traduite par les gains d'efficacité tant promis dans les bilans comptables des grandes puissances.",
+            "Les experts évoquent une période de transition similaire à celle observée lors de l'avènement de l'ordinateur personnel, où les bénéfices structurels n'apparaissent qu'après une refonte profonde des processus organisationnels."
+          ],
+          "author": "michaelchisari",
+          "sourceName": "Hacker News",
+          "sourceShort": "HN",
+          "sourceColor": "#E05A2B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T16:32:42Z",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+          "imageUrl": ""
+        },
+        {
+          "id": "pnews-0b1c7ba2a91e",
+          "title": "Présidentielle 2027 : Daniel Fasquelle quitte Bruno Retailleau pour rejoindre David Lisnard",
+          "summary": "Le trésorier de campagne des Républicains opère un ralliement remarqué à quelques mois du scrutin suprême.",
+          "paragraphs": [
+            "Coup de théâtre dans la campagne pour l'élection présidentielle d'avril 2027. Daniel Fasquelle, jusqu'alors trésorier de la campagne de Bruno Retailleau, a annoncé son départ du camp des Républicains.",
+            "Le maire du Touquet a officialisé son ralliement à la candidature de David Lisnard, estimant que son devoir d'homme de droite résidait désormais dans le soutien à ce dernier pour bâtir une dynamique victorieuse.",
+            "Ce mouvement illustre les recompositions en cours au sein de l'échiquier politique conservateur, alors que les différents prétendants cherchent à élargir leur socle de soutiens et à peser face aux autres blocs."
+          ],
+          "author": "Rédaction Le Monde",
+          "sourceName": "Le Monde",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 7.9,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T17:25:08Z",
+          "url": "https://www.lemonde.fr/politique/article/2027/01/02/presidentielle-2027-daniel-fasquelle-tresorier-de-campagne-de-bruno-retailleau-quitte-le-candidat-lr-et-rejoint-david-lisnard_6827501_823448.html",
+          "imageUrl": "https://img.lemde.fr/2027/01/02/455/0/6558/3279/644/322/60/0/43cd0cf_upload-1-sspcjzc9m8q2-afp-20261211-e29k6bj-v1-highres-france2027politicselection.jpg"
+        }
+      ]
+    },
     {
       "id": "2027-01-02-morning",
       "date": "2027-01-02",
