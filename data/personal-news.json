@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T01:55:43Z",
-  "updatedAtParis": "02/01/2027 02:55",
+  "generatedAt": "2027-01-02T11:59:52Z",
+  "updatedAtParis": "02/01/2027 12:59",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,90 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-4a0473b40a19",
+      "title": "Frappes massives des États-Unis et d'Israël en Iran : le guide suprême visé",
+      "summary": "Une campagne de bombardements d'une ampleur inédite frappe l'Iran, ciblant des centaines de sites stratégiques et le guide suprême Mojtaba Khamenei. Téhéran a immédiatement riposté par des tirs de missiles vers Israël et les pays du Golfe.",
+      "paragraphs": [
+        "Les forces armées américaines et israéliennes ont lancé le 2 janvier 2027 une offensive d'une rare intensité contre l'Iran, provoquant des dizaines de morts et de blessés. Les autorités israéliennes ont confirmé avoir spécifiquement visé le guide suprême Mojtaba Khamenei, tandis que les États-Unis ont notamment eu recours à la GBU-43, la plus puissante bombe non nucléaire de leur arsenal, dite « mère de toutes les bombes ».",
+        "Cette escalade majeure fait suite aux accusations de Donald Trump, qui impute au régime iranien la préparation d'une vaste campagne d'assassinats, des allégations vigoureusement démenties par Téhéran et les Gardiens de la Révolution. Les frappes ont également touché des infrastructures sensibles, dont le site nucléaire d'enrichissement de Natanz.",
+        "Face à cette riposte iranienne prenant la forme de tirs de drones et de missiles vers les pays voisins et Israël, la région bascule dans une crise aiguë. De nombreuses compagnies aériennes internationales, dont Air France, British Airways et Lufthansa, ont immédiatement suspendu leurs vols vers la zone, redoutant un embrasement généralisé."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.5,
+      "isBreaking": true,
+      "publishedAt": "2027-01-02T11:42:35Z",
+      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/yPe-DcXhrmSt4kTT5ETUgTjYcWE/0x313:6000x3688/432x243/filters:format(jpg)/2027/01/02/6b38c51fd58b2176121554.jpg"
+    },
+    {
+      "id": "pnews-eafcbb37bc60",
+      "title": "La Chine présente un projet de réglementation stricte pour encadrer l'IA",
+      "summary": "Face aux risques extrêmes de l'intelligence artificielle, le Parlement chinois a dévoilé un nouveau cadre réglementaire visant à orienter la technologie vers le bien commun.",
+      "paragraphs": [
+        "Le Parlement chinois a présenté cette semaine un projet de loi d'envergure destiné à encadrer strictement l'industrie de l'intelligence artificielle. Face aux risques systémiques et aux dérives potentielles identifiés par Pékin, le texte insiste sur la nécessité de maintenir le contrôle humain et d'orienter les développements technologiques vers des finalités éthiques.",
+        "Cette initiative s'inscrit dans une volonté globale des grandes puissances de structurer juridiquement un secteur en expansion ultra-rapide, marqué par des innovations de rupture et une consommation énergétique croissante liée aux centres de données.",
+        "Pour les acteurs industriels, cette réglementation pourrait redéfinir les règles du jeu mondiales en matière de gouvernance des algorithmes, imposant des standards de sécurité et de transparence inédits sur l'un des marchés les plus dynamiques de la planète."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T10:48:15Z",
+      "url": "https://www.bfmtv.com/economie/international/que-l-ia-soit-orientee-vers-le-bien-la-chine-a-presente-un-projet-de-reglementation-face-aux-risques-extremes-de-l-intelligence-artificielle_AD-202701020145.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/HKT4UQYSyy6ZMrBj6Avx6SJAN_A=/0x40:768x472/800x0/images/Le-ministere-du-Travail-lance-mardi-un-plan-pour-accompagner-le-monde-du-travail-dans-les-mutations-liees-a-l-intelligence-artificielle-IA-dote-de-80-millions-d-euros-2352381.jpg"
+    },
+    {
+      "id": "pnews-d4b9bd3cdc30",
+      "title": "Tempête Éric : encore 350 000 foyers privés d'électricité en France",
+      "summary": "Malgré une amélioration de la situation, plusieurs centaines de milliers de foyers, notamment en Bourgogne-Franche-Comté, restent sans courant après le passage de la tempête.",
+      "paragraphs": [
+        "Les équipes d'Enedis sont mobilisées sans relâche pour rétablir le réseau électrique à la suite des dégâts causés par la tempête Éric. Ce samedi matin, 350 000 foyers demeuraient encore privés d'électricité, un chiffre en repli par rapport à la veille au soir.",
+        "La région Bourgogne-Franche-Comté concentre la majeure partie des pannes persistantes en raison de la violence des intempéries qui ont touché les infrastructures de transport d'énergie et endommagé de nombreuses lignes à moyenne et basse tension.",
+        "Les autorités appellent à la prudence tandis que les techniciens s'emploient à sécuriser les installations et à réalimenter les zones les plus reculées dans les meilleurs délais."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.1,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T09:26:38Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/energie/la-tempete-eric-paralyse-encore-une-partie-de-la-france-350-000-foyers-restent-prives-d-electricite-la-bourgogne-franche-comte-est-de-loin-la-plus-touchee_AD-202701020117.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/0ebo7QQ3GtJ-YmVEUvp5tL4L2ZY=/0x40:768x472/800x0/images/Un-employe-d-Enedis-repare-des-lignes-electriques-endommagees-par-des-rafales-de-vent-a-Cousolre-pres-de-Maubeuge-dans-le-Nord-le-17-fevrier-2026-2237090.jpg"
+    },
+    {
+      "id": "pnews-77477a78bd06",
+      "title": "Smartphones chinois en Europe : les positions s'érodent face à la crise des puces",
+      "summary": "Les fabricants de smartphones Xiaomi et Oppo perdent du terrain sur le marché européen, pénalisés par la flambée des coûts des puces mémoires accaparées par l'intelligence artificielle.",
+      "paragraphs": [
+        "Le marché européen des smartphones assiste à un recul notable des marques chinoises historiques. Des constructeurs comme Xiaomi ou Oppo voient leurs parts de marché s'éroder face à une concurrence accrue et à un contexte macroéconomique tendu.",
+        "En cause principale : l'explosion des coûts d'approvisionnement en puces mémoires. La demande mondiale pour ces composants est alimentée par la construction exponentielle de centres de données dédiés à l'intelligence artificielle, asséchant les stocks et renchérissant la production des terminaux mobiles.",
+        "Cette tension sur la chaîne d'approvisionnement oblige les fabricants à réajuster leurs stratégies tarifaires en Europe, au risque de perdre leur avantage compétitif auprès des consommateurs attentifs au rapport qualité-prix."
+      ],
+      "author": "Rédaction Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T09:00:12Z",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/67/0/4000/2000/644/322/60/0/ca5b44a_upload-1-edrhdgvv2yxn-afp-20250305-36z92k7-v1-highres-spaintelecominternetaieconomymwc.jpg"
+    },
     {
       "id": "pnews-41fbf5445a0c",
       "title": "Frappes américaines et israéliennes en Iran : escalade majeure au Moyen-Orient",
@@ -52,27 +136,6 @@
       "imageUrl": "https://img.lemde.fr/2027/01/01/500/0/6000/3000/644/322/60/0/e61b6bf_ftp-1-jsytatsjtbpb-2027-01-01t234452z-1544281257-rc2zjpafx6sz-rtrmadp-3-iran-crisis-usa.JPG"
     },
     {
-      "id": "pnews-92f1faa7918e",
-      "title": "Le Royaume-Uni retire son personnel diplomatique d'Iran",
-      "summary": "Face à des tensions géopolitiques accrues et des rumeurs de frappes imminentes, Londres ordonne le rapatriement temporaire de ses diplomates.",
-      "paragraphs": [
-        "Le ministère britannique des Affaires étrangères a annoncé le retrait temporaire de son personnel diplomatique en poste en Iran, qualifiant cette décision de mesure de précaution indispensable.",
-        "Cette décision intervient alors que plusieurs médias rapportent que l'administration américaine de Donald Trump envisagerait de lancer une nouvelle série de frappes ciblées contre le pays.",
-        "Cette escalade verbale et diplomatique fait craindre une nouvelle déstabilisation de la région, alors que les canaux de discussion traditionnels se referment."
-      ],
-      "author": "Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.5,
-      "isBreaking": true,
-      "publishedAt": "2027-01-01T20:33:00Z",
-      "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
-      "imageUrl": "https://img.lemde.fr/2027/01/01/171/0/6806/3403/644/322/60/0/1ebaa2b_ftp-1-ppsrqxvjnse4-8ab666035703497eb587195ec1c2e973-0-f08141e65d22490baba5de8d63fb0384.jpg"
-    },
-    {
       "id": "pnews-2d453d7b6a08",
       "title": "Tempête Eric : 550 000 foyers privés d'électricité et vigilance rouge dans le Sud-Ouest",
       "summary": "La tempête Eric frappe durement l'Hexagone, provoquant d'importantes coupures de courant, des dégâts matériels et des blessés graves.",
@@ -92,6 +155,27 @@
       "publishedAt": "2027-01-01T22:24:04Z",
       "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
       "imageUrl": "https://img.lemde.fr/2027/01/01/615/0/7438/3719/644/322/60/0/0036a82_ftp-1-iysp0w8a6crd-afp-e3t86cq.jpg"
+    },
+    {
+      "id": "pnews-92f1faa7918e",
+      "title": "Le Royaume-Uni retire son personnel diplomatique d'Iran",
+      "summary": "Face à des tensions géopolitiques accrues et des rumeurs de frappes imminentes, Londres ordonne le rapatriement temporaire de ses diplomates.",
+      "paragraphs": [
+        "Le ministère britannique des Affaires étrangères a annoncé le retrait temporaire de son personnel diplomatique en poste en Iran, qualifiant cette décision de mesure de précaution indispensable.",
+        "Cette décision intervient alors que plusieurs médias rapportent que l'administration américaine de Donald Trump envisagerait de lancer une nouvelle série de frappes ciblées contre le pays.",
+        "Cette escalade verbale et diplomatique fait craindre une nouvelle déstabilisation de la région, alors que les canaux de discussion traditionnels se referment."
+      ],
+      "author": "Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.5,
+      "isBreaking": true,
+      "publishedAt": "2027-01-01T20:33:00Z",
+      "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
+      "imageUrl": "https://img.lemde.fr/2027/01/01/171/0/6806/3403/644/322/60/0/1ebaa2b_ftp-1-ppsrqxvjnse4-8ab666035703497eb587195ec1c2e973-0-f08141e65d22490baba5de8d63fb0384.jpg"
     },
     {
       "id": "pnews-51d23a277cd2",
@@ -1184,90 +1268,6 @@
       "publishedAt": "2026-12-31T12:33:17Z",
       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "pnews-96396d344e9c",
-      "title": "Cybercurité : ZeroTier victime d'une intrusion liée à une vulnérabilité zero-day",
-      "summary": "L'éditeur de solutions de réseaux virtuels invite ses utilisateurs à recréer leurs configurations après un accès non autorisé.",
-      "paragraphs": [
-        "La plateforme ZeroTier a révélé avoir subi une cyberattaque entre le 18 et le 22 décembre dernier, exploitant une faille zero-day présumée au sein de sa plateforme Legacy Central.",
-        "L'incident a permis à des individus malveillants d'accéder aux réseaux internes, aux bases de données, ainsi qu'à des informations de facturation limitées et potentiellement à des dépôts de code.",
-        "Par mesure de précaution, la direction exhorte l'ensemble de sa communauté à régénérer ses réseaux virtuels pour neutraliser tout risque persistant."
-      ],
-      "author": "Rédaction The Hacker News",
-      "sourceName": "The Hacker News",
-      "sourceShort": "THN",
-      "sourceColor": "#4338CA",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.1,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T15:17:26Z",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg"
-    },
-    {
-      "id": "pnews-6e37c2f95d5e",
-      "title": "Cuba face aux tensions avec Washington après les récentes frappes américaines",
-      "summary": "Le président cubain Miguel Díaz-Canel affiche sa fermeté tandis que la population locale redoute une nouvelle escalade et ses répercussions économiques.",
-      "paragraphs": [
-        "Quelques jours après les frappes menées par les États-Unis sur l'île, le climat reste extrêmement tendu à La Havane. Le président Miguel Díaz-Canel a affirmé avec force que Cuba ne s'agenouillerait pas devant l'impérialisme américain.",
-        "Sur le terrain, les habitants subissent de plein fouet l'angoisse d'un isolement accru et de pénuries aggravées par ces démonstrations de force géopolitique.",
-        "Cette situation provoque également de vives réactions au sein de la diaspora, notamment à Miami, où les avis divergent entre satisfaction face à la pression exercée sur le régime et craintes pour l'avenir de leurs proches restés sur place."
-      ],
-      "author": "FRANCE24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.7,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T14:41:24Z",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-cuba-apr%C3%A8s-les-frappes-les-inqui%C3%A9tudes-des-habitants",
-      "imageUrl": "https://s.france24.com/media/display/7fa130a8-0526-11f2-b311-c96e65c7c051/w:1024/p:16x9/FR-20261231-150418-150615-CS.jpg"
-    },
-    {
-      "id": "pnews-c5e6a33f62db",
-      "title": "États-Unis : Donald Trump signe une loi interdisant l'importation de véhicules chinois",
-      "summary": "Washington durcit le ton en promulguant un texte interdisant pour au moins quinze ans la vente de voitures en provenance de plusieurs pays, dont la Chine.",
-      "paragraphs": [
-        "Le projet de loi, adopté par le Congrès le 17 décembre à la suite d'un scandale impliquant le secteur des semi-conducteurs, est entré en vigueur sous la houlette de Donald Trump.",
-        "Cette législation radicale vise à bloquer l'importation et la commercialisation de véhicules issus de nations ciblées, avec un accent particulier sur la Chine, pour une durée minimale de quinze ans.",
-        "Cette décision s'inscrit dans la continuité des politiques de protectionnisme industriel amorcées ces dernières années pour sanctuariser le marché automobile et technologique américain."
-      ],
-      "author": "Rédaction Le Monde Économie",
-      "sourceName": "Le Monde Économie",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T14:37:45Z",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/31/0/0/4000/2000/644/322/60/0/6f140c9_ftp-1-huj5v3mkc1ip-afp-e3pn9g3.jpg"
-    },
-    {
-      "id": "pnews-39dfc994ffb1",
-      "title": "France : Emmanuel Macron face au départ de Sabrina Roubache et à la fin de son quinquennat",
-      "summary": "Alors que le chef de l'État prépare ses derniers vœux aux Français, la démission surprise d'une proche conseillère relance les spéculations sur un remaniement.",
-      "paragraphs": [
-        "À l'heure de prononcer ses vœux traditionnels, Emmanuel Macron doit gérer une transition politique délicate marquée par le départ surprise de Sabrina Roubache, figure fidèle de son premier cercle.",
-        "Cette démission intervenue en pleine période de rumeurs de remaniement vient percuter la volonté présidentielle de livrer un bilan ordonné de son action à l'approche de la campagne de 2027.",
-        "Les observateurs y voient un signal de l'accélération du calendrier politique, la majorité se préparant à une rude bataille pour la succession à l'élection présidentielle."
-      ],
-      "author": "Rédaction Franceinfo Politique",
-      "sourceName": "Franceinfo Politique",
-      "sourceShort": "FIP",
-      "sourceColor": "#B45309",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T14:19:44Z",
-      "url": "https://www.franceinfo.fr/politique/emmanuel-macron-des-premiers-adieux-a-l-heure-des-derniers-v-ux_8351453.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/ezejc_wWyx_ksTWr0eSJVmqoQBs/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b3664201421b410458156.png"
     }
   ],
   "briefings": [
