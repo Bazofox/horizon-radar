@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T17:51:22Z",
-  "updatedAtParis": "02/01/2027 18:51",
+  "generatedAt": "2027-01-02T18:13:49Z",
+  "updatedAtParis": "02/01/2027 19:13",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -29,6 +29,27 @@
       "publishedAt": "2027-01-02T17:45:15Z",
       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/br4ULGGT05Q2ttDRiVhH5BpVFFI/0x860:8256x5504/432x243/filters:format(jpg)/2027/01/02/6b3937a0c33a0507952155.jpg"
+    },
+    {
+      "id": "pnews-2f9bf8983e3c",
+      "title": "Iran : frappes massives des États-Unis et d'Israël, Donald Trump vise la \"victoire totale\"",
+      "summary": "Une nouvelle campagne de bombardements d'envergure a touché l'Iran, faisant plus de 160 morts. Donald Trump affirme vouloir poursuivre le conflit jusqu'à une victoire totale.",
+      "paragraphs": [
+        "Les États-Unis et Israël ont mené une série de frappes aériennes massives ciblant les infrastructures militaires, logistiques et sécuritaires de l'Iran. Ces attaques d'une ampleur inédite ont fait au moins 161 morts et des centaines de blessés selon un premier bilan médical, provoquant des ripostes régionales de Téhéran.",
+        "S'exprimant depuis la Floride, le président américain Donald Trump a affirmé sa volonté de poursuivre les opérations jusqu'à une « victoire totale », tout en affirmant que le Guide suprême iranien, Mojtaba Khamenei, figurait parmi les victimes des bombardements – une information non confirmée par Téhéran à ce stade.",
+        "Face à cette escalade majeure, la réaction internationale ne s'est pas fait attendre. En France, la classe politique critique vivement l'offensive, tandis qu'Emmanuel Macron a ordonné l'envoi d'une frégate de défense aérienne vers Chypre afin de sécuriser la zone."
+      ],
+      "author": "Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.5,
+      "isBreaking": true,
+      "publishedAt": "2027-01-02T17:43:01Z",
+      "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-le-guide-supreme-iranien-mojtaba-khamenei-est-mort-dans-les-bombardements-affirme-donald-trump-teheran-n-a-pas-confirme-son-deces_6827344_3210.html",
+      "imageUrl": "https://img.lemde.fr/2026/07/05/251/0/6000/3000/644/322/60/0/d25f6f9_ftp-1-jzjagvvjwj8s-08e2bc0475ec452e8b50384d734cf4af-0-5e65240908e54ba79f659ccc888dd759.jpg"
     },
     {
       "id": "pnews-0c3404ac2e41",
@@ -157,6 +178,27 @@
       "imageUrl": ""
     },
     {
+      "id": "pnews-872e5292b458",
+      "title": "Sécurité sur Roblox : alerte rouge sur des failles critiques exploitées sous Windows",
+      "summary": "La plateforme de jeux vidéo prépare ses utilisateurs à une menace active : des serveurs malveillants exécutent du code à distance sur les PC.",
+      "paragraphs": [
+        "La plateforme Roblox a émis un avertissement formel après la découverte de vulnérabilités de type exécution de code à distance (RCE). Des attaquants ont conçu des mondes et des mini-jeux piégés pour compromettre les ordinateurs sous Windows des joueurs.",
+        "Ces failles permettent aux pirates d'installer des logiciels malveillants et de dérober des identifiants de connexion. Les équipes de sécurité recommandent une mise d'urgence des systèmes et une vigilance accrue lors de l'accès à des serveurs communautaires non vérifiés.",
+        "Cet incident rappelle la persistance des risques liés aux chaînes logistiques et aux environnements de jeux en ligne, qui constituent des cibles privilégiées pour l'espionnage et le vol de données personnelles à grande échelle."
+      ],
+      "author": "Lawrence Abrams",
+      "sourceName": "BleepingComputer",
+      "sourceShort": "BC",
+      "sourceColor": "#475569",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.8,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T16:04:44Z",
+      "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2022/06/09/roblox.jpg"
+    },
+    {
       "id": "pnews-37b7c4e7b245",
       "title": "Fuite chez Foxit : les identifiants de 5 000 organisations potentiellement exposés",
       "summary": "Une faille de sécurité et des accès non autorisés touchent plusieurs produits phares de l'éditeur de logiciels.",
@@ -176,6 +218,69 @@
       "publishedAt": "2027-01-02T15:34:53Z",
       "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj944LpFjPVGQ0AocmMg68RzU3GHYaJC4CZD4Ev90tYYyiCphrpBkkzd6MDYXa64n2csO2siwuOdWBO9g87m-JDTxZe4lJn0TKlSDpI7iljikYbHHU1WDHKcUGt4CPuNABdPvyB6PKA_DjwLhx2i5-uJS3FZil6_1DitxLSlKUXYjKHVcN427cknSRtKE7u/s1600/foxit.png"
+    },
+    {
+      "id": "pnews-39c9f20055a1",
+      "title": "Voitures électriques : Tesla franchit un nouveau record de ventes en 2026",
+      "summary": "Le géant américain de l'automobile électrique a écoulé plus de 1,83 million de véhicules l'an dernier, battant son précédent record.",
+      "paragraphs": [
+        "Tesla a annoncé avoir dépassé les 1,83 million de véhicules électriques vendus à travers le monde au cours de l'année 2026. Ce chiffre, en hausse par rapport aux exercices précédents, confirme la résilience du constructeur face à une concurrence accrue sur le marché mondial.",
+        "Malgré cette performance record, l'entreprise de Elon Musk reste toutefois distancée en volume global par son principal rival chinois, BYD, qui continue d'inonder les marchés émergents et domestiques avec des gammes diversifiées et agressives en prix.",
+        "Ce bilan met en lumière les mutations rapides de l'industrie automobile, où l'électrification s'impose définitivement comme le standard, obligeant les acteurs historiques à redoubler d'efforts pour préserver leurs marges et leurs parts de marché."
+      ],
+      "author": "BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T15:56:36Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/tesla-se-rapproche-des-2-millions-de-voitures-vendues-l-entreprise-a-battu-son-record-de-ventes-en-2026-mais-reste-tres-loin-du-chinois-byd_AD-202701020234.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/yr4aF-GzkXlFmqBlDAfBvk3i-GE=/211x74:1411x749/800x0/images/Tesla-Model-S-et-Model-X-2225870.jpg"
+    },
+    {
+      "id": "pnews-6c199b474cd0",
+      "title": "Une énigme de trois siècles résolue grâce à l'ADN d'une perle naturelle",
+      "summary": "Une équipe internationale a réussi à extraire du matériel génétique d'une gemme historique, confirmant l'origine céphalopode.",
+      "paragraphs": [
+        "C'est l'aboutissement d'un mystère scientifique vieux de trois cents ans. Des chercheurs ont analysé d'infimes traces d'ADN prélevées sur une perle exceptionnelle de 19 carats confiée à un laboratoire suisse.",
+        "L'analyse a permis d'apporter la preuve irréfutable qu'un céphalopode, et non un bivalve comme c'est traditionnellement le cas, peut engendrer une perle naturelle libre, validant des hypothèses historiques longtemps débattues.",
+        "Cette percée illustre la puissance croissante des techniques d'analyse biomoléculaire appliquées aux objets patrimoniaux, ouvrant la voie à de nouvelles découvertes dans l'étude des spécimens rares conservés dans les musées."
+      ],
+      "author": "Rédaction Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.2,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T16:00:09Z",
+      "url": "https://www.lemonde.fr/sciences/article/2027/01/02/la-perle-le-nautile-et-la-preuve-par-l-adn-la-conclusion-d-une-enigme-vieille-de-trois-siecles_6827494_1650684.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/400/0/4928/2464/644/322/60/0/fcc53ca_upload-1-yxykxodbksz7-nautilus-pearl.JPG"
+    },
+    {
+      "id": "pnews-8e82b1e5067f",
+      "title": "Confidentialité : Anthropic présente ses excuses après une fuite de données",
+      "summary": "L'entreprise d'intelligence artificielle a admis avoir partagé par erreur des historiques de conversations et des données de localisation.",
+      "paragraphs": [
+        "Anthropic se retrouve au cœur d'une polémique après la révélation d'une faille dans la gestion des données de ses utilisateurs. L'entreprise a officiellement présenté ses excuses suite au partage non intentionnel de fragments de discussions avec son assistant Claude et d'informations de géolocalisation.",
+        "Cet impair jette une ombre sur les engagements des grands acteurs de l'IA en matière de stricte confidentialité des données professionnelles et personnelles confiées aux modèles de langage.",
+        "L'incident risque d'alimenter le débat réglementaire, notamment en Europe, sur la nécessité d'audits indépendants et de sanctions plus sévères en cas de manquements à la protection de la vie privée par les géants technologiques."
+      ],
+      "author": "Emrekayalar",
+      "sourceName": "Hacker News",
+      "sourceShort": "HN",
+      "sourceColor": "#E05A2B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.0,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T15:07:19Z",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "imageUrl": ""
     },
     {
       "id": "pnews-4a0473b40a19",
@@ -1163,111 +1268,6 @@
       "publishedAt": "2026-12-31T20:56:54Z",
       "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg"
-    },
-    {
-      "id": "pnews-4c6ab9431c9c",
-      "title": "L'IA Opus 5.5 durcit subitement ses contrôles de licences et de conformité",
-      "summary": "Le modèle de langage bloque l'exécution de code ou l'utilisation d'outils jugés non conformes aux restrictions géographiques.",
-      "paragraphs": [
-        "Des utilisateurs de l'intelligence artificielle Opus 5.5 signalent un comportement inédit et agressif de l'assistant, qui refuse désormais catégoriquement de manipuler du code ou des composants soumis à des licences restrictives.",
-        "Le système intègre des vérifications automatiques bloquant l'usage d'architectures interdites dans certaines zones géographiques, comme les États-Unis, sans intervention explicite de l'utilisateur.",
-        "Cette automatisation stricte des règles de conformité suscite la controverse au sein de la communauté des développeurs, dont certains cherchent déjà des alternatives face à ce zèle algorithmique."
-      ],
-      "author": "matt3210",
-      "sourceName": "Hacker News",
-      "sourceShort": "HN",
-      "sourceColor": "#E05A2B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T22:33:02Z",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "imageUrl": ""
-    },
-    {
-      "id": "pnews-316a7a741feb",
-      "title": "RDC : Kinshasa et le groupe armé FRN signent une trêve d'un mois",
-      "summary": "Un accord de « pause humanitaire » a été conclu entre le gouvernement congolais et les rebelles du FRN pour suspendre les combats sur tous les fronts actifs.",
-      "paragraphs": [
-        "Un répit fragile s'est instauré en République démocratique du Congo avec l'entrée en vigueur d'un accord de trêve d'un mois entre Kinshasa et le groupe armé antigouvernemental FRN. L'accord prévoit l'arrêt immédiat des hostilités sur l'ensemble des théâtres d'opérations actifs.",
-        "Cette pause humanitaire, effective dès les dernières heures de l'année écoulée, doit permettre d'apporter un soulagement indispensable aux populations civiles prises au piège des combats et de faciliter l'acheminement de l'aide d'urgence.",
-        "La communauté internationale suit avec prudence l'application de ce cessez-le-feu, espérant qu'il pourra constituer le premier pas vers des négociations politiques durables dans cette région en proie à des décennies de violences chroniques."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.6,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T22:54:56Z",
-      "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/08/655/0/6000/3000/644/322/60/0/d9d22fd_ftp-1-76dmnfwhrezo-2026-12-08t191728z-181867074-rc2k3pateoha-rtrmadp-3-congo-security.JPG"
-    },
-    {
-      "id": "pnews-587cb67023cb",
-      "title": "\"En dix ans, nous avons changé de monde\", déclare Emmanuel Macron pour ses derniers vœux",
-      "summary": "Pour son ultime allocution du Nouvel An en tant que chef de l'État, Emmanuel Macron a dressé le bilan de ses deux mandats marqués par de multiples crises.",
-      "paragraphs": [
-        "À l'occasion de ses derniers vœux présidentiels du 31 décembre 2026, Emmanuel Macron a souligné les bouleversements profonds traversés par la France et la planète au cours de la dernière décennie.",
-        "Rappelant la résilience des Français face aux épreuves successives, il a appelé, à cent jours de l'élection présidentielle, à se tourner résolument vers l'avenir.",
-        "Alors qu'il ne peut constitutionnellement pas se représenter, le président sortant a exhorté les citoyens à privilégier la concorde nationale face aux fractures politiques."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-31T19:22:19Z",
-      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
-    },
-    {
-      "id": "pnews-3255d3a9aff2",
-      "title": "Ukraine et Russie procèdent à un nouvel échange de 350 prisonniers de guerre",
-      "summary": "Cette opération s'inscrit dans le cadre d'un accord humanitaire de grande envergure portant sur plus de 3 400 personnes.",
-      "paragraphs": [
-        "Un nouvel échange de prisonniers impliquant 350 captifs de chaque côté a eu lieu entre Kiev et Moscou, marquant une étape supplémentaire dans l'application des accords conclus en novembre.",
-        "Cette libération intervient alors qu'une trêve de courte durée est globalement observée sur le terrain, malgré des accusations mutuelles de violations mineures au cours des premières 24 heures.",
-        "Les efforts diplomatiques se poursuivent pour tenter de pérenniser ces pauses humanitaires et d'obtenir la libération d'autres détenus de part et d'autre du front."
-      ],
-      "author": "FRANCE 24",
-      "sourceName": "France 24",
-      "sourceShort": "F24",
-      "sourceColor": "#0086C9",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T22:05:03Z",
-      "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
-      "imageUrl": "https://s.france24.com/media/display/8136a7d0-0563-11f2-a8f6-59ec80bf33d0/w:1024/p:16x9/AFP-20261231-E3PY2ZQ-v1-HighRes-UkraineRussiaConflictWarPow.jpg"
-    },
-    {
-      "id": "pnews-03be38c21507",
-      "title": "Vœux d'Emmanuel Macron : un bilan agité et un appel à l'unité",
-      "summary": "Pour ses derniers vœux du Nouvel An, le chef de l'État a défendu son action tout en reconnaissant des échecs à l'approche de la présidentielle.",
-      "paragraphs": [
-        "Dans une allocution solennelle marquant la fin de ses dix années à l'Élysée, Emmanuel Macron a dressé un bilan contrasté de son double quinquennat. S'il a salué la création d'emplois, la relance du nucléaire et l'essor de l'intelligence artificielle française avec Mistral AI, il a admis n'avoir « pas tout réussi » et a regretté de n'avoir su convaincre de la nécessité de réformer le système de retraites.",
-        "À trois mois de l'élection présidentielle et alors qu'il ne peut se représenter, le président sortant a insisté sur l'importance de préserver les institutions et l'esprit républicain. Il a lancé un appel vibrant à l'unité et à « l'esprit de résistance » face aux incertitudes géopolitiques et économiques mondiales.",
-        "Cette dernière prise de parole officielle lance de facto la dernière ligne droite de la campagne présidentielle, où les différents candidats se positionnent déjà pour lui succéder, sur fond de tensions sociales et d'attentes fortes des électeurs."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T20:07:54Z",
-      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/Tu1crJrkQ15b8Tq0AU7KxdcdEoA/0x70:1024x646/432x243/filters:format(jpg)/2026/12/31/6b36b350804bd566540446.jpg"
     }
   ],
   "briefings": [
