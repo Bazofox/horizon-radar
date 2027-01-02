@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T23:59:10Z",
-  "updatedAtParis": "02/01/2027 00:59",
+  "generatedAt": "2027-01-02T01:55:43Z",
+  "updatedAtParis": "02/01/2027 02:55",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-41fbf5445a0c",
+      "title": "Frappes américaines et israéliennes en Iran : escalade majeure au Moyen-Orient",
+      "summary": "Les forces américaines et israéliennes ont mené des frappes d'envergure contre l'Iran, provoquant une riposte immédiate de Téhéran qui a tiré des missiles vers Israël.",
+      "paragraphs": [
+        "Une escalade militaire critique secoue le Moyen-Orient en ce début d'année 2027. Les États-Unis et Israël ont conjointement lancé des frappes aériennes sur le territoire iranien, ciblant des infrastructures stratégiques. Des informations relayées par plusieurs médias font également état d'une tentative d'élimination visant le Guide suprême iranien.",
+        "En réaction directe à ces bombardements, l'Iran a riposté en tirant des missiles en direction d'Israël. Le président américain Donald Trump a averti Téhéran que toute riposte ciblant des actifs énergétiques régionaux entraînerait une destruction totale des infrastructures iraniennes.",
+        "Cette confrontation directe fait craindre un embrasement généralisé de la région, poussant plusieurs diplomaties internationales, à l'image du Royaume-Uni qui a retiré une partie de son personnel diplomatique, à rehausser leur niveau d'alerte au maximum."
+      ],
+      "author": "France 24",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 9.8,
+      "isBreaking": true,
+      "publishedAt": "2027-01-02T00:35:23Z",
+      "url": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
+      "imageUrl": ""
+    },
     {
       "id": "pnews-febac1f16145",
       "title": "Bombardements massifs des États-Unis et d'Israël en Iran pour « éradiquer » les Gardiens de…",
@@ -94,6 +115,48 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "id": "pnews-356de146ef7c",
+      "title": "RD Congo : accord d'une trêve humanitaire d'un mois dans l'Est",
+      "summary": "Le gouvernement congolais et les rebelles du FRN ont conclu une pause humanitaire d'un mois sous la médiation internationale.",
+      "paragraphs": [
+        "Dans l'est de la République démocratique du Congo (RDC), un accord de trêve d'une durée d'un mois renouvelable a été signé entre les forces gouvernementales et les rebelles du FRN, soutenus par le Rwanda. Cette « pause humanitaire » a été arrachée grâce à une intense médiation menée conjointement par le Qatar et les États-Unis.",
+        "L'objectif prioritaire de cet accord est de permettre l'acheminement sécurisé de l'aide humanitaire d'urgence vers les populations civiles prises au piège des combats et sévèrement touchées par la crise humanitaire dans la région.",
+        "Si cette trêve offre un répit bienvenu aux habitants, la communauté internationale reste prudente quant à sa pérennité, les précédents cessez-le-feu ayant souvent volé en éclat face à la complexité des tensions géopolitiques locales."
+      ],
+      "author": "Fatimata WANE",
+      "sourceName": "France 24",
+      "sourceShort": "F24",
+      "sourceColor": "#0086C9",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 7.5,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T21:57:37Z",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
+      "imageUrl": "https://s.france24.com/media/display/e235612c-0629-11f2-ab24-c96e65c7c051/w:1024/p:16x9/DN00025231-VOD-00062291-01.jpg"
+    },
+    {
+      "id": "pnews-f33bc3025718",
+      "title": "Californie : un violent épisode intempestif perturbe Los Angeles",
+      "summary": "Des pluies torrentielles et une menace de tornade ont contraint à reporter le mythique Rose Bowl pour la première fois de son histoire.",
+      "paragraphs": [
+        "Une tempête hivernale d'une rare violence frappe la Californie en ce jour de l'An, provoquant d'importantes inondations et des coulées de boue majeures dans la région de Los Angeles. Les autorités ont dû procéder à plusieurs évacuations d'urgence face à la montée rapide des eaux.",
+        "En raison des risques critiques liés aux intempéries et à une alerte aux tornades, le traditionnel match de football américain du Rose Bowl a été reporté. C'est la toute première fois en plus d'un siècle d'existence que cet événement historique subit une telle interruption.",
+        "Cet épisode météorologique extrême met à nouveau en lumière la vulnérabilité des infrastructures urbaines de la côte ouest américaine face aux dérèglements climatiques."
+      ],
+      "author": "Rédaction BBC World",
+      "sourceName": "BBC World",
+      "sourceShort": "BBC",
+      "sourceColor": "#991B1B",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 7.2,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T21:48:47Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg"
+    },
+    {
       "id": "pnews-6ec2b967514d",
       "title": "Tempête Eric : plus de 550 000 foyers privés d’électricité en France",
       "summary": "Une soixantaine de départements sont placés en vigilance orange, tandis que les Landes et la Gironde passent au rouge face aux vents violents.",
@@ -134,6 +197,27 @@
       "publishedAt": "2027-01-01T20:15:15Z",
       "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
       "imageUrl": "https://s.france24.com/media/display/7c0933e8-058d-11f2-a361-595a5dbdf734/w:1024/p:16x9/9093c53f8e255f53bb864c1218854b005f0a820a.jpg"
+    },
+    {
+      "id": "pnews-a454516b95f8",
+      "title": "Décès de Louie Pérez, cofondateur de Los Lobos et voix de « La Bamba »",
+      "summary": "Le musicien américain, artisan du succès planétaire de la reprise du tube mexicain, s'est éteint à l'âge de 73 ans.",
+      "paragraphs": [
+        "La scène musicale internationale est en deuil après l'annonce de la mort de Louie Pérez, cofondateur du groupe rock américain Los Lobos et principal auteur-compositeur de la formation.",
+        "Formé à l'est de Los Angeles, le groupe a atteint la consécration mondiale à la fin des années 1980 grâce à sa version entraînante de « La Bamba », une chanson traditionnelle mexicaine revisitée qui a propulsé le groupe au sommet des charts internationaux et fait danser des générations.",
+        "Au-delà de ce tube planétaire, Louie Pérez laisse derrière lui l'image d'un artiste engagé qui a su intégrer les sonorités de la culture chicano dans le paysage du rock américain."
+      ],
+      "author": "Rédaction Le Monde",
+      "sourceName": "Le Monde",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 7.0,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T20:35:02Z",
+      "url": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html",
+      "imageUrl": "https://img.lemde.fr/2027/01/01/0/0/3902/1951/644/322/60/0/f46ab11_upload-1-aeu6geyq9ms7-afp-20150917-488739002-v4-highres-16thannualamericanamusicfestivalconferenceday.jpg"
     },
     {
       "id": "pnews-fc69536fe8dd",
@@ -1184,90 +1268,6 @@
       "publishedAt": "2026-12-31T14:19:44Z",
       "url": "https://www.franceinfo.fr/politique/emmanuel-macron-des-premiers-adieux-a-l-heure-des-derniers-v-ux_8351453.html",
       "imageUrl": "https://www.franceinfo.fr/pictures/ezejc_wWyx_ksTWr0eSJVmqoQBs/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b3664201421b410458156.png"
-    },
-    {
-      "id": "pnews-b36737dd348e",
-      "title": "La croissance de la Chine ralentit à 4,6 % en 2026 sous le poids d'une demande atone",
-      "summary": "Pékin confirme une décélération de son économie, contrainte de s'appuyer massivement sur ses exportations face à la faiblesse de la consommation intérieure.",
-      "paragraphs": [
-        "Le président chinois Xi Jinping a annoncé que la croissance économique du pays devrait s'établir autour de 4,6 % pour l'année 2026. Un chiffre qui, bien que conforme aux objectifs officiels de Pékin, marque un net ralentissement par rapport aux décennies précédentes.",
-        "Cette baisse de régime est principalement imputable à une demande intérieure atone, les consommateurs locaux faisant preuve de prudence face aux incertitudes économiques et immobilières persistantes.",
-        "Pour maintenir son activité, la deuxième économie mondiale se voit ainsi contrainte de miser de manière accrue sur ses exportations, ce qui ravive les tensions commerciales avec ses partenaires occidentaux."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T13:11:12Z",
-      "url": "https://www.bfmtv.com/economie/international/freinee-par-une-demande-interieure-atone-la-croissance-de-la-chine-ralentit-a-4-6-en-2026-et-depend-davantage-des-exportations_AV-202612310338.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qmMqXqjz6cJywrmhp-3ZfGYnthQ=/0x6:2032x1149/800x0/images/Xi-Jinping-2409151.jpg"
-    },
-    {
-      "id": "pnews-48601c4038ef",
-      "title": "Santé publique en France : deux nouvelles maladies rares intégrées au dépistage néonatal en…",
-      "summary": "À compter de septembre 2027, le dépistage systématique à la naissance s'enrichira de tests pour le déficit en biotinidase et la galactosémie.",
-      "paragraphs": [
-        "Le dispositif français de dépistage néonatal s'apprête à franchir une nouvelle étape majeure dans la prise en charge précoce des pathologies graves.",
-        "À partir du 1er septembre 2027, la liste des maladies recherchées chez les nouveau-nés passera à 18 affections, grâce à l'inclusion officielle du déficit en biotinidase et de la galactosémie.",
-        "Cette mesure vise à garantir une détection et une prise en charge médicale immédiate, améliorant ainsi considérablement le pronostic de santé pour les enfants concernés."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T13:24:23Z",
-      "url": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/RbY2badPd_4vFe2lxApgEwZEwJc/0x555:5329x3553/432x243/filters:format(jpg)/2026/12/31/6b3652d525652319529441.jpg"
-    },
-    {
-      "id": "pnews-f198a53ac9f7",
-      "title": "Kimi 3.2 Flash : la course aux modèles de langage légers s'accélère",
-      "summary": "L'écosystème de l'intelligence artificielle accueille un nouveau modèle hautement optimisé, ciblant les performances et l'efficacité opérationnelle à grande échelle.",
-      "paragraphs": [
-        "Le paysage des grands modèles de langage (LLM) continue d'évoluer à un rythme effréné avec l'émergence de architectures taillées pour l'efficacité, à l'image du nouveau Kimi 3.2 Flash et ses 332 milliards de paramètres.",
-        "Ces itérations visent à concrétiser les gains de productivité pour les entreprises tout en réduisant drastiquement le coût par requête, un enjeu crucial pour la monétisation des services d'IA.",
-        "Les experts soulignent la compétition féroce que se livrent les acteurs technologiques pour proposer des solutions à la fois ultra-rapides et capables de rivaliser avec les mastodontes du secteur."
-      ],
-      "author": "jamesblonde",
-      "sourceName": "Hacker News",
-      "sourceShort": "HN",
-      "sourceColor": "#E05A2B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 7.8,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T13:13:51Z",
-      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
-      "imageUrl": ""
-    },
-    {
-      "id": "pnews-6207ff96b4f6",
-      "title": "Cybermenace en France : Parcoursup inaccessible et revendication de vol de données",
-      "summary": "Le site institutionnel Parcoursup fait l'objet d'une interruption, tandis qu'un groupe de cybercriminels revendique l'exfiltration de données sensibles suite à l'attaque de l'Assemblée nationale.",
-      "paragraphs": [
-        "La série de cyberattaques qui frappe les institutions françaises se poursuit en cette fin d'année. Le site de Parcoursup est actuellement indisponible, provoquant l'inquiétude des lycéens et des familles à l'approche des procédures d'orientation. En parallèle, un groupe de pirates informatiques a revendiqué le vol de données hautement sensibles.",
-        "Des investigations menées conjointement ont permis d'identifier des identifiants d'administrateurs et des clés d'authentification dérobés, touchant plusieurs dizaines de gestionnaires de plateformes publiques. Cette situation s'inscrit dans un contexte de menaces persistantes qui poussent les autorités à durcir les mesures de protection des portails étatiques.",
-        "Face à cette recrudescence, le gouvernement privilégie la transparence tout en ordonnant des fermetures préventives d'infrastructures numériques pour endiguer la propagation des intrusions et sécuriser les réseaux critiques de la République."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 8.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T11:57:48Z",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/Pve9QbQ8KrTEpQDY3cAnfPBLQJI/1036x0:4000x1666/432x243/filters:format(jpg)/2026/12/31/6b36430c657dc767912144.jpg"
     }
   ],
   "briefings": [
