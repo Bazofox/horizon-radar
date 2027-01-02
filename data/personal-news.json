@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T11:59:52Z",
-  "updatedAtParis": "02/01/2027 12:59",
+  "generatedAt": "2027-01-02T13:58:41Z",
+  "updatedAtParis": "02/01/2027 14:58",
   "pillars": {
     "ia-tech": "IA & Tech",
     "economie": "Économie & Marchés",
@@ -9,6 +9,27 @@
     "sciences-cyber": "Sciences, Espace & Cyber"
   },
   "articles": [
+    {
+      "id": "pnews-0c3404ac2e41",
+      "title": "Iran : les frappes américaines et israéliennes font près de 100 morts",
+      "summary": "Une série de bombardements d'envergure menée par les États-Unis et Israël en Iran a fait près d'une centaine de morts, plongeant la région dans une crise ouverte.",
+      "paragraphs": [
+        "Dans la nuit, les forces américaines et israéliennes ont mené des frappes massives ciblant des centaines de sites stratégiques en territoire iranien. Le bilan provisoire communiqué par le ministère de la Santé fait état de 97 morts et près de 400 blessés.",
+        "Ces opérations d'une rare intensité ont notamment impliqué l'utilisation de munitions non nucléaires très puissantes, telles que la bombe GBU-43, dite MOAB, sur une île iranienne. Le sort du guide suprême Mojtaba Khamenei demeure pour l'instant incertain.",
+        "En riposte, les Gardiens de la Révolution ont affirmé avoir visé plusieurs pays voisins du Golfe ainsi que l'État hébreu. Cette escalade fait craindre un embrasement généralisé de la région."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 9.5,
+      "isBreaking": true,
+      "publishedAt": "2027-01-02T13:49:51Z",
+      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/VTd2tqrJ5kxKBfEd_SlpIGz3AHc/0x82:1581x971/432x243/filters:format(jpg)/2027/01/02/6b38be9ec2f73498112270.jpg"
+    },
     {
       "id": "pnews-4a0473b40a19",
       "title": "Frappes massives des États-Unis et d'Israël en Iran : le guide suprême visé",
@@ -31,6 +52,90 @@
       "imageUrl": "https://www.franceinfo.fr/pictures/yPe-DcXhrmSt4kTT5ETUgTjYcWE/0x313:6000x3688/432x243/filters:format(jpg)/2027/01/02/6b38c51fd58b2176121554.jpg"
     },
     {
+      "id": "pnews-b96898ad99a4",
+      "title": "Emmanuel Macron appelle à la désescalade face à la crise au Moyen-Orient",
+      "summary": "Le président français a condamné l'intensification des opérations militaires et convoqué un conseil de défense national.",
+      "paragraphs": [
+        "Face à la gravité de la situation au Proche et Moyen-Orient, Emmanuel Macron a publiquement demandé l'arrêt immédiat des opérations militaires menées par les États-Unis et Israël contre l'Iran, estimant qu'elles aggravent l'instabilité régionale.",
+        "L'exécutif français se prépare aux répercussions économiques et sécuritaires de ce nouveau conflit ouvert. Un conseil de défense et de sécurité nationale a été programmé pour analyser l'évolution du théâtre d'opérations.",
+        "La diplomatie française intensifie ses contacts avec ses partenaires européens afin d'éviter une propagation du conflit et d'assurer la protection des ressortissants français présents dans la zone."
+      ],
+      "author": "Rédaction Franceinfo",
+      "sourceName": "Franceinfo",
+      "sourceShort": "FI",
+      "sourceColor": "#C49A2C",
+      "pillar": "france",
+      "pillarLabel": "France & Décisions",
+      "score": 8.8,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T13:27:31Z",
+      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/emmanuel-macron-demande-a-l-iran-de-ne-pas-etendre-davantage-la-guerre-et-annonce-un-conseil-de-defense-et-de-securite-nationale-consacre-a-la-situation-demain_8353532.html",
+      "imageUrl": "https://www.franceinfo.fr/pictures/vNkBie69D2N1XRIKvLGvuRs_164/0x0:4248x2389/432x243/filters:format(jpg)/2027/01/02/6b38ed67291b4278354477.jpg"
+    },
+    {
+      "id": "pnews-45cdef5f4e2d",
+      "title": "Sarthe : le chantier d'un supercalculateur d'IA contesté en justice",
+      "summary": "La construction d'un centre de calcul haute densité par la société Eclairion suscite une vive opposition locale.",
+      "paragraphs": [
+        "Implanté à Bessé-sur-Braye, le projet de supercalculateur dédié à l'intelligence artificielle mené par l'entreprise française Eclairion fait face à une fronde juridique menée par des collectifs environnementaux.",
+        "Les opposants dénoncent l'opacité du dossier et alertent sur l'impact écologique du site, en particulier concernant sa consommation massive d'eau et d'électricité nécessaire au refroidissement des serveurs haute performance.",
+        "Ce dossier illustre les tensions croissantes entre les ambitions nationales de souveraineté dans l'infrastructure de l'IA et la préservation des ressources locales face aux impératifs climatiques."
+      ],
+      "author": "Rédaction Le Monde Économie",
+      "sourceName": "Le Monde Économie",
+      "sourceShort": "LM",
+      "sourceColor": "#334155",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 7.9,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T13:00:13Z",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/02/dans-la-sarthe-le-chantier-d-un-supercalculateur-d-ia-conteste-par-des-militants-environnementaux_6827483_3234.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/29/374/0/12089/6044/644/322/60/0/906687e_upload-1-xq81igqalqmc-maxnewsspecialtwo695345.jpg"
+    },
+    {
+      "id": "pnews-13b462a73952",
+      "title": "Vol de bitcoins chez Alby : fermeture d'urgence des portefeuilles cloud",
+      "summary": "La société spécialiste du Lightning Network subit une brèche critique entraînant le drainage de fonds clients.",
+      "paragraphs": [
+        "L'écosystème crypto est ébranlé par l'attaque informatique subie par l'infrastructure d'Alby. Des pirates informatiques sont parvenus à s'introduire dans les serveurs pour vider les portefeuilles cloud de plusieurs clients.",
+        "Par mesure de précaution absolue, l'entreprise a immédiatement exhorté l'ensemble des utilisateurs exploitant ses solutions d'hébergement ou des nœuds autohébergés connectés à couper leurs services pour éviter de nouvelles pertes.",
+        "Cet événement souligne la vulnérabilité persistante des passerelles de paiement décentralisées face à des campagnes de piratage sophistiquées ciblant les intermédiaires techniques."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.3,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T12:30:52Z",
+      "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhbirNOEVramVuKXPhhgo7ZjWf2KZi1JV_iijqpAWeeufwzRWHzwuF4F3LYA5GxlpIPBiFBSe3ByH72mRV0VVLrRZpJQgKfBl1Yk0HvX8IgWYRWNE-C-TMWT4CloKVWMmXqHqWxJcMYxCJb3RmUQUElII3wnpJ0cDx3uG2nYWyxkZ4vgkXW6g9V3HUYSE/s1600/alby.jpg"
+    },
+    {
+      "id": "pnews-8a7c0776a5c4",
+      "title": "Des cybercriminels dérobent plus de 23 900 jetons WhatsApp Business",
+      "summary": "Une campagne de vol d'identifiants permet à des pirates d'envoyer des messages frauduleux sous l'identité d'entreprises.",
+      "paragraphs": [
+        "La société de cybersécurité CloudSEK a révélé le vol massif de plus de 23 900 jetons d'authentification WhatsApp Business, compromettant des comptes professionnels de banques, de commerces et d'administrations.",
+        "En exploitant ces credentials dérobés aux prestataires de messagerie, les attaquants peuvent diffuser des messages malveillants directement intégrés dans les fils de discussion légitimes des clients, rendant la supercherie indétectable pour le grand public.",
+        "Cette technique de compromission de supply chain numérique met en lumière les risques liés à la centralisation des communications professionnelles sur les applications de messagerie instantanée."
+      ],
+      "author": "Rédaction The Hacker News",
+      "sourceName": "The Hacker News",
+      "sourceShort": "THN",
+      "sourceColor": "#4338CA",
+      "pillar": "sciences-cyber",
+      "pillarLabel": "Sciences, Espace & Cyber",
+      "score": 8.1,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T12:25:16Z",
+      "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2tEQK1DaontcFOgcOf0ypS-PygYon5mfM_9-zZf9NdYyHcRaQVbk1JPQAC45Bs_pNtbU4jh7rXggzGMJnIA9-zhPVc3Dm0n7UqD_Gf9WuxZOL814ZFNV9SGIunebYK8CZKJdYyHQaps_oacSt1u4ob9XXgUH63m8nZOEuHBE2M-PHBpdfKxK_ZzU3Yp8/s1600/bbg-banks.jpg"
+    },
+    {
       "id": "pnews-eafcbb37bc60",
       "title": "La Chine présente un projet de réglementation stricte pour encadrer l'IA",
       "summary": "Face aux risques extrêmes de l'intelligence artificielle, le Parlement chinois a dévoilé un nouveau cadre réglementaire visant à orienter la technologie vers le bien commun.",
@@ -50,6 +155,27 @@
       "publishedAt": "2027-01-02T10:48:15Z",
       "url": "https://www.bfmtv.com/economie/international/que-l-ia-soit-orientee-vers-le-bien-la-chine-a-presente-un-projet-de-reglementation-face-aux-risques-extremes-de-l-intelligence-artificielle_AD-202701020145.html",
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/HKT4UQYSyy6ZMrBj6Avx6SJAN_A=/0x40:768x472/800x0/images/Le-ministere-du-Travail-lance-mardi-un-plan-pour-accompagner-le-monde-du-travail-dans-les-mutations-liees-a-l-intelligence-artificielle-IA-dote-de-80-millions-d-euros-2352381.jpg"
+    },
+    {
+      "id": "pnews-2fa348cd4dbb",
+      "title": "Trafic aérien mondial paralysé par la reprise des bombardements au Moyen-Orient",
+      "summary": "Plusieurs grandes compagnies aériennes européennes suspendent leurs vols vers la zone en raison des risques sécuritaires.",
+      "paragraphs": [
+        "Les répercussions économiques de la crise ne se sont pas fait attendre. British Airways, Lufthansa ainsi qu'Air France ont annoncé l'annulation successive de leurs liaisons aériennes à destination du Moyen-Orient.",
+        "Les directions des compagnies invoquent des impératifs stricts de sécurité alors que l'espace aérien régional est saturé par les opérations militaires et les tirs de riposte de missiles balistiques.",
+        "Cette interruption soudaine perturbe durablement les chaînes de voyage internationales et pèse sur le secteur du transport, déjà fragilisé par les incertitudes géopolitiques mondiales."
+      ],
+      "author": "Rédaction BFM Business",
+      "sourceName": "BFM Business",
+      "sourceShort": "BFM",
+      "sourceColor": "#1E4D8C",
+      "pillar": "economie",
+      "pillarLabel": "Économie & Marchés",
+      "score": 8.2,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T10:17:16Z",
+      "url": "https://www.bfmtv.com/economie/entreprises/transports/british-airways-lufthansa-et-maintenant-air-france-les-bombardements-au-moyen-orient-paralysent-le-trafic-aerien-international_AD-202701020139.html",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/L1o4u2iK7Uh3S8-oh2TXp9tD_pQ=/4x3:1252x705/800x0/images/-86667.jpg"
     },
     {
       "id": "pnews-d4b9bd3cdc30",
@@ -92,6 +218,27 @@
       "publishedAt": "2027-01-02T09:00:12Z",
       "url": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html",
       "imageUrl": "https://img.lemde.fr/2026/12/31/67/0/4000/2000/644/322/60/0/ca5b44a_upload-1-edrhdgvv2yxn-afp-20250305-36z92k7-v1-highres-spaintelecominternetaieconomymwc.jpg"
+    },
+    {
+      "id": "pnews-1f4409dab060",
+      "title": "Israël face à l'Iran : le premier grand défi sécuritaire de Gadi Eisenkot",
+      "summary": "Cette nouvelle offensive majeure marque un tournant géopolitique et redéfinit l'autorité du gouvernement israélien.",
+      "paragraphs": [
+        "L'état d'urgence a été décrété en Israël à la suite de la vaste offensive conjointe lancée aux côtés de Washington contre Téhéran. Pour le nouveau premier ministre Gadi Eisenkot, il s'agit du premier test grandeur nature depuis son arrivée au pouvoir.",
+        "Cette confrontation directe pourrait paradoxalement lui offrir un répit politique face à la contestation menée par l'extrême droite nationaliste au sein de la rue israélienne, en unissant momentanément la classe politique autour de la défense nationale.",
+        "Les analystes soulignent toutefois l'absence d'objectifs stratégiques à long terme clairs, faisant courir le risque d'une guerre d'attrition prolongée aux conséquences économiques et humanitaires imprévisibles."
+      ],
+      "author": "Rédaction Le Monde International",
+      "sourceName": "Le Monde International",
+      "sourceShort": "LMI",
+      "sourceColor": "#334155",
+      "pillar": "geopolitique",
+      "pillarLabel": "Géopolitique & Conflits",
+      "score": 8.6,
+      "isBreaking": false,
+      "publishedAt": "2027-01-02T07:38:02Z",
+      "url": "https://www.lemonde.fr/international/article/2027/01/02/israel-face-a-l-iran-la-premiere-guerre-de-gadi-eisenkot_6827465_3210.html",
+      "imageUrl": "https://img.lemde.fr/2027/01/02/684/0/8192/4096/644/322/60/0/ffc965f_ftp-1-nzmlzswjeyma-2027-01-02t040626z-479705474-rc23kpazvaef-rtrmadp-3-iran-crisis-usa.JPG"
     },
     {
       "id": "pnews-41fbf5445a0c",
@@ -178,27 +325,6 @@
       "imageUrl": "https://img.lemde.fr/2027/01/01/171/0/6806/3403/644/322/60/0/1ebaa2b_ftp-1-ppsrqxvjnse4-8ab666035703497eb587195ec1c2e973-0-f08141e65d22490baba5de8d63fb0384.jpg"
     },
     {
-      "id": "pnews-51d23a277cd2",
-      "title": "Faille de sécurité majeure chez Plaud AI : des enregistrements privés exposés",
-      "summary": "La populaire marque d'appareils d'enregistrement vocal Plaud AI a subi une compromission de données exposant conversations et transcriptions.",
-      "paragraphs": [
-        "Les utilisateurs des enregistreurs vocaux Plaud AI font face à une violation majeure de leur vie privée après l'annonce d'un piratage informatique. Des hackers auraient réussi à accéder à des enregistrements audio complets, ainsi qu'aux transcriptions et résumés générés par intelligence artificielle.",
-        "Cet incident soulève de graves questions sur la sécurisation des données sensibles collectées par les outils d'assistance vocale autonomes. De nombreux professionnels qui utilisaient ces appareils pour des réunions confidentielles se retrouvent potentiellement exposés.",
-        "La firme n'a pas encore mesuré l'étendue exacte des exfiltrations de données, mais cet épisode ternit l'image de l'industrie de l'IA grand public en matière de protection de la vie privée, exigeant des audits de sécurité rigoureux."
-      ],
-      "author": "Sean Hollister",
-      "sourceName": "The Verge AI",
-      "sourceShort": "TV",
-      "sourceColor": "#C2185B",
-      "pillar": "ia-tech",
-      "pillarLabel": "IA & Tech",
-      "score": 8.6,
-      "isBreaking": false,
-      "publishedAt": "2027-01-01T21:08:31Z",
-      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "id": "pnews-356de146ef7c",
       "title": "RD Congo : accord d'une trêve humanitaire d'un mois dans l'Est",
       "summary": "Le gouvernement congolais et les rebelles du FRN ont conclu une pause humanitaire d'un mois sous la médiation internationale.",
@@ -218,6 +344,27 @@
       "publishedAt": "2027-01-01T21:57:37Z",
       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
       "imageUrl": "https://s.france24.com/media/display/e235612c-0629-11f2-ab24-c96e65c7c051/w:1024/p:16x9/DN00025231-VOD-00062291-01.jpg"
+    },
+    {
+      "id": "pnews-51d23a277cd2",
+      "title": "Plaud AI victime d'une cyberattaque compromettant des enregistrements privés",
+      "summary": "La plateforme de transcription vocale par IA alerte ses utilisateurs sur une fuite de données hautement confidentielles.",
+      "paragraphs": [
+        "La popularité des assistants vocaux intelligents s'accompagne de risques accrus pour la vie privée. L'entreprise Plaud a officialisé une faille de sécurité majeure ayant permis à un tiers malveillant d'accéder à des enregistrements et transcriptions.",
+        "De nombreux utilisateurs risquent ainsi de voir leurs conversations privées et résumés d'intelligence artificielle exposés, posant de graves questions sur la robustesse du chiffrement et la conservation des données sensibles dans le cloud.",
+        "Cet incident relance le débat sur la régulation des outils d'enregistrement automatisés et la responsabilité des fournisseurs face aux intrusions informatiques."
+      ],
+      "author": "Sean Hollister",
+      "sourceName": "The Verge AI",
+      "sourceShort": "TV",
+      "sourceColor": "#C2185B",
+      "pillar": "ia-tech",
+      "pillarLabel": "IA & Tech",
+      "score": 8.4,
+      "isBreaking": false,
+      "publishedAt": "2027-01-01T21:08:31Z",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "pnews-f33bc3025718",
@@ -452,20 +599,20 @@
     },
     {
       "id": "pnews-953292800cf8",
-      "title": "Anthropic admet avoir transmis par erreur des données de chat à un tiers",
-      "summary": "L'entreprise d'intelligence artificielle a révélé que des titres de conversations et des données de localisation ont fuité vers une plateforme de fraude.",
+      "title": "Anthropic admet avoir transmis par erreur des données d'utilisateurs à un tiers",
+      "summary": "Des titres de conversations Claude et des données de géolocalisation ont été partagés avec une plateforme de fraude.",
       "paragraphs": [
-        "Dans une mise à jour publiée vendredi, Anthropic a concédé avoir partagé « par inadvertance » des métadonnées de son assistant Claude avec la plateforme de prévention des fraudes Sift.",
-        "Ces transferts de données non intentionnels ont duré pendant plus de deux années, soulevant d'importantes questions quant à la confidentialité des informations confiées aux intelligences artificielles conversationnelles.",
-        "La firme a reconnu que ces données n'étaient en rien nécessaires au fonctionnement de Sift, illustrant les failles potentielles dans la gestion des flux d'informations des géants de la tech."
+        "La société Anthropic a reconnu avoir involontairement partagé des données sensibles, incluant des libellés de discussions Claude ainsi que des informations de localisation, avec la plateforme de prévention de la fraude Sift.",
+        "Ce transfert non autorisé s'est étalé sur une période de plus de deux ans. La direction a admis publiquement que ces informations n'étaient pas nécessaires au partenaire et qu'une telle fuite de métadonnées n'aurait pas dû se produire.",
+        "Cette bévue technique renforce les inquiétudes des utilisateurs concernant la confidentialité de leurs échanges avec les modèles conversationnels phares du marché."
       ],
-      "author": "Emma Roth / The Verge",
+      "author": "Emma Roth",
       "sourceName": "The Verge AI",
       "sourceShort": "TV",
       "sourceColor": "#C2185B",
       "pillar": "ia-tech",
       "pillarLabel": "IA & Tech",
-      "score": 8.2,
+      "score": 8.0,
       "isBreaking": false,
       "publishedAt": "2027-01-01T16:56:47Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
@@ -1121,156 +1268,214 @@
       "publishedAt": "2026-12-31T17:30:03Z",
       "url": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html",
       "imageUrl": "https://img.lemde.fr/2026/12/31/0/0/4914/2457/644/322/60/0/fec426e_upload-1-lcveof7qpyoh-afp-20261117-d7rp8qe-v1-highres-iraqiranconflict.jpg"
-    },
-    {
-      "id": "pnews-a00a694b94ab",
-      "title": "Guerre en Ukraine : un enfant tué à Kharkiv malgré la trêve du Nouvel An",
-      "summary": "Alors qu'un cessez-le-feu de 48 heures était entré en vigueur, des frappes de drones russes ont touché Kharkiv, provoquant de nouvelles accusations mutuelles.",
-      "paragraphs": [
-        "La trêve de quarante-deux heures négociée sous l'égide des États-Unis pour les fêtes de fin d'année a été assombrie par la mort d'un enfant à Kharkiv, victime de frappes de drones attribuées aux forces russes.",
-        "De son côté, Moscou a fermement rejeté la responsabilité de cette rupture, accusant Kiev d'avoir violé le cessez-le-feu à plusieurs centaines de reprises par des tirs d'artillerie et des attaques de drones.",
-        "Cet incident tragique souligne la fragilité extrême des accords de paix temporaires et la persistance des hostilités sur le terrain malgré les efforts diplomatiques en cours."
-      ],
-      "author": "Rédaction Le Monde International",
-      "sourceName": "Le Monde International",
-      "sourceShort": "LMI",
-      "sourceColor": "#334155",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 8.9,
-      "isBreaking": true,
-      "publishedAt": "2026-12-31T14:16:20Z",
-      "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/31/768/0/4953/2476/644/322/60/0/b3bdddb_ftp-1-ows3msihxawd-afp-e3qa79e.jpg"
-    },
-    {
-      "id": "pnews-0255080ba65e",
-      "title": "Fortune mondiale 2026 : la tech et l'énergie portent les milliardaires",
-      "summary": "Malgré les turbulences économiques, le patrimoine des 500 plus grandes fortunes a grimpé de plus de 580 milliards d'euros cette année.",
-      "paragraphs": [
-        "Le classement annuel de Bloomberg révèle une année globalement fastueuse pour l'élite économique mondiale, dont le capital cumulé a continué de croître de manière spectaculaire.",
-        "Les magnats liés à l'intelligence artificielle, au secteur technologique et à l'énergie ont particulièrement tiré leur épingle du jeu, à l'instar d'Elon Musk.",
-        "À l'inverse, certains conglomérats ont lourdement chuté en Bourse, illustrant la volatilité croissante des marchés mondiaux face aux incertitudes géopolitiques."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.9,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T16:54:13Z",
-      "url": "https://www.bfmtv.com/economie/international/leur-patrimoine-cumule-a-progresse-de-plus-de-580-milliards-d-euros-les-gagnants-et-les-perdants-du-classement-des-grandes-fortunes-mondiales-en-2026-elon-musk-et-aliko-dangote-s-envolent-larry-ellison-et-jensen-huang-devissent_AN-202612310397.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/fgMKLu81jBxekGMcSuEY7JuZvEo=/0x0:2048x1152/800x0/images/Elon-Musk-et-Jensen-Huang-2382595.jpg"
-    },
-    {
-      "id": "pnews-709b198fa6ec",
-      "title": "Tempête Éric : vigilance orange et perturbations en vue pour le 1er janvier",
-      "summary": "Plusieurs dizaines de départements sont placés en alerte face à l'arrivée de violentes intempéries pour le premier jour de l'an.",
-      "paragraphs": [
-        "Le passage de la tempête Éric perturbe le premier jour de l'année 2027 en France, avec une cinquantaine de départements placés en vigilance orange pour vents violents, pluies abondantes, neige et verglas. Des rafales de l'ordre de 130 km/h sont attendues entre la Bretagne et le Cotentin.",
-        "Les autorités appellent à la plus grande prudence sur les routes et dans les transports en commun, fortement touchés par ces conditions météorologiques extrêmes qui compliquent les retours de vacances et les déplacements des fêtes de fin d'année.",
-        "Les services de secours sont mobilisés sur l'ensemble du territoire pour faire face aux éventuelles coupures de courant, chutes d'arbres et dégâts matériels liés aux intempéries."
-      ],
-      "author": "Rédaction Franceinfo",
-      "sourceName": "Franceinfo",
-      "sourceShort": "FI",
-      "sourceColor": "#C49A2C",
-      "pillar": "france",
-      "pillarLabel": "France & Décisions",
-      "score": 7.5,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T17:01:12Z",
-      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/vents-violents-transports-perturbes-deplacements-deconseilles-a-quoi-faut-il-s-attendre-au-passage-de-la-tempete-eric-le-1er-janvier_8351105.html",
-      "imageUrl": "https://www.franceinfo.fr/pictures/8ihE_WV_rcCfDj-RSokjOdGpYqI/0x266:5120x3146/432x243/filters:format(jpg)/2026/12/31/6b362f5c5160b228236614.jpg"
-    },
-    {
-      "id": "pnews-65275beebbd8",
-      "title": "Polémique chez Kering : Luca de Meo s'excuse après des propos internes",
-      "summary": "Le dirigeant du géant du luxe a présenté ses regrets suite à la fuite d'une vidéo le montrant qualifiant ses clients de « vaches à lait ».",
-      "paragraphs": [
-        "Le directeur général du groupe Kering s'est retrouvé au cœur d'une tempête médiatique après la diffusion sur les réseaux sociaux d'extraits vidéo issus d'une réunion interne, dans lesquels il tenait des propos peu amènes envers la clientèle du groupe.",
-        "Face à l'ampleur de la polémique et aux risques d'atteinte à l'image des marques de luxe du groupe, le dirigeant a rapidement publié un message vidéo sur LinkedIn pour présenter ses excuses publiques et tenter de dissiper le malentendu.",
-        "Cet incident illustre les risques de communication interne à l'ère numérique, où la fuite de propos décomplexés tenus par des dirigeants peut instantanément impacter la réputation des mastodontes de l'industrie."
-      ],
-      "author": "Rédaction Le Monde Économie",
-      "sourceName": "Le Monde Économie",
-      "sourceShort": "LM",
-      "sourceColor": "#334155",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.0,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T17:23:02Z",
-      "url": "https://www.lemonde.fr/economie/video/2026/12/31/polemique-chez-kering-apres-la-diffusion-d-une-video-ou-luca-de-meo-traite-ses-clients-de-vaches-a-lait-et-de-fous_6827008_3234.html",
-      "imageUrl": "https://img.lemde.fr/2026/12/31/594/0/7116/3558/644/322/60/0/c21f7dc_ftp-1-jqchgfq2zamv-2026-12-31t123931z-1045253840-rc2dila6x7ai-rtrmadp-3-kering-waste.JPG"
-    },
-    {
-      "id": "pnews-de70ed04aac8",
-      "title": "Fiscalité des ruptures de convention : le fisc fera preuve de bienveillance",
-      "summary": "Matignon tente d'apaiser l'inquiétude des contribuables face au durcissement fiscal sur les indemnités de licenciement.",
-      "paragraphs": [
-        "L'entourage du Premier ministre a annoncé que les services fiscaux devront faire preuve de « bienveillance » à l'égard des 40 000 contribuables touchés par la modification de la fiscalité des indemnités de licenciement et de rupture conventionnelle, votée dans le cadre du budget 2027.",
-        "Confronté à une vive polémique, le gouvernement a précisé que le surplus d'impôt généré par ces nouvelles dispositions pourra être étalé dans le temps afin d'éviter d'asphyxier financièrement les ménages concernés.",
-        "Cette mesure d'aménagement vise à désamorcer le mécontentement social tout en maintenant les objectifs budgétaires fixés par l'exécutif pour l'exercice à venir."
-      ],
-      "author": "Rédaction BFM Business",
-      "sourceName": "BFM Business",
-      "sourceShort": "BFM",
-      "sourceColor": "#1E4D8C",
-      "pillar": "economie",
-      "pillarLabel": "Économie & Marchés",
-      "score": 7.2,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T17:07:28Z",
-      "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/le-fisc-devra-faire-preuve-de-bienveillance-matignon-assure-que-le-surplus-d-impot-sur-les-ruptures-de-contrat-pourra-etre-etale-dans-le-temps_AD-202612310403.html",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/RI2zKz1zECTa1YvO5jb0cUsK8t8=/0x40:768x472/800x0/images/Le-Premier-ministre-Sebastien-Lecornu-a-l-Assemblee-nationale-a-Paris-le-8-decembre-2026-2398020.jpg"
-    },
-    {
-      "id": "pnews-8270ffa0d3ea",
-      "title": "Cyberattaques contre Anthropic et violation de données chez Google",
-      "summary": "Les géants de l'IA font face à des menaces de sécurité majeures après des tentatives d'intrusion et le vol de modèles Gemini.",
-      "paragraphs": [
-        "Le secteur de l'intelligence artificielle est sous le choc après la confirmation par Anthropic d'une série de cyberattaques infructueuses l'ayant pris pour cible. Ces attaques ont coïncidé temporellement avec une brèche majeure chez Google, où des pirates informatiques sont parvenus à dérober du code source lié à deux de ses modèles d'IA Gemini.",
-        "Ces incidents soulignent la vulnérabilité croissante des infrastructures des laboratoires de pointe, qui détiennent des actifs technologiques hautement stratégiques et convoités par des acteurs malveillants étatiques ou criminels.",
-        "La sécurisation des modèles de nouvelle génération et des chaînes de développement devient une urgence absolue pour la Silicon Valley, alors que la course à l'IA générative s'accompagne d'une intensification évidente des opérations d'espionnage industriel et de cybercriminalité."
-      ],
-      "author": "Lawrence Abrams",
-      "sourceName": "BleepingComputer",
-      "sourceShort": "BC",
-      "sourceColor": "#475569",
-      "pillar": "sciences-cyber",
-      "pillarLabel": "Sciences, Espace & Cyber",
-      "score": 8.3,
-      "isBreaking": false,
-      "publishedAt": "2026-12-31T16:14:11Z",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg"
-    },
-    {
-      "id": "pnews-fea2c35370b9",
-      "title": "Tensions au Moyen-Orient : l'Iran se dit « prêt » face aux menaces de Donald Trump",
-      "summary": "Le chef de la diplomatie iranienne a affirmé que son pays était en état d'alerte maximale, alors que des informations font état de discussions à Washington sur de nouvelles frappes.",
-      "paragraphs": [
-        "Les tensions géopolitiques s'intensifient brusquement en cette fin d'année 2026. L'Iran a averti qu'il était « locked and loaded » (prêt à riposter) après des informations de presse, relayées notamment par le New York Times et Axios, affirmant que le président américain Donald Trump envisageait de nouvelles frappes d'envergure lors d'une réunion stratégique.",
-        "Cette escalade verbale a immédiatement provoqué des remous sur les marchés énergétiques, avec un bond de plus de 6 % des cours du pétrole brut. Téhéran met en garde contre toute tentative d'agression militaire, tandis que les diplomaties occidentales appellent à la retenue pour éviter un embrasement régional.",
-        "La situation demeure extrêmement volatile alors que les canaux de discussion traditionnels peinent à renouer le fil du dialogue. Les observateurs internationaux redoutent une détérioration rapide de la sécurité dans le Golfe au cours des prochaines semaines."
-      ],
-      "author": "BBC World / France 24",
-      "sourceName": "BBC World",
-      "sourceShort": "BBC",
-      "sourceColor": "#991B1B",
-      "pillar": "geopolitique",
-      "pillarLabel": "Géopolitique & Conflits",
-      "score": 9.2,
-      "isBreaking": true,
-      "publishedAt": "2026-12-31T12:33:17Z",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
     }
   ],
   "briefings": [
+    {
+      "id": "2027-01-02-morning",
+      "date": "2027-01-02",
+      "slot": "morning",
+      "slotLabel": "Édition du Matin",
+      "generatedAt": "2027-01-02T13:58:41Z",
+      "generatedAtParis": "02/01/2027 14:58",
+      "headline": "Moyen-Orient : embrasement régional après des frappes massives en Iran",
+      "highlights": [
+        "Escalade militaire majeure au Moyen-Orient suite aux frappes américaines et israéliennes en Iran.",
+        "Tensions boursières et perturbations de transport aérien en Europe face à la crise.",
+        "Cyberattaques ciblées et failles de sécurité majeures signalées sur plusieurs infrastructures cloud."
+      ],
+      "articles": [
+        {
+          "id": "pnews-0c3404ac2e41",
+          "title": "Iran : les frappes américaines et israéliennes font près de 100 morts",
+          "summary": "Une série de bombardements d'envergure menée par les États-Unis et Israël en Iran a fait près d'une centaine de morts, plongeant la région dans une crise ouverte.",
+          "paragraphs": [
+            "Dans la nuit, les forces américaines et israéliennes ont mené des frappes massives ciblant des centaines de sites stratégiques en territoire iranien. Le bilan provisoire communiqué par le ministère de la Santé fait état de 97 morts et près de 400 blessés.",
+            "Ces opérations d'une rare intensité ont notamment impliqué l'utilisation de munitions non nucléaires très puissantes, telles que la bombe GBU-43, dite MOAB, sur une île iranienne. Le sort du guide suprême Mojtaba Khamenei demeure pour l'instant incertain.",
+            "En riposte, les Gardiens de la Révolution ont affirmé avoir visé plusieurs pays voisins du Golfe ainsi que l'État hébreu. Cette escalade fait craindre un embrasement généralisé de la région."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 9.5,
+          "isBreaking": true,
+          "publishedAt": "2027-01-02T13:49:51Z",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/VTd2tqrJ5kxKBfEd_SlpIGz3AHc/0x82:1581x971/432x243/filters:format(jpg)/2027/01/02/6b38be9ec2f73498112270.jpg"
+        },
+        {
+          "id": "pnews-b96898ad99a4",
+          "title": "Emmanuel Macron appelle à la désescalade face à la crise au Moyen-Orient",
+          "summary": "Le président français a condamné l'intensification des opérations militaires et convoqué un conseil de défense national.",
+          "paragraphs": [
+            "Face à la gravité de la situation au Proche et Moyen-Orient, Emmanuel Macron a publiquement demandé l'arrêt immédiat des opérations militaires menées par les États-Unis et Israël contre l'Iran, estimant qu'elles aggravent l'instabilité régionale.",
+            "L'exécutif français se prépare aux répercussions économiques et sécuritaires de ce nouveau conflit ouvert. Un conseil de défense et de sécurité nationale a été programmé pour analyser l'évolution du théâtre d'opérations.",
+            "La diplomatie française intensifie ses contacts avec ses partenaires européens afin d'éviter une propagation du conflit et d'assurer la protection des ressortissants français présents dans la zone."
+          ],
+          "author": "Rédaction Franceinfo",
+          "sourceName": "Franceinfo",
+          "sourceShort": "FI",
+          "sourceColor": "#C49A2C",
+          "pillar": "france",
+          "pillarLabel": "France & Décisions",
+          "score": 8.8,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T13:27:31Z",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/emmanuel-macron-demande-a-l-iran-de-ne-pas-etendre-davantage-la-guerre-et-annonce-un-conseil-de-defense-et-de-securite-nationale-consacre-a-la-situation-demain_8353532.html",
+          "imageUrl": "https://www.franceinfo.fr/pictures/vNkBie69D2N1XRIKvLGvuRs_164/0x0:4248x2389/432x243/filters:format(jpg)/2027/01/02/6b38ed67291b4278354477.jpg"
+        },
+        {
+          "id": "pnews-1f4409dab060",
+          "title": "Israël face à l'Iran : le premier grand défi sécuritaire de Gadi Eisenkot",
+          "summary": "Cette nouvelle offensive majeure marque un tournant géopolitique et redéfinit l'autorité du gouvernement israélien.",
+          "paragraphs": [
+            "L'état d'urgence a été décrété en Israël à la suite de la vaste offensive conjointe lancée aux côtés de Washington contre Téhéran. Pour le nouveau premier ministre Gadi Eisenkot, il s'agit du premier test grandeur nature depuis son arrivée au pouvoir.",
+            "Cette confrontation directe pourrait paradoxalement lui offrir un répit politique face à la contestation menée par l'extrême droite nationaliste au sein de la rue israélienne, en unissant momentanément la classe politique autour de la défense nationale.",
+            "Les analystes soulignent toutefois l'absence d'objectifs stratégiques à long terme clairs, faisant courir le risque d'une guerre d'attrition prolongée aux conséquences économiques et humanitaires imprévisibles."
+          ],
+          "author": "Rédaction Le Monde International",
+          "sourceName": "Le Monde International",
+          "sourceShort": "LMI",
+          "sourceColor": "#334155",
+          "pillar": "geopolitique",
+          "pillarLabel": "Géopolitique & Conflits",
+          "score": 8.6,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T07:38:02Z",
+          "url": "https://www.lemonde.fr/international/article/2027/01/02/israel-face-a-l-iran-la-premiere-guerre-de-gadi-eisenkot_6827465_3210.html",
+          "imageUrl": "https://img.lemde.fr/2027/01/02/684/0/8192/4096/644/322/60/0/ffc965f_ftp-1-nzmlzswjeyma-2027-01-02t040626z-479705474-rc23kpazvaef-rtrmadp-3-iran-crisis-usa.JPG"
+        },
+        {
+          "id": "pnews-2fa348cd4dbb",
+          "title": "Trafic aérien mondial paralysé par la reprise des bombardements au Moyen-Orient",
+          "summary": "Plusieurs grandes compagnies aériennes européennes suspendent leurs vols vers la zone en raison des risques sécuritaires.",
+          "paragraphs": [
+            "Les répercussions économiques de la crise ne se sont pas fait attendre. British Airways, Lufthansa ainsi qu'Air France ont annoncé l'annulation successive de leurs liaisons aériennes à destination du Moyen-Orient.",
+            "Les directions des compagnies invoquent des impératifs stricts de sécurité alors que l'espace aérien régional est saturé par les opérations militaires et les tirs de riposte de missiles balistiques.",
+            "Cette interruption soudaine perturbe durablement les chaînes de voyage internationales et pèse sur le secteur du transport, déjà fragilisé par les incertitudes géopolitiques mondiales."
+          ],
+          "author": "Rédaction BFM Business",
+          "sourceName": "BFM Business",
+          "sourceShort": "BFM",
+          "sourceColor": "#1E4D8C",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 8.2,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T10:17:16Z",
+          "url": "https://www.bfmtv.com/economie/entreprises/transports/british-airways-lufthansa-et-maintenant-air-france-les-bombardements-au-moyen-orient-paralysent-le-trafic-aerien-international_AD-202701020139.html",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/L1o4u2iK7Uh3S8-oh2TXp9tD_pQ=/4x3:1252x705/800x0/images/-86667.jpg"
+        },
+        {
+          "id": "pnews-45cdef5f4e2d",
+          "title": "Sarthe : le chantier d'un supercalculateur d'IA contesté en justice",
+          "summary": "La construction d'un centre de calcul haute densité par la société Eclairion suscite une vive opposition locale.",
+          "paragraphs": [
+            "Implanté à Bessé-sur-Braye, le projet de supercalculateur dédié à l'intelligence artificielle mené par l'entreprise française Eclairion fait face à une fronde juridique menée par des collectifs environnementaux.",
+            "Les opposants dénoncent l'opacité du dossier et alertent sur l'impact écologique du site, en particulier concernant sa consommation massive d'eau et d'électricité nécessaire au refroidissement des serveurs haute performance.",
+            "Ce dossier illustre les tensions croissantes entre les ambitions nationales de souveraineté dans l'infrastructure de l'IA et la préservation des ressources locales face aux impératifs climatiques."
+          ],
+          "author": "Rédaction Le Monde Économie",
+          "sourceName": "Le Monde Économie",
+          "sourceShort": "LM",
+          "sourceColor": "#334155",
+          "pillar": "economie",
+          "pillarLabel": "Économie & Marchés",
+          "score": 7.9,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T13:00:13Z",
+          "url": "https://www.lemonde.fr/economie/article/2027/01/02/dans-la-sarthe-le-chantier-d-un-supercalculateur-d-ia-conteste-par-des-militants-environnementaux_6827483_3234.html",
+          "imageUrl": "https://img.lemde.fr/2026/12/29/374/0/12089/6044/644/322/60/0/906687e_upload-1-xq81igqalqmc-maxnewsspecialtwo695345.jpg"
+        },
+        {
+          "id": "pnews-51d23a277cd2",
+          "title": "Plaud AI victime d'une cyberattaque compromettant des enregistrements privés",
+          "summary": "La plateforme de transcription vocale par IA alerte ses utilisateurs sur une fuite de données hautement confidentielles.",
+          "paragraphs": [
+            "La popularité des assistants vocaux intelligents s'accompagne de risques accrus pour la vie privée. L'entreprise Plaud a officialisé une faille de sécurité majeure ayant permis à un tiers malveillant d'accéder à des enregistrements et transcriptions.",
+            "De nombreux utilisateurs risquent ainsi de voir leurs conversations privées et résumés d'intelligence artificielle exposés, posant de graves questions sur la robustesse du chiffrement et la conservation des données sensibles dans le cloud.",
+            "Cet incident relance le débat sur la régulation des outils d'enregistrement automatisés et la responsabilité des fournisseurs face aux intrusions informatiques."
+          ],
+          "author": "Sean Hollister",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.4,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T21:08:31Z",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-953292800cf8",
+          "title": "Anthropic admet avoir transmis par erreur des données d'utilisateurs à un tiers",
+          "summary": "Des titres de conversations Claude et des données de géolocalisation ont été partagés avec une plateforme de fraude.",
+          "paragraphs": [
+            "La société Anthropic a reconnu avoir involontairement partagé des données sensibles, incluant des libellés de discussions Claude ainsi que des informations de localisation, avec la plateforme de prévention de la fraude Sift.",
+            "Ce transfert non autorisé s'est étalé sur une période de plus de deux ans. La direction a admis publiquement que ces informations n'étaient pas nécessaires au partenaire et qu'une telle fuite de métadonnées n'aurait pas dû se produire.",
+            "Cette bévue technique renforce les inquiétudes des utilisateurs concernant la confidentialité de leurs échanges avec les modèles conversationnels phares du marché."
+          ],
+          "author": "Emma Roth",
+          "sourceName": "The Verge AI",
+          "sourceShort": "TV",
+          "sourceColor": "#C2185B",
+          "pillar": "ia-tech",
+          "pillarLabel": "IA & Tech",
+          "score": 8.0,
+          "isBreaking": false,
+          "publishedAt": "2027-01-01T16:56:47Z",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "id": "pnews-13b462a73952",
+          "title": "Vol de bitcoins chez Alby : fermeture d'urgence des portefeuilles cloud",
+          "summary": "La société spécialiste du Lightning Network subit une brèche critique entraînant le drainage de fonds clients.",
+          "paragraphs": [
+            "L'écosystème crypto est ébranlé par l'attaque informatique subie par l'infrastructure d'Alby. Des pirates informatiques sont parvenus à s'introduire dans les serveurs pour vider les portefeuilles cloud de plusieurs clients.",
+            "Par mesure de précaution absolue, l'entreprise a immédiatement exhorté l'ensemble des utilisateurs exploitant ses solutions d'hébergement ou des nœuds autohébergés connectés à couper leurs services pour éviter de nouvelles pertes.",
+            "Cet événement souligne la vulnérabilité persistante des passerelles de paiement décentralisées face à des campagnes de piratage sophistiquées ciblant les intermédiaires techniques."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.3,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T12:30:52Z",
+          "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhbirNOEVramVuKXPhhgo7ZjWf2KZi1JV_iijqpAWeeufwzRWHzwuF4F3LYA5GxlpIPBiFBSe3ByH72mRV0VVLrRZpJQgKfBl1Yk0HvX8IgWYRWNE-C-TMWT4CloKVWMmXqHqWxJcMYxCJb3RmUQUElII3wnpJ0cDx3uG2nYWyxkZ4vgkXW6g9V3HUYSE/s1600/alby.jpg"
+        },
+        {
+          "id": "pnews-8a7c0776a5c4",
+          "title": "Des cybercriminels dérobent plus de 23 900 jetons WhatsApp Business",
+          "summary": "Une campagne de vol d'identifiants permet à des pirates d'envoyer des messages frauduleux sous l'identité d'entreprises.",
+          "paragraphs": [
+            "La société de cybersécurité CloudSEK a révélé le vol massif de plus de 23 900 jetons d'authentification WhatsApp Business, compromettant des comptes professionnels de banques, de commerces et d'administrations.",
+            "En exploitant ces credentials dérobés aux prestataires de messagerie, les attaquants peuvent diffuser des messages malveillants directement intégrés dans les fils de discussion légitimes des clients, rendant la supercherie indétectable pour le grand public.",
+            "Cette technique de compromission de supply chain numérique met en lumière les risques liés à la centralisation des communications professionnelles sur les applications de messagerie instantanée."
+          ],
+          "author": "Rédaction The Hacker News",
+          "sourceName": "The Hacker News",
+          "sourceShort": "THN",
+          "sourceColor": "#4338CA",
+          "pillar": "sciences-cyber",
+          "pillarLabel": "Sciences, Espace & Cyber",
+          "score": 8.1,
+          "isBreaking": false,
+          "publishedAt": "2027-01-02T12:25:16Z",
+          "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2tEQK1DaontcFOgcOf0ypS-PygYon5mfM_9-zZf9NdYyHcRaQVbk1JPQAC45Bs_pNtbU4jh7rXggzGMJnIA9-zhPVc3Dm0n7UqD_Gf9WuxZOL814ZFNV9SGIunebYK8CZKJdYyHQaps_oacSt1u4ob9XXgUH63m8nZOEuHBE2M-PHBpdfKxK_ZzU3Yp8/s1600/bbg-banks.jpg"
+        }
+      ]
+    },
     {
       "id": "2027-01-02-evening",
       "date": "2027-01-02",
